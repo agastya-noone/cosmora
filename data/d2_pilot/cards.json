@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "ent-sgr-a",
+    "canonicalId": "cosmora:black-hole/sagittarius-a-star",
+    "slug": "sagittarius-a-star",
+    "title": "Sagittarius A*",
+    "code": "BH–001",
+    "category": "Black Holes",
+    "deckId": "deck-black-holes",
+    "description": "At the heart of the Milky Way lies a black hole roughly four million times the mass of the Sun. In 2022, the Event Horizon Telescope released the first image of the bright material surrounding its shadow.",
+    "summary": "The black hole at our galactic centre.",
+    "importance": 1.0,
+    "image": "black-hole",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The black hole at our galactic centre.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-m87-star",
+    "canonicalId": "cosmora:black-hole/m87-star",
+    "slug": "m87-star",
+    "title": "M87*",
+    "code": "BH–002",
+    "category": "Black Holes",
+    "deckId": "deck-black-holes",
+    "description": "M87* sits at the centre of the giant elliptical galaxy Messier 87. In 2019, the Event Horizon Telescope released the first direct image of glowing plasma surrounding its event horizon shadow.",
+    "summary": "The first black hole shadow ever captured by humanity.",
+    "importance": 0.96,
+    "image": null,
+    "sourceIds": [
+      "src-eht-m87-2019"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The first black hole shadow ever captured by humanity.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-neutron-stars",
+    "canonicalId": "cosmora:star/neutron-stars",
+    "slug": "neutron-stars",
+    "title": "Neutron Stars",
+    "code": "ST–021",
+    "category": "Stellar Evolution",
+    "deckId": "deck-stars",
+    "description": "When certain massive stars collapse, they leave behind a city-sized remnant with more mass than the Sun. Some sweep beams across Earth and appear to pulse.",
+    "summary": "Matter at its most extreme.",
+    "importance": 0.85,
+    "image": "neutron",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Matter at its most extreme.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-proxima-centauri",
+    "canonicalId": "cosmora:star/proxima-centauri",
+    "slug": "proxima-centauri",
+    "title": "Proxima Centauri",
+    "code": "ST–002",
+    "category": "Red Dwarfs",
+    "deckId": "deck-stars",
+    "description": "Proxima Centauri is a small, cool red dwarf star in the Alpha Centauri system. It hosts at least one known temperate rocky planet, Proxima Centauri b.",
+    "summary": "Our closest stellar neighbor beyond the Sun.",
+    "importance": 0.84,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-proxima"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Our closest stellar neighbor beyond the Sun.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-sun",
+    "canonicalId": "cosmora:star/sun",
+    "slug": "sun",
+    "title": "The Sun",
+    "code": "ST–001",
+    "category": "Main Sequence Stars",
+    "deckId": "deck-stars",
+    "description": "The Sun is a G-type main-sequence star whose gravity holds the Solar System together and whose light sustains life on Earth.",
+    "summary": "The living star at the heart of our Solar System.",
+    "importance": 0.95,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-sun"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The living star at the heart of our Solar System.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-trappist-1",
+    "canonicalId": "cosmora:exoplanet-system/trappist-1",
+    "slug": "trappist-1",
+    "title": "TRAPPIST-1",
+    "code": "EX–014",
+    "category": "Exoplanets",
+    "deckId": "deck-exoplanets",
+    "description": "Seven known rocky planets circle this small, cool red dwarf about 40 light-years away. Astronomers detected them by measuring tiny dips in starlight as the planets passed in front of the star.",
+    "summary": "Seven worlds around one star.",
+    "importance": 0.82,
+    "image": "trappist",
+    "sourceIds": [
+      "src-nasa-trappist"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Seven worlds around one star.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "celestial_system"
+  },
+  {
+    "id": "ent-trappist-1e",
+    "canonicalId": "cosmora:exoplanet/trappist-1e",
+    "slug": "trappist-1e",
+    "title": "TRAPPIST-1e",
+    "code": "EX–015",
+    "category": "Temperate Rocky Worlds",
+    "deckId": "deck-exoplanets",
+    "description": "TRAPPIST-1e is one of seven Earth-sized planets orbiting the ultracool red dwarf TRAPPIST-1, studied closely for its density and potential atmosphere.",
+    "summary": "A rocky world orbiting inside TRAPPIST-1's habitable zone.",
+    "importance": 0.82,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "externalIds": {
+      "nasa_exoplanet_archive": "TRAPPIST-1 e"
+    },
+    "facts": [
+      {
+        "field": "summary",
+        "value": "A rocky world orbiting inside TRAPPIST-1's habitable zone.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      },
+      {
+        "field": "host_star",
+        "value": "TRAPPIST-1",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.hostname",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_radius",
+        "value": 0.92,
+        "unit": "R_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_rade",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 0.918,
+            "unit": "R_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_rade",
+            "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_mass",
+        "value": 0.692,
+        "unit": "M_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_bmasse",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 0.62,
+            "unit": "M_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_bmasse",
+            "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "orbital_period",
+        "value": 6.101013,
+        "unit": "days",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_orbper",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 6.099615,
+            "unit": "days",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_orbper",
+            "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_method",
+        "value": "Transit",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.discoverymethod",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_year",
+        "value": 2017,
+        "unit": "years",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.disc_year",
+        "referenceId": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-proxima-b",
+    "canonicalId": "cosmora:exoplanet/proxima-centauri-b",
+    "slug": "proxima-centauri-b",
+    "title": "Proxima Centauri b",
+    "code": "EX–002",
+    "category": "Temperate Rocky Worlds",
+    "deckId": "deck-exoplanets",
+    "description": "Proxima Centauri b orbits the closest star to the Sun, making it a primary target for future atmospheric and habitability investigations.",
+    "summary": "The nearest known exoplanet to Earth.",
+    "importance": 0.86,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "externalIds": {
+      "nasa_exoplanet_archive": "Proxima Cen b"
+    },
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The nearest known exoplanet to Earth.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      },
+      {
+        "field": "host_star",
+        "value": "Proxima Cen",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.hostname",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_radius",
+        "value": 1.02,
+        "unit": "R_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_rade",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": null,
+            "unit": "R_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_rade",
+            "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_mass",
+        "value": 1.055,
+        "unit": "M_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_bmasse",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 1.07,
+            "unit": "M_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_bmasse",
+            "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "orbital_period",
+        "value": 11.18465,
+        "unit": "days",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_orbper",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 11.1868,
+            "unit": "days",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_orbper",
+            "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_method",
+        "value": "Radial Velocity",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.discoverymethod",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_year",
+        "value": 2016,
+        "unit": "years",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.disc_year",
+        "referenceId": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-51-peg-b",
+    "canonicalId": "cosmora:exoplanet/51-pegasi-b",
+    "slug": "51-pegasi-b",
+    "title": "51 Pegasi b",
+    "code": "EX–003",
+    "category": "Hot Jupiters",
+    "deckId": "deck-exoplanets",
+    "description": "Discovered in 1995, 51 Pegasi b was the first confirmed exoplanet found orbiting a Sun-like star, revolutionizing theories of planet formation.",
+    "summary": "The hot Jupiter that launched the exoplanet era.",
+    "importance": 0.88,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "externalIds": {
+      "nasa_exoplanet_archive": "51 Peg b"
+    },
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The hot Jupiter that launched the exoplanet era.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      },
+      {
+        "field": "host_star",
+        "value": "51 Peg",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.hostname",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_radius",
+        "value": 14.1,
+        "unit": "R_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_rade",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": null,
+            "unit": "R_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_rade",
+            "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_mass",
+        "value": 193.87532827,
+        "unit": "M_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_bmasse",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 150.009,
+            "unit": "M_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_bmasse",
+            "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "orbital_period",
+        "value": 4.2307966,
+        "unit": "days",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_orbper",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 4.230785,
+            "unit": "days",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_orbper",
+            "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_method",
+        "value": "Radial Velocity",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.discoverymethod",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_year",
+        "value": 1995,
+        "unit": "years",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.disc_year",
+        "referenceId": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-kepler-186f",
+    "canonicalId": "cosmora:exoplanet/kepler-186f",
+    "slug": "kepler-186f",
+    "title": "Kepler-186f",
+    "code": "EX–004",
+    "category": "Earth-Sized Exoplanets",
+    "deckId": "deck-exoplanets",
+    "description": "Identified using the Kepler Space Telescope's transit method, Kepler-186f orbits a cool red dwarf at a distance compatible with liquid surface water.",
+    "summary": "The first Earth-size planet found in a habitable zone.",
+    "importance": 0.8,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "externalIds": {
+      "nasa_exoplanet_archive": "Kepler-186 f"
+    },
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The first Earth-size planet found in a habitable zone.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      },
+      {
+        "field": "host_star",
+        "value": "Kepler-186",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.hostname",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_radius",
+        "value": 1.17,
+        "unit": "R_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_rade",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": null,
+            "unit": "R_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_rade",
+            "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "planet_mass",
+        "value": 1.71,
+        "unit": "M_earth",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_bmasse",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": null,
+            "unit": "M_earth",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_bmasse",
+            "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "orbital_period",
+        "value": 129.9441,
+        "unit": "days",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.pl_orbper",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "observational_measurement",
+        "verificationStatus": "disputed",
+        "alternatives": [
+          {
+            "value": 129.942511215,
+            "unit": "days",
+            "sourceId": "src-nasa-exoplanet-archive",
+            "originalSourceField": "ps.pl_orbper",
+            "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+          }
+        ],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_method",
+        "value": "Transit",
+        "unit": null,
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.discoverymethod",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      },
+      {
+        "field": "discovery_year",
+        "value": 2014,
+        "unit": "years",
+        "sourceId": "src-nasa-exoplanet-archive",
+        "originalSourceField": "pscomppars.disc_year",
+        "referenceId": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>",
+        "factKind": "historical",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": "Composite table (pscomppars); verify per-parameter citations."
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-milky-way",
+    "canonicalId": "cosmora:galaxy/the-milky-way",
+    "slug": "the-milky-way",
+    "title": "The Milky Way",
+    "code": "GX–001",
+    "category": "Galaxies",
+    "deckId": "deck-galaxies",
+    "description": "Our Sun orbits within the disk of a barred spiral galaxy. The Solar System lies far from its crowded centre, in a region called the Orion Spur.",
+    "summary": "Our home among the galaxies.",
+    "importance": 0.98,
+    "image": "galaxy",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Our home among the galaxies.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_structure"
+  },
+  {
+    "id": "ent-pillars",
+    "canonicalId": "cosmora:nebula/pillars-of-creation",
+    "slug": "pillars-of-creation",
+    "title": "The Pillars of Creation",
+    "code": "NB–003",
+    "category": "Galaxies & Nebulae",
+    "deckId": "deck-galaxies",
+    "description": "These towers of gas and dust in the Eagle Nebula are stellar nurseries. Infrared observations reveal young stars that visible light cannot easily see through the dust.",
+    "summary": "Where stars are born.",
+    "importance": 0.86,
+    "image": "pillars",
+    "sourceIds": [
+      "src-esa-pillars"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Where stars are born.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_structure"
+  },
+  {
+    "id": "ent-andromeda",
+    "canonicalId": "cosmora:galaxy/andromeda",
+    "slug": "andromeda",
+    "title": "Andromeda Galaxy",
+    "code": "GX–002",
+    "category": "Spiral Galaxies",
+    "deckId": "deck-galaxies",
+    "description": "The Andromeda Galaxy (M31) is the largest member of the Local Group and offers a panoramic outside view of spiral galaxy structure.",
+    "summary": "The closest major spiral galaxy to our own.",
+    "importance": 0.9,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-andromeda"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The closest major spiral galaxy to our own.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_structure"
+  },
+  {
+    "id": "ent-saturn",
+    "canonicalId": "cosmora:planet/saturn",
+    "slug": "saturn",
+    "title": "Saturn",
+    "code": "PS–006",
+    "category": "Planetary Systems",
+    "deckId": "deck-moons",
+    "description": "Saturn’s rings are made mainly of countless pieces of water ice. Voyager 1 passed the planet in 1980, returning close views of the rings and the moon Titan.",
+    "summary": "The jewel of the outer Solar System.",
+    "importance": 0.8,
+    "image": "saturn",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The jewel of the outer Solar System.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-titan",
+    "canonicalId": "cosmora:moon/titan",
+    "slug": "titan",
+    "title": "Titan",
+    "code": "MN–001",
+    "category": "Natural Satellites",
+    "deckId": "deck-moons",
+    "description": "Titan is the only known moon with a dense atmosphere and stable surface liquids, studied by Voyager 1 and the Cassini–Huygens mission.",
+    "summary": "Saturn's hazy moon of liquid hydrocarbon lakes.",
+    "importance": 0.82,
+    "image": null,
+    "sourceIds": [
+      "src-nasa-titan"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Saturn's hazy moon of liquid hydrocarbon lakes.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "proposed",
+    "verificationStatus": "needs_review",
+    "entityType": "astronomical_object"
+  },
+  {
+    "id": "ent-grav-waves",
+    "canonicalId": "cosmora:phenomenon/gravitational-waves",
+    "slug": "gravitational-waves",
+    "title": "Gravitational Waves",
+    "code": "CP–005",
+    "category": "Cosmic Phenomena",
+    "deckId": "deck-phenomena",
+    "description": "Compact objects such as black holes and neutron stars can produce detectable gravitational waves as they spiral together. These signals reveal events that may be difficult to observe with light alone.",
+    "summary": "Ripples traveling through spacetime.",
+    "importance": 0.88,
+    "image": "nebula",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Ripples traveling through spacetime.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "phenomenon"
+  },
+  {
+    "id": "ent-voyager-1",
+    "canonicalId": "cosmora:mission/voyager-1",
+    "slug": "voyager-1",
+    "title": "Voyager 1",
+    "code": "MS–007",
+    "category": "Exploration",
+    "deckId": "deck-missions",
+    "description": "Launched in 1977, Voyager 1 flew past Jupiter and Saturn before crossing into interstellar space in 2012. Its Golden Record carries sounds and images from Earth.",
+    "summary": "Humanity’s distant messenger.",
+    "importance": 0.9,
+    "image": "voyager",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Humanity’s distant messenger.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "mission"
+  },
+  {
+    "id": "ent-eht",
+    "canonicalId": "cosmora:mission/event-horizon-telescope",
+    "slug": "event-horizon-telescope",
+    "title": "Event Horizon Telescope",
+    "code": "OB–002",
+    "category": "Observatories",
+    "deckId": "deck-missions",
+    "description": "The Event Horizon Telescope links radio observatories across the world. Combining their measurements makes it possible to resolve structures that no single dish could see.",
+    "summary": "An Earth-sized eye on the sky.",
+    "importance": 0.88,
+    "image": "telescope",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "An Earth-sized eye on the sky.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "instrument"
+  },
+  {
+    "id": "ent-general-relativity",
+    "canonicalId": "cosmora:law/general-relativity",
+    "slug": "general-relativity",
+    "title": "General Relativity",
+    "code": "PH–001",
+    "category": "Laws of Nature",
+    "deckId": "deck-physics",
+    "description": "Matter and energy curve spacetime, and that curvature governs how objects and light move. The theory predicts black holes, gravitational waves, and the bending of light.",
+    "summary": "Gravity as the curvature of spacetime.",
+    "importance": 0.96,
+    "image": "relativity",
+    "sourceIds": [
+      "src-eht",
+      "src-ligo-gw"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "Gravity as the curvature of spacetime.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "scientific_law"
+  },
+  {
+    "id": "ent-einstein",
+    "canonicalId": "cosmora:physicist/albert-einstein",
+    "slug": "albert-einstein",
+    "title": "Albert Einstein",
+    "code": "PH–002",
+    "category": "Physicists",
+    "deckId": "deck-physics",
+    "description": "Einstein published his field equations for general relativity in 1915, changing how physicists understand space, time, and gravity.",
+    "summary": "The physicist who reshaped gravity.",
+    "importance": 0.92,
+    "image": "einstein",
+    "sourceIds": [
+      "src-einstein-1915"
+    ],
+    "externalIds": {},
+    "facts": [
+      {
+        "field": "summary",
+        "value": "The physicist who reshaped gravity.",
+        "unit": null,
+        "sourceId": "src-cosmora-editorial",
+        "originalSourceField": "editorial.d2a",
+        "referenceId": null,
+        "factKind": "editorial_description",
+        "verificationStatus": "needs_review",
+        "alternatives": [],
+        "note": null
+      }
+    ],
+    "curationStatus": "approved",
+    "verificationStatus": "needs_review",
+    "entityType": "person"
+  }
+]

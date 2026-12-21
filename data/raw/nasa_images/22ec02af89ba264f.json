@@ -1,0 +1,15 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:51.151217+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Sagittarius+A%2A&media_type=image&page_size=1",
+      "items": [],
+      "metadata": {
+        "total_hits": 0
+      }
+    }
+  }
+}

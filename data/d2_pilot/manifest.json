@@ -1,0 +1,23 @@
+{
+  "datasetVersion": "1.0.0-d2a-pilot",
+  "generatedAt": "2026-12-21T22:34:50.184384+00:00",
+  "isPrototype": true,
+  "sourceSnapshotDates": {
+    "exoplanetArchive": "2026-12-21",
+    "nasaImages": "2026-12-21",
+    "gaiaRelease": "gaiadr3"
+  },
+  "entityCount": 20,
+  "verifiedEntityCount": 0,
+  "unverifiedEntityCount": 20,
+  "relationshipCount": 17,
+  "verifiedRelationshipCount": 0,
+  "pendingRelationshipCount": 17,
+  "artworkCount": 19,
+  "validationStatus": "passed",
+  "notes": [
+    "D2-A isolated 20-entity pilot dataset. NOT merged into data/generated/ production snapshot.",
+    "All 20 entities and 17 relationships remain needs_review awaiting human editorial verification.",
+    "SIMBAD TAP upstream returned 404/timeouts in D1.2; Wikidata requires COSMORA_CONTACT env var."
+  ]
+}

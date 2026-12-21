@@ -1,0 +1,66 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:51.639812+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Sagittarius+A&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000137/collection.json",
+          "data": [
+            {
+              "album": [
+                "Test"
+              ],
+              "center": "GSFC",
+              "date_created": "2017-12-08T00:00:00Z",
+              "description": "This stunning image, captured by the NASA/ESA Hubble Space Telescope’s Advanced Camera for Surveys (ACS), shows part of the sky in the constellation of Sagittarius (The Archer). The region is rendered in exquisite detail — deep red and bright blue stars are scattered across the frame, set against a background of thousands of more distant stars and galaxies. Two features are particularly striking: the colors of the stars, and the dramatic crosses that burst from the centers of the brightest bodies.  While some of the colors in this frame have been enhanced and tweaked during the process of creating the image from the observational data, different stars do indeed glow in different colors. Stars differ in color according to their surface temperature: very hot stars are blue or white, while cooler stars are redder. They may be cooler because they are smaller, or because they are very old and have entered the red giant phase, when an old star expands and cools dramatically as its core collapses.  The crosses are nothing to do with the stars themselves, and, because Hubble orbits above Earth’s atmosphere, nor are they due to any kind of atmospheric disturbance. They are actually known as diffraction spikes, and are caused by the structure of the telescope itself.  Like all big modern telescopes, Hubble uses mirrors to capture light and form images. Its secondary mirror is supported by struts, called telescope spiders, arranged in a cross formation, and they diffract the incoming light. Diffraction is the slight bending of light as it passes near the edge of an object. Every cross in this image is due to a single set of struts within Hubble itself! Whilst the spikes are technically an inaccuracy, many astrophotographers choose to emphasize and celebrate them as a beautiful feature of their images.  Image credit: ESA/Hubble &amp; NASA  <b><a href=\"http://www.nasa.gov/audience/formedia/features/MP_Photo_Guidelines.html\" rel=\"nofollow\">NASA image use policy.</a></b>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b> enables NASA’s mission through four scientific endeavors: Earth Science, Heliophysics, Solar System Exploration, and Astrophysics. Goddard plays a leading role in NASA’s accomplishments by contributing compelling scientific knowledge to advance the Agency’s mission.  <b>Follow us on <a href=\"http://twitter.com/NASAGoddardPix\" rel=\"nofollow\">Twitter</a></b>  <b>Like us on <a href=\"http://www.facebook.com/pages/Greenbelt-MD/NASA-Goddard/395013845897?ref=tsd\" rel=\"nofollow\">Facebook</a></b>  <b>Find us on <a href=\"http://instagrid.me/nasagoddard/?vm=grid\" rel=\"nofollow\">Instagram</a></b> ",
+              "keywords": [
+                "Hubble's Slice of Sagittarius"
+              ],
+              "location": "Greenbelt, MD",
+              "media_type": "image",
+              "nasa_id": "GSFC_20171208_Archive_e000137",
+              "title": "Hubble's Slice of Sagittarius"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000137/GSFC_20171208_Archive_e000137~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 70000,
+              "height": 324
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000137/GSFC_20171208_Archive_e000137~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 70000,
+              "height": 324
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000137/GSFC_20171208_Archive_e000137~orig.jpg",
+              "rel": "canonical",
+              "render": "image"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 41
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Sagittarius+A&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

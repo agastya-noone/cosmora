@@ -1,0 +1,1225 @@
+schemaVersion: "1.0.0"
+note: >
+  COSMORA Phase D1 curated entity registry (132 total candidates across 8 decks).
+  The 11 existing landing-page entities are marked curationStatus=approved and
+  verificationStatus=needs_review for pilot enrichment. All remaining 121
+  candidates are marked curationStatus=proposed and verificationStatus=unverified.
+  External catalogue IDs are intentionally empty until retrieved and verified
+  through source adapters.
+
+entities:
+  # ── 01 · BLACK HOLES & SINGULARITIES (16) ───────────────────────────────────
+  - id: "cosmora:black-hole/sagittarius-a-star"
+    legacyId: ent-sgr-a
+    name: "Sagittarius A*"
+    deckId: deck-black-holes
+    category: "Black Holes"
+    rationale: "Existing prototype entity; supermassive black hole at the Milky Way centre."
+    aliases: ["Sgr A*"]
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:black-hole/m87-star"
+    name: "M87*"
+    deckId: deck-black-holes
+    category: "Black Holes"
+    rationale: "First black hole shadow directly imaged by the Event Horizon Telescope."
+    aliases: ["Messier 87*", "Virgo A*"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/cygnus-x-1"
+    name: "Cygnus X-1"
+    deckId: deck-black-holes
+    category: "Stellar Black Holes"
+    rationale: "Landmark first widely accepted stellar-mass black hole candidate."
+    aliases: ["Cyg X-1"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/ton-618"
+    name: "TON 618"
+    deckId: deck-black-holes
+    category: "Quasars"
+    rationale: "Luminous quasar hosting one of the most massive known black holes."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/gw150914-remnant"
+    name: "GW150914 Black Hole Merger"
+    deckId: deck-black-holes
+    category: "Binary Black Holes"
+    rationale: "First direct gravitational-wave detection of a binary black hole merger."
+    aliases: ["GW150914"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/event-horizon"
+    name: "Event Horizon"
+    deckId: deck-black-holes
+    category: "Concepts"
+    rationale: "Defining causal boundary of a black hole."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/accretion-disk"
+    name: "Accretion Disk"
+    deckId: deck-black-holes
+    category: "Structures"
+    rationale: "Rotating disk of heated matter spiraling into compact objects."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/hawking-radiation"
+    name: "Hawking Radiation"
+    deckId: deck-black-holes
+    category: "Theoretical"
+    rationale: "Predicted thermal radiation near black hole event horizons."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/schwarzschild-radius"
+    name: "Schwarzschild Radius"
+    deckId: deck-black-holes
+    category: "Concepts"
+    rationale: "Characteristic radius defining a non-rotating black hole horizon."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/kerr-black-hole"
+    name: "Kerr Black Hole"
+    deckId: deck-black-holes
+    category: "Theoretical"
+    rationale: "Exact rotating black hole solution in general relativity."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/singularity"
+    name: "Gravitational Singularity"
+    deckId: deck-black-holes
+    category: "Concepts"
+    rationale: "Region where classical spacetime curvature diverges."
+    aliases: ["Singularity"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/ergosphere"
+    name: "Ergosphere"
+    deckId: deck-black-holes
+    category: "Structures"
+    rationale: "Frame-dragging region outside the horizon of a rotating black hole."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/photon-sphere"
+    name: "Photon Sphere"
+    deckId: deck-black-holes
+    category: "Structures"
+    rationale: "Unstable orbital shell where light curves around a black hole."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/spaghettification"
+    name: "Tidal Disruption (Spaghettification)"
+    deckId: deck-black-holes
+    category: "Phenomena"
+    rationale: "Extreme tidal stretching near compact gravitational wells."
+    aliases: ["Spaghettification"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/centaurus-a"
+    name: "Centaurus A Black Hole"
+    deckId: deck-black-holes
+    category: "Supermassive Black Holes"
+    rationale: "Active galactic nucleus driving prominent relativistic jets."
+    aliases: ["Cen A"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:black-hole/primordial-black-hole"
+    name: "Primordial Black Hole"
+    deckId: deck-black-holes
+    category: "Theoretical"
+    rationale: "Hypothesized black holes formed in the early universe."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 02 · STARS & STELLAR EVOLUTION (16) ─────────────────────────────────────
+  - id: "cosmora:star/neutron-stars"
+    legacyId: ent-neutron-stars
+    name: "Neutron Stars"
+    deckId: deck-stars
+    category: "Stellar Evolution"
+    rationale: "Existing prototype entity; ultra-dense remnants of core-collapse supernovae."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:star/sun"
+    name: "The Sun"
+    deckId: deck-stars
+    category: "Main Sequence Stars"
+    rationale: "Our host star and benchmark for stellar astrophysics."
+    aliases: ["Sol"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/betelgeuse"
+    name: "Betelgeuse"
+    deckId: deck-stars
+    category: "Red Supergiants"
+    rationale: "Prominent red supergiant illustrating late-stage massive star evolution."
+    aliases: ["Alpha Orionis"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/proxima-centauri"
+    name: "Proxima Centauri"
+    deckId: deck-stars
+    category: "Red Dwarfs"
+    rationale: "Nearest known star to the Solar System."
+    aliases: ["Alpha Centauri C"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/sirius-a"
+    name: "Sirius A"
+    deckId: deck-stars
+    category: "Main Sequence Stars"
+    rationale: "Brightest star in Earth's night sky."
+    aliases: ["Alpha Canis Majoris A"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/sirius-b"
+    name: "Sirius B"
+    deckId: deck-stars
+    category: "White Dwarfs"
+    rationale: "Canonical nearby white dwarf remnant in a binary system."
+    aliases: ["Alpha Canis Majoris B"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/vega"
+    name: "Vega"
+    deckId: deck-stars
+    category: "Main Sequence Stars"
+    rationale: "Rapidly rotating A-type star historically used as photometric zero point."
+    aliases: ["Alpha Lyrae"]
+    externalIds: {}
+    externalIdsVerified: false
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/polaris"
+    name: "Polaris"
+    deckId: deck-stars
+    category: "Cepheid Variables"
+    rationale: "North Star and bright classical Cepheid variable."
+    aliases: ["Alpha Ursae Minoris"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/rigel"
+    name: "Rigel"
+    deckId: deck-stars
+    category: "Blue Supergiants"
+    rationale: "Luminous blue supergiant in Orion."
+    aliases: ["Beta Orionis"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/eta-carinae"
+    name: "Eta Carinae"
+    deckId: deck-stars
+    category: "Luminous Blue Variables"
+    rationale: "Unstable massive binary surrounded by the Homunculus Nebula."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/uy-scuti"
+    name: "UY Scuti"
+    deckId: deck-stars
+    category: "Red Supergiants"
+    rationale: "Illustrative extreme-radius red supergiant."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/crab-pulsar"
+    name: "Crab Pulsar"
+    deckId: deck-stars
+    category: "Pulsars"
+    rationale: "Young neutron star powering the Crab Nebula."
+    aliases: ["PSR B0531+21"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/magnetar"
+    name: "Magnetars"
+    deckId: deck-stars
+    category: "Neutron Stars"
+    rationale: "Neutron stars with extraordinarily strong magnetic fields."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/brown-dwarf"
+    name: "Brown Dwarfs"
+    deckId: deck-stars
+    category: "Substellar Objects"
+    rationale: "Bridge between massive gas giants and low-mass hydrogen-fusing stars."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/hertzsprung-russell-diagram"
+    name: "Main Sequence"
+    deckId: deck-stars
+    category: "Stellar Phases"
+    rationale: "Core hydrogen-burning phase defining the bulk of stellar lifetimes."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:star/protostar"
+    name: "Protostars"
+    deckId: deck-stars
+    category: "Star Formation"
+    rationale: "Collapsing dense molecular cloud cores prior to main-sequence ignition."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 03 · EXOPLANETS & ALIEN WORLDS (20) ─────────────────────────────────────
+  - id: "cosmora:exoplanet-system/trappist-1"
+    legacyId: ent-trappist-1
+    name: "TRAPPIST-1"
+    deckId: deck-exoplanets
+    category: "Exoplanets"
+    rationale: "Existing prototype entity; compact system of seven rocky planets."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:exoplanet/trappist-1e"
+    name: "TRAPPIST-1e"
+    deckId: deck-exoplanets
+    category: "Temperate Rocky Worlds"
+    rationale: "Key temperate terrestrial exoplanet in the TRAPPIST-1 system."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/proxima-centauri-b"
+    name: "Proxima Centauri b"
+    deckId: deck-exoplanets
+    category: "Temperate Rocky Worlds"
+    rationale: "Nearest known exoplanet to Earth."
+    aliases: ["Proxima b"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/51-pegasi-b"
+    name: "51 Pegasi b"
+    deckId: deck-exoplanets
+    category: "Hot Jupiters"
+    rationale: "First exoplanet discovered orbiting a Sun-like star (1995)."
+    aliases: ["Dimidium"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/kepler-186f"
+    name: "Kepler-186f"
+    deckId: deck-exoplanets
+    category: "Earth-Sized Exoplanets"
+    rationale: "First Earth-size exoplanet identified in a star's habitable zone."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/kepler-452b"
+    name: "Kepler-452b"
+    deckId: deck-exoplanets
+    category: "Super-Earths"
+    rationale: "Super-Earth candidate orbiting a Sun-like star."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/kepler-22b"
+    name: "Kepler-22b"
+    deckId: deck-exoplanets
+    category: "Ocean / Sub-Neptune Candidates"
+    rationale: "Early Kepler habitable-zone exoplanet discovery."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/kepler-16b"
+    name: "Kepler-16b"
+    deckId: deck-exoplanets
+    category: "Circumbinary Planets"
+    rationale: "First confirmed transiting circumbinary planet."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/hd-189733b"
+    name: "HD 189733 b"
+    deckId: deck-exoplanets
+    category: "Hot Jupiters"
+    rationale: "Deep-blue hot Jupiter studied extensively via transmission spectroscopy."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/hd-209458b"
+    name: "HD 209458 b"
+    deckId: deck-exoplanets
+    category: "Hot Jupiters"
+    rationale: "First transiting exoplanet and early atmospheric characterization target."
+    aliases: ["Osiris"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/55-cancri-e"
+    name: "55 Cancri e"
+    deckId: deck-exoplanets
+    category: "Ultra-Short-Period Worlds"
+    rationale: "Extreme lava-world super-Earth orbiting very close to its star."
+    aliases: ["Janssen"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/k2-18b"
+    name: "K2-18 b"
+    deckId: deck-exoplanets
+    category: "Sub-Neptunes"
+    rationale: "Temperate sub-Neptune actively studied for atmospheric composition."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/wasp-12b"
+    name: "WASP-12 b"
+    deckId: deck-exoplanets
+    category: "Ultra-Hot Jupiters"
+    rationale: "Tidally distorted giant planet losing mass to its host star."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/wasp-39b"
+    name: "WASP-39 b"
+    deckId: deck-exoplanets
+    category: "Hot Saturns"
+    rationale: "Key JWST atmospheric spectroscopy benchmark."
+    aliases: ["Bocaprins"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/lhs-1140b"
+    name: "LHS 1140 b"
+    deckId: deck-exoplanets
+    category: "Super-Earths"
+    rationale: "Temperate rocky or water-rich super-Earth orbiting a red dwarf."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/toi-700d"
+    name: "TOI-700 d"
+    deckId: deck-exoplanets
+    category: "Earth-Sized Exoplanets"
+    rationale: "First Earth-size habitable-zone world discovered by TESS."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/gliese-667cc"
+    name: "Gliese 667 Cc"
+    deckId: deck-exoplanets
+    category: "Super-Earths"
+    rationale: "Habitable-zone super-Earth inside a triple-star system."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/psr-b1257-12b"
+    name: "PSR B1257+12 b"
+    deckId: deck-exoplanets
+    category: "Pulsar Planets"
+    rationale: "Among the very first confirmed exoplanets (orbiting a pulsar)."
+    aliases: ["Draugr"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/hr-8799b"
+    name: "HR 8799 b"
+    deckId: deck-exoplanets
+    category: "Directly Imaged Planets"
+    rationale: "Member of the first directly imaged multi-planet system."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:exoplanet/rogue-planets"
+    name: "Rogue Planets"
+    deckId: deck-exoplanets
+    category: "Free-Floating Worlds"
+    rationale: "Planetary-mass objects unbound to any host star."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 04 · GALAXIES & NEBULAE (16) ────────────────────────────────────────────
+  - id: "cosmora:galaxy/the-milky-way"
+    legacyId: ent-milky-way
+    name: "The Milky Way"
+    deckId: deck-galaxies
+    category: "Galaxies"
+    rationale: "Existing prototype entity; our home barred spiral galaxy."
+    aliases: ["Milky Way Galaxy"]
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:nebula/pillars-of-creation"
+    legacyId: ent-pillars
+    name: "The Pillars of Creation"
+    deckId: deck-galaxies
+    category: "Galaxies & Nebulae"
+    rationale: "Existing prototype entity; star-forming columns in the Eagle Nebula."
+    aliases: ["Eagle Nebula Pillars"]
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:galaxy/andromeda"
+    name: "Andromeda Galaxy"
+    deckId: deck-galaxies
+    category: "Spiral Galaxies"
+    rationale: "Nearest major spiral galaxy to the Milky Way."
+    aliases: ["M31", "NGC 224"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/triangulum"
+    name: "Triangulum Galaxy"
+    deckId: deck-galaxies
+    category: "Spiral Galaxies"
+    rationale: "Third-largest member of the Local Group."
+    aliases: ["M33"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/large-magellanic-cloud"
+    name: "Large Magellanic Cloud"
+    deckId: deck-galaxies
+    category: "Satellite Galaxies"
+    rationale: "Brightest satellite galaxy of the Milky Way."
+    aliases: ["LMC"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/whirlpool"
+    name: "Whirlpool Galaxy"
+    deckId: deck-galaxies
+    category: "Spiral Galaxies"
+    rationale: "Classic grand-design spiral interacting with a companion."
+    aliases: ["M51"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/sombrero"
+    name: "Sombrero Galaxy"
+    deckId: deck-galaxies
+    category: "Spiral Galaxies"
+    rationale: "Notable dust-lane galaxy with a prominent central bulge."
+    aliases: ["M104"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/ic-1101"
+    name: "IC 1101"
+    deckId: deck-galaxies
+    category: "Elliptical Galaxies"
+    rationale: "Giant elliptical galaxy illustrating upper scale of galactic structures."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/antennae"
+    name: "Antennae Galaxies"
+    deckId: deck-galaxies
+    category: "Interacting Galaxies"
+    rationale: "Prototype example of colliding galaxies triggering starbursts."
+    aliases: ["NGC 4038/4039"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/orion"
+    name: "Orion Nebula"
+    deckId: deck-galaxies
+    category: "Emission Nebulae"
+    rationale: "Nearest massive star-forming region visible to the naked eye."
+    aliases: ["M42"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/crab"
+    name: "Crab Nebula"
+    deckId: deck-galaxies
+    category: "Supernova Remnants"
+    rationale: "Remnant of the historically recorded SN 1054 supernova."
+    aliases: ["M1"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/carina"
+    name: "Carina Nebula"
+    deckId: deck-galaxies
+    category: "Emission Nebulae"
+    rationale: "Vast star-forming complex imaged extensively by Hubble and JWST."
+    aliases: ["NGC 3372"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/ring"
+    name: "Ring Nebula"
+    deckId: deck-galaxies
+    category: "Planetary Nebulae"
+    rationale: "Canonical planetary nebula formed by a dying Sun-like star."
+    aliases: ["M57"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/helix"
+    name: "Helix Nebula"
+    deckId: deck-galaxies
+    category: "Planetary Nebulae"
+    rationale: "One of the closest bright planetary nebulae to Earth."
+    aliases: ["NGC 7293"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:nebula/horsehead"
+    name: "Horsehead Nebula"
+    deckId: deck-galaxies
+    category: "Dark Nebulae"
+    rationale: "Iconic dark molecular cloud silhouetted against glowing gas."
+    aliases: ["Barnard 33"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:galaxy/local-group"
+    name: "Local Group"
+    deckId: deck-galaxies
+    category: "Galaxy Groups"
+    rationale: "Gravitationally bound group containing the Milky Way and Andromeda."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 05 · MOONS & PLANETARY SYSTEMS (16) ─────────────────────────────────────
+  - id: "cosmora:planet/saturn"
+    legacyId: ent-saturn
+    name: "Saturn"
+    deckId: deck-moons
+    category: "Planetary Systems"
+    rationale: "Existing prototype entity; iconic ringed gas giant visited by Voyager 1."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:planet/jupiter"
+    name: "Jupiter"
+    deckId: deck-moons
+    category: "Gas Giants"
+    rationale: "Largest planet in the Solar System."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:planet/mars"
+    name: "Mars"
+    deckId: deck-moons
+    category: "Terrestrial Planets"
+    rationale: "Primary target for planetary habitability and surface exploration."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:planet/earth"
+    name: "Earth"
+    deckId: deck-moons
+    category: "Terrestrial Planets"
+    rationale: "Baseline world for comparative planetology."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:planet/venus"
+    name: "Venus"
+    deckId: deck-moons
+    category: "Terrestrial Planets"
+    rationale: "Runaway greenhouse reference case."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:planet/uranus"
+    name: "Uranus"
+    deckId: deck-moons
+    category: "Ice Giants"
+    rationale: "Ice giant notable for its extreme axial tilt."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:planet/neptune"
+    name: "Neptune"
+    deckId: deck-moons
+    category: "Ice Giants"
+    rationale: "Outermost major planet of the Solar System."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/the-moon"
+    name: "The Moon"
+    deckId: deck-moons
+    category: "Natural Satellites"
+    rationale: "Earth's only natural satellite and site of human landings."
+    aliases: ["Luna"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/europa"
+    name: "Europa"
+    deckId: deck-moons
+    category: "Ocean Worlds"
+    rationale: "Icy Galilean moon of Jupiter with subsurface ocean evidence."
+    aliases: ["Jupiter II"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/enceladus"
+    name: "Enceladus"
+    deckId: deck-moons
+    category: "Ocean Worlds"
+    rationale: "Cryovolcanic moon of Saturn ejecting water-rich plumes."
+    aliases: ["Saturn II"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/titan"
+    name: "Titan"
+    deckId: deck-moons
+    category: "Natural Satellites"
+    rationale: "Saturn's largest moon with dense atmosphere and surface liquids."
+    aliases: ["Saturn VI"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/io"
+    name: "Io"
+    deckId: deck-moons
+    category: "Volcanic Moons"
+    rationale: "Most volcanically active body in the Solar System."
+    aliases: ["Jupiter I"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/ganymede"
+    name: "Ganymede"
+    deckId: deck-moons
+    category: "Natural Satellites"
+    rationale: "Largest moon in the Solar System with an intrinsic magnetic field."
+    aliases: ["Jupiter III"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:moon/triton"
+    name: "Triton"
+    deckId: deck-moons
+    category: "Captured Moons"
+    rationale: "Retrograde moon of Neptune showing active geysers."
+    aliases: ["Neptune I"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:dwarf-planet/pluto"
+    name: "Pluto"
+    deckId: deck-moons
+    category: "Kuiper Belt Objects"
+    rationale: "Flagship Kuiper Belt dwarf planet visited by New Horizons."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:region/kuiper-belt"
+    name: "Kuiper Belt"
+    deckId: deck-moons
+    category: "Orbital Regions"
+    rationale: "Circumstellar icy disc beyond Neptune."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 06 · COSMIC PHENOMENA (16) ──────────────────────────────────────────────
+  - id: "cosmora:phenomenon/gravitational-waves"
+    legacyId: ent-grav-waves
+    name: "Gravitational Waves"
+    deckId: deck-phenomena
+    category: "Cosmic Phenomena"
+    rationale: "Existing prototype entity; ripples in spacetime from accelerating masses."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:phenomenon/cosmic-microwave-background"
+    name: "Cosmic Microwave Background"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Relic thermal radiation from the early universe."
+    aliases: ["CMB"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/gravitational-lensing"
+    name: "Gravitational Lensing"
+    deckId: deck-phenomena
+    category: "Relativistic Optics"
+    rationale: "Deflection of distant light by foreground mass."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/supernova"
+    name: "Supernovae"
+    deckId: deck-phenomena
+    category: "Stellar Explosions"
+    rationale: "Cataclysmic explosions dispersing heavy elements into the cosmos."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/kilonova"
+    name: "Kilonovae"
+    deckId: deck-phenomena
+    category: "Transients"
+    rationale: "Heavy-element-producing mergers of neutron stars."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/gamma-ray-burst"
+    name: "Gamma-Ray Bursts"
+    deckId: deck-phenomena
+    category: "High-Energy Phenomena"
+    rationale: "Most luminous electromagnetic events known."
+    aliases: ["GRB"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/fast-radio-burst"
+    name: "Fast Radio Bursts"
+    deckId: deck-phenomena
+    category: "Radio Transients"
+    rationale: "Millisecond extragalactic radio pulses."
+    aliases: ["FRB"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/redshift"
+    name: "Cosmological Redshift"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Stretching of light wavelengths due to cosmic expansion."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/dark-matter"
+    name: "Dark Matter"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Non-luminous matter inferred from galactic and cosmological gravity."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/dark-energy"
+    name: "Dark Energy"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Name for the driver of accelerated cosmic expansion."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/big-bang"
+    name: "The Big Bang"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Standard cosmological framework for the early universe."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/cosmic-inflation"
+    name: "Cosmic Inflation"
+    deckId: deck-phenomena
+    category: "Cosmology"
+    rationale: "Hypothesized epoch of rapid early expansion."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/cosmic-rays"
+    name: "Cosmic Rays"
+    deckId: deck-phenomena
+    category: "High-Energy Particles"
+    rationale: "High-energy particles traversing interstellar space."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/time-dilation"
+    name: "Gravitational Time Dilation"
+    deckId: deck-phenomena
+    category: "Relativity"
+    rationale: "Clock-rate variation across gravitational potentials."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/solar-wind"
+    name: "Solar Wind"
+    deckId: deck-phenomena
+    category: "Heliophysics"
+    rationale: "Stream of charged particles shaping planetary magnetospheres."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:phenomenon/aurora"
+    name: "Auroras"
+    deckId: deck-phenomena
+    category: "Magnetospheric Phenomena"
+    rationale: "Optical emission from charged particles interacting with atmospheres."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 07 · SPACE MISSIONS & EXPLORATION (16) ──────────────────────────────────
+  - id: "cosmora:mission/voyager-1"
+    legacyId: ent-voyager-1
+    name: "Voyager 1"
+    deckId: deck-missions
+    category: "Exploration"
+    rationale: "Existing prototype entity; farthest human-made spacecraft."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:mission/event-horizon-telescope"
+    legacyId: ent-eht
+    name: "Event Horizon Telescope"
+    deckId: deck-missions
+    category: "Observatories"
+    rationale: "Existing prototype entity; global VLBI array."
+    aliases: ["EHT"]
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:mission/jwst"
+    name: "James Webb Space Telescope"
+    deckId: deck-missions
+    category: "Space Observatories"
+    rationale: "Premier infrared space telescope studying early galaxies and exoplanets."
+    aliases: ["JWST"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/hubble"
+    name: "Hubble Space Telescope"
+    deckId: deck-missions
+    category: "Space Observatories"
+    rationale: "Iconic optical/UV space observatory operating since 1990."
+    aliases: ["HST"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/voyager-2"
+    name: "Voyager 2"
+    deckId: deck-missions
+    category: "Outer Solar System Probes"
+    rationale: "Only spacecraft to visit Uranus and Neptune."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/cassini-huygens"
+    name: "Cassini–Huygens"
+    deckId: deck-missions
+    category: "Planetary Orbiters"
+    rationale: "Orbital study of Saturn and landing on Titan."
+    aliases: ["Cassini"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/new-horizons"
+    name: "New Horizons"
+    deckId: deck-missions
+    category: "Kuiper Belt Probes"
+    rationale: "First flyby of Pluto and Arrokoth."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/gaia"
+    name: "Gaia"
+    deckId: deck-missions
+    category: "Astrometry Missions"
+    rationale: "ESA mission charting over a billion Milky Way stars."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/kepler"
+    name: "Kepler Space Telescope"
+    deckId: deck-missions
+    category: "Exoplanet Surveys"
+    rationale: "Transit mission that discovered thousands of exoplanets."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/tess"
+    name: "TESS"
+    deckId: deck-missions
+    category: "Exoplanet Surveys"
+    rationale: "All-sky survey hunting transiting exoplanets around bright stars."
+    aliases: ["Transiting Exoplanet Survey Satellite"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/ligo"
+    name: "LIGO"
+    deckId: deck-missions
+    category: "Observatories"
+    rationale: "Laser interferometer observatory detecting gravitational waves."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/apollo-11"
+    name: "Apollo 11"
+    deckId: deck-missions
+    category: "Human Spaceflight"
+    rationale: "First crewed lunar landing mission."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/perseverance"
+    name: "Perseverance Rover"
+    deckId: deck-missions
+    category: "Planetary Rovers"
+    rationale: "Astrobiology rover exploring Jezero Crater on Mars."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/juno"
+    name: "Juno"
+    deckId: deck-missions
+    category: "Planetary Orbiters"
+    rationale: "Polar orbiter mapping Jupiter's interior and magnetosphere."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/parker-solar-probe"
+    name: "Parker Solar Probe"
+    deckId: deck-missions
+    category: "Heliophysics Missions"
+    rationale: "Spacecraft sampling the Sun's corona directly."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:mission/chandra"
+    name: "Chandra X-ray Observatory"
+    deckId: deck-missions
+    category: "Space Observatories"
+    rationale: "High-resolution X-ray observatory for compact objects and hot gas."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+
+  # ── 08 · PHYSICISTS & LAWS OF THE UNIVERSE (16) ─────────────────────────────
+  - id: "cosmora:law/general-relativity"
+    legacyId: ent-general-relativity
+    name: "General Relativity"
+    deckId: deck-physics
+    category: "Laws of Nature"
+    rationale: "Existing prototype entity; geometric theory of gravitation."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:physicist/albert-einstein"
+    legacyId: ent-einstein
+    name: "Albert Einstein"
+    deckId: deck-physics
+    category: "Physicists"
+    rationale: "Existing prototype entity; formulated special and general relativity."
+    aliases: []
+    externalIds: {}
+    curationStatus: approved
+    verificationStatus: needs_review
+  - id: "cosmora:physicist/isaac-newton"
+    name: "Isaac Newton"
+    deckId: deck-physics
+    category: "Physicists"
+    rationale: "Formulated classical mechanics and universal gravitation."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/johannes-kepler"
+    name: "Johannes Kepler"
+    deckId: deck-physics
+    category: "Astronomers"
+    rationale: "Discovered the empirical laws of planetary motion."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/galileo-galilei"
+    name: "Galileo Galilei"
+    deckId: deck-physics
+    category: "Astronomers"
+    rationale: "Pioneered telescopic astronomy."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/edwin-hubble"
+    name: "Edwin Hubble"
+    deckId: deck-physics
+    category: "Astronomers"
+    rationale: "Demonstrated extragalactic scale and cosmic expansion."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/stephen-hawking"
+    name: "Stephen Hawking"
+    deckId: deck-physics
+    category: "Physicists"
+    rationale: "Major contributions to black hole thermodynamics and cosmology."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/subrahmanyan-chandrasekhar"
+    name: "Subrahmanyan Chandrasekhar"
+    deckId: deck-physics
+    category: "Astrophysicists"
+    rationale: "Established the mass limit for stable white dwarfs."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/vera-rubin"
+    name: "Vera Rubin"
+    deckId: deck-physics
+    category: "Astronomers"
+    rationale: "Galaxy rotation curve observations supporting dark matter."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/jocelyn-bell-burnell"
+    name: "Jocelyn Bell Burnell"
+    deckId: deck-physics
+    category: "Astrophysicists"
+    rationale: "Co-discovered the first radio pulsars."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/henrietta-swan-leavitt"
+    name: "Henrietta Swan Leavitt"
+    deckId: deck-physics
+    category: "Astronomers"
+    rationale: "Discovered the Cepheid period-luminosity relation."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:physicist/carl-sagan"
+    name: "Carl Sagan"
+    deckId: deck-physics
+    category: "Astrophysicists"
+    rationale: "Planetary scientist and key figure in Voyager outreach."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:law/special-relativity"
+    name: "Special Relativity"
+    deckId: deck-physics
+    category: "Laws of Nature"
+    rationale: "Foundation of modern kinematics and mass-energy equivalence."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:law/universal-gravitation"
+    name: "Law of Universal Gravitation"
+    deckId: deck-physics
+    category: "Laws of Nature"
+    rationale: "Classical inverse-square law of gravity."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:law/keplers-laws"
+    name: "Kepler's Laws of Planetary Motion"
+    deckId: deck-physics
+    category: "Laws of Nature"
+    rationale: "Orbital geometry and period-distance laws."
+    aliases: []
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified
+  - id: "cosmora:law/hubbles-law"
+    name: "Hubble–Lemaître Law"
+    deckId: deck-physics
+    category: "Laws of Nature"
+    rationale: "Linear relation between galaxy distance and recession velocity."
+    aliases: ["Hubble's Law"]
+    externalIds: {}
+    curationStatus: proposed
+    verificationStatus: unverified

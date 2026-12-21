@@ -1,4 +1,7 @@
-import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { Suspense, lazy, useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { UniverseLoadingState } from './features/universe/components/UniverseLoadingState'
+
+const UniverseExplorer = lazy(() => import('./features/universe/UniverseExplorer'))
 
 const container = 'mx-auto w-[calc(100%-40px)] max-w-[1280px] sm:w-[calc(100%-80px)] lg:w-[calc(100%-144px)]'
 const meta = 'font-mono text-xs uppercase tracking-[.16em]'
@@ -214,7 +217,7 @@ function Modal({ title, label, children, close }: { title: string; label: string
   </dialog>
 }
 
-type View = { kind: 'search' | 'thread' | 'sources' | 'explorer' } | { kind: 'entity' | 'deck' | 'journey'; id: number }
+type View = { kind: 'search' | 'thread' | 'sources' } | { kind: 'entity' | 'deck' | 'journey'; id: number }
 const navigation = [{ title: 'Explore', href: '#explore' }, { title: 'Decks', href: '#decks' }, { title: 'Journeys', href: '#journeys' }, { title: 'About', href: '#about' }]
 const targets = [['120+', 'Cosmic entities'], ['350+', 'Connections'], ['08', 'Knowledge decks'], ['03', 'Guided journeys']]
 
@@ -276,11 +279,6 @@ export default function App() {
     if (!view && document.activeElement instanceof HTMLElement) overlayTrigger.current = document.activeElement
     setView(next)
   }
-  const openFromMenu = (next: View) => {
-    overlayTrigger.current = menuButton.current
-    setMenu(false)
-    setView(next)
-  }
   const close = () => {
     setView(null)
     requestAnimationFrame(() => overlayTrigger.current?.focus({ preventScroll: true }))
@@ -292,6 +290,30 @@ export default function App() {
   const result = entities.map((item, id) => ({ ...item, id })).filter((item) => normalize(`${item.name} ${item.category} ${item.code}`).includes(normalize(query)))
   const jumpLabel = `${meta} inline-flex min-h-11 items-center gap-2 text-orbit transition-colors hover:text-starlight focus-visible:text-starlight active:text-silver`
   const navState = 'transition-colors hover:text-orbit focus-visible:text-orbit active:text-starlight aria-[current=location]:text-orbit'
+
+  const openUniverse = () => {
+    setMenu(false)
+    setView(null)
+    if (window.location.hash !== '#universe') {
+      window.location.hash = '#universe'
+    } else {
+      setActiveAnchor('#universe')
+    }
+  }
+  const exitUniverse = () => {
+    if (window.location.hash === '#universe') {
+      window.history.pushState(null, '', window.location.pathname + window.location.search)
+    }
+    setActiveAnchor('')
+  }
+
+  if (activeAnchor === '#universe') {
+    return (
+      <Suspense fallback={<UniverseLoadingState />}>
+        <UniverseExplorer onExit={exitUniverse} />
+      </Suspense>
+    )
+  }
 
   return <>
     <a href="#explore" className="sr-only z-30 focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:bg-night focus:p-3">Skip to the discoveries</a>
@@ -309,11 +331,11 @@ export default function App() {
           <nav aria-label="Main navigation" className="hidden items-center gap-9 lg:flex">{navigation.map((item) => <a key={item.title} href={item.href} aria-current={activeAnchor === item.href ? 'location' : undefined} className={`relative flex min-h-11 items-center font-mono text-sm tracking-[.08em] text-silver uppercase after:absolute after:inset-x-0 after:bottom-1 after:h-px after:bg-current after:opacity-0 after:transition-opacity hover:after:opacity-55 aria-[current=location]:after:opacity-100 ${navState}`}>{item.title}</a>)}</nav>
           <div className="flex items-center gap-1 sm:gap-3">
             <button onClick={search} aria-label="Search the atlas" aria-haspopup="dialog" className="grid size-11 place-items-center border border-transparent text-silver transition-colors hover:border-rule hover:text-orbit focus-visible:text-orbit active:bg-panel"><Icon name="search" size={20} /></button>
-            <button type="button" onClick={() => open({ kind: 'explorer' })} className={`${outline} hidden min-h-11 px-4 whitespace-nowrap lg:inline-flex`}>Enter Universe <Icon name="diagonal" size={15} /></button>
+            <button type="button" onClick={openUniverse} className={`${outline} hidden min-h-11 px-4 whitespace-nowrap lg:inline-flex`}>Enter Universe <Icon name="diagonal" size={15} /></button>
             <button ref={menuButton} onClick={() => setMenu(!menu)} aria-label={menu ? 'Close navigation' : 'Open navigation'} aria-expanded={menu} aria-controls="mobile-nav" className="grid size-11 place-items-center border border-rule text-starlight transition-colors hover:border-orbit aria-expanded:border-orbit aria-expanded:text-orbit lg:hidden"><Icon name={menu ? 'close' : 'menu'} /></button>
           </div>
         </div>
-        <nav id="mobile-nav" hidden={!menu} aria-label="Mobile navigation" className={`absolute top-full right-0 left-0 border-b border-rule bg-night px-5 py-3 shadow-2xl lg:hidden ${menu ? 'grid' : 'hidden'}`}>{navigation.map((item) => <a key={item.title} onClick={() => setMenu(false)} href={item.href} aria-current={activeAnchor === item.href ? 'location' : undefined} className={`flex min-h-11 items-center border-b border-rule font-mono text-sm text-silver uppercase ${navState}`}>{item.title}</a>)}<button type="button" onClick={() => openFromMenu({ kind: 'explorer' })} className={`flex min-h-11 items-center gap-3 text-left font-mono text-sm text-orbit uppercase ${navState}`}>Enter Universe <Icon name="diagonal" size={14} /></button></nav>
+        <nav id="mobile-nav" hidden={!menu} aria-label="Mobile navigation" className={`absolute top-full right-0 left-0 border-b border-rule bg-night px-5 py-3 shadow-2xl lg:hidden ${menu ? 'grid' : 'hidden'}`}>{navigation.map((item) => <a key={item.title} onClick={() => setMenu(false)} href={item.href} aria-current={activeAnchor === item.href ? 'location' : undefined} className={`flex min-h-11 items-center border-b border-rule font-mono text-sm text-silver uppercase ${navState}`}>{item.title}</a>)}<button type="button" onClick={openUniverse} className={`flex min-h-11 items-center gap-3 text-left font-mono text-sm text-orbit uppercase ${navState}`}>Enter Universe <Icon name="diagonal" size={14} /></button></nav>
       </header>
       <section aria-labelledby="hero-title" className={`${container} relative flex min-h-[585px] flex-col justify-center pt-16 pb-20 sm:min-h-[624px] lg:min-h-[600px]`}>
         <div className="relative z-1 max-w-[850px]">
@@ -321,7 +343,7 @@ export default function App() {
           <h1 id="hero-title" className="font-display text-[clamp(1.65rem,8vw,5.6rem)] leading-[.88] font-medium tracking-[-.044em] sm:text-[clamp(2.55rem,6.55vw,5.35rem)]"><span className="block">THE UNIVERSE</span><span className="block">IS MORE CONNECTED</span><span className="block text-[#c9bbfa]">THAN YOU THINK.</span></h1>
           <p className="mt-6 max-w-[440px] text-[15px] leading-[1.75] text-[#c4c6d6] sm:mt-7 sm:text-base">An interconnected atlas of cosmic wonders. Explore the stars, discover distant worlds, trace the laws of nature, and uncover the invisible connections that bind our universe together.</p>
           <div className="mt-7 flex flex-wrap gap-3 max-[479px]:[&>a]:w-full max-[479px]:[&>button]:w-full sm:mt-8">
-            <button type="button" onClick={() => open({ kind: 'explorer' })} className={primary}>Explore the Universe <Icon name="arrow" /></button>
+            <button type="button" onClick={openUniverse} className={primary}>Explore the Universe <Icon name="arrow" /></button>
             <button type="button" onClick={() => openJourney(0)} className={outline}>Take a Guided Journey <Icon name="arrow" /></button>
           </div>
         </div>
@@ -460,15 +482,6 @@ export default function App() {
         <div className="mt-6 flex flex-wrap gap-3"><button disabled={chapter === 0} onClick={() => setChapter(chapter - 1)} className={`${outline} disabled:cursor-not-allowed disabled:text-[#85849b]`}>Previous</button><button onClick={() => chapter === item.stops.length - 1 ? close() : setChapter(chapter + 1)} className={primary}>{chapter === item.stops.length - 1 ? 'Finish Journey' : 'Next Chapter'} <Icon name="arrow" /></button></div>
       </Modal>
     })()}
-
-    {view?.kind === 'explorer' && <Modal title="Universe Explorer" label="COSMORA / PLACEHOLDER" close={close}>
-      <p className="text-sm leading-relaxed text-silver">This is a placeholder for the interactive Universe Explorer. The full spatial atlas and graph navigation are not yet implemented.</p>
-      <p className="mt-3 text-sm leading-relaxed text-silver">While it is in development, you can browse the curated discoveries below or trace a connection between two catalogued entities.</p>
-      <div className="mt-6 flex flex-wrap gap-3">
-        <a href="#explore" onClick={() => setView(null)} className={primary}>Browse Featured Discoveries <Icon name="arrow" /></a>
-        <button type="button" onClick={() => open({ kind: 'thread' })} className={outline}>Pull a Thread <Icon name="arrow" /></button>
-      </div>
-    </Modal>}
 
     {view?.kind === 'sources' && <Modal title="Sources & Credits" label="COSMORA / REFERENCE" close={close}>
       <p className="mb-4 text-sm leading-relaxed text-silver">The images on this page are illustrations, not telescope observations. Explore the observatories and missions behind the discoveries:</p>

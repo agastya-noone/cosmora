@@ -1,0 +1,67 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:35:05.907913+00:00",
+  "payload": [
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 150.009,
+      "pl_orbper": 4.230785,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    },
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 147.47238085,
+      "pl_orbper": 4.2307969,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    },
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 146.2018,
+      "pl_orbper": 4.231,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    },
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 193.87532827,
+      "pl_orbper": 4.2307966,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    },
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 148.738,
+      "pl_orbper": 4.23077,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    },
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": null,
+      "pl_bmasse": 149.3801,
+      "pl_orbper": 4.2293,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    }
+  ]
+}

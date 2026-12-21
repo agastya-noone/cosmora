@@ -1,0 +1,78 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:20.718895+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Albert+Einstein&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/iss036e007856/collection.json",
+          "data": [
+            {
+              "center": "JSC",
+              "date_created": "2013-06-15T00:00:00Z",
+              "description": "ISS036-E-007856 (15 June 2013) --- The European Space Agency's Automated Transfer Vehicle-4 (ATV-4) “Albert Einstein” approaches the International Space Station.  The spacecraft went on to successfully dock to the orbital outpost at 2:07 GMT, June 15, 2013, following a ten-day period of free-flight.",
+              "media_type": "image",
+              "nasa_id": "iss036e007856",
+              "title": "ESA Albert Einstein ATV-4 during approach"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/iss036e007856/iss036e007856~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 116000,
+              "height": 853
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss036e007856/iss036e007856~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 39000,
+              "height": 426
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss036e007856/iss036e007856~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 39000,
+              "height": 426
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss036e007856/iss036e007856~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 211000,
+              "height": 1280
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss036e007856/iss036e007856~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 4032,
+              "width": 6048,
+              "size": 1632000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 140
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Albert+Einstein&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

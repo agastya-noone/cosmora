@@ -1,0 +1,21 @@
+{
+  "datasetVersion": "1.0.0-d1.2",
+  "generatedAt": "2026-12-21T22:42:34.452015+00:00",
+  "isPrototype": true,
+  "sourceSnapshotDates": {
+    "gaiaRelease": "gaiadr3",
+    "generatedDate": "2026-12-21"
+  },
+  "entityCount": 11,
+  "verifiedEntityCount": 0,
+  "unverifiedEntityCount": 11,
+  "relationshipCount": 10,
+  "verifiedRelationshipCount": 0,
+  "pendingRelationshipCount": 10,
+  "artworkCount": 11,
+  "validationStatus": "passed",
+  "notes": [
+    "Phase D1 validated pilot snapshot preserving all 11 approved landing-page entities and 10 illustrative connections.",
+    "121 additional candidate entities remain in data/curation/entity_registry.yaml awaiting curation approval and Phase D2 enrichment."
+  ]
+}

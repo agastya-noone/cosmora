@@ -1,0 +1,126 @@
+schemaVersion: "1.0.0"
+note: >
+  Curated relationship registry. Existing 10 prototype edges from the approved
+  COSMORA landing page are preserved as illustrative records awaiting evidence
+  review. None are silently upgraded to verified scientific relationships.
+
+relationships:
+  - id: edge-sgr-eht
+    sourceId: "cosmora:black-hole/sagittarius-a-star"
+    targetId: "cosmora:mission/event-horizon-telescope"
+    legacySourceId: ent-sgr-a
+    legacyTargetId: ent-eht
+    relationshipType: observed_by
+    explanation: "The Event Horizon Telescope imaged the shadow of Sagittarius A*."
+    supportingSourceIds: [src-eht]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-eht-gr
+    sourceId: "cosmora:mission/event-horizon-telescope"
+    targetId: "cosmora:law/general-relativity"
+    legacySourceId: ent-eht
+    legacyTargetId: ent-general-relativity
+    relationshipType: associated_with
+    explanation: "The telescope’s observations can test predictions from general relativity close to a black hole."
+    supportingSourceIds: [src-eht]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-gr-einstein
+    sourceId: "cosmora:law/general-relativity"
+    targetId: "cosmora:physicist/albert-einstein"
+    legacySourceId: ent-general-relativity
+    legacyTargetId: ent-einstein
+    relationshipType: discovered_by
+    explanation: "Albert Einstein developed general relativity."
+    supportingSourceIds: []
+    evidenceType: historical
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-neutron-gw
+    sourceId: "cosmora:star/neutron-stars"
+    targetId: "cosmora:phenomenon/gravitational-waves"
+    legacySourceId: ent-neutron-stars
+    legacyTargetId: ent-grav-waves
+    relationshipType: associated_with
+    explanation: "Two neutron stars spiraling together generate gravitational waves."
+    supportingSourceIds: [src-ligo-gw]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-gw-gr
+    sourceId: "cosmora:phenomenon/gravitational-waves"
+    targetId: "cosmora:law/general-relativity"
+    legacySourceId: ent-grav-waves
+    legacyTargetId: ent-general-relativity
+    relationshipType: predicted_by
+    explanation: "General relativity predicts that changing gravitational fields can produce waves."
+    supportingSourceIds: [src-ligo-gw]
+    evidenceType: theoretical
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-saturn-voyager
+    sourceId: "cosmora:planet/saturn"
+    targetId: "cosmora:mission/voyager-1"
+    legacySourceId: ent-saturn
+    legacyTargetId: ent-voyager-1
+    relationshipType: observed_by
+    explanation: "Voyager 1 flew past Saturn in 1980."
+    supportingSourceIds: [src-nasa-voyager]
+    evidenceType: historical
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-voyager-mw
+    sourceId: "cosmora:mission/voyager-1"
+    targetId: "cosmora:galaxy/the-milky-way"
+    legacySourceId: ent-voyager-1
+    legacyTargetId: ent-milky-way
+    relationshipType: located_in
+    explanation: "Voyager 1 crossed into interstellar space but remains inside the Milky Way."
+    supportingSourceIds: [src-nasa-voyager]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-mw-sgr
+    sourceId: "cosmora:galaxy/the-milky-way"
+    targetId: "cosmora:black-hole/sagittarius-a-star"
+    legacySourceId: ent-milky-way
+    legacyTargetId: ent-sgr-a
+    relationshipType: part_of
+    explanation: "Sagittarius A* is at the centre of the Milky Way."
+    supportingSourceIds: [src-eht]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-mw-pillars
+    sourceId: "cosmora:galaxy/the-milky-way"
+    targetId: "cosmora:nebula/pillars-of-creation"
+    legacySourceId: ent-milky-way
+    legacyTargetId: ent-pillars
+    relationshipType: part_of
+    explanation: "The Pillars of Creation lie within the Milky Way’s Eagle Nebula."
+    supportingSourceIds: [src-esa-pillars]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true
+
+  - id: edge-mw-trappist
+    sourceId: "cosmora:galaxy/the-milky-way"
+    targetId: "cosmora:exoplanet-system/trappist-1"
+    legacySourceId: ent-milky-way
+    legacyTargetId: ent-trappist-1
+    relationshipType: part_of
+    explanation: "TRAPPIST-1 is one of the Milky Way’s nearby planetary systems."
+    supportingSourceIds: [src-nasa-trappist]
+    evidenceType: curated_context
+    verificationStatus: needs_review
+    isIllustrative: true

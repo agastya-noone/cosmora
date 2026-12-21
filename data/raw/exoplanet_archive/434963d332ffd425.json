@@ -1,0 +1,137 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:35:14.895733+00:00",
+  "payload": [
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 129.942511215,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.11,
+      "pl_bmasse": null,
+      "pl_orbper": 129.9459,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.438,
+      "pl_bmasse": null,
+      "pl_orbper": null,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.02,
+      "pl_bmasse": null,
+      "pl_orbper": 129.94188177,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.06,
+      "pl_bmasse": null,
+      "pl_orbper": 129.94577,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.06,
+      "pl_bmasse": null,
+      "pl_orbper": 129.94577,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.18,
+      "pl_bmasse": null,
+      "pl_orbper": 129.945392,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 129.945392,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.17,
+      "pl_bmasse": null,
+      "pl_orbper": 129.9441,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.06,
+      "pl_bmasse": null,
+      "pl_orbper": 129.94577,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 129.9533307,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.21,
+      "pl_bmasse": null,
+      "pl_orbper": 129.95,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    },
+    {
+      "pl_name": "Kepler-186 f",
+      "hostname": "Kepler-186",
+      "pl_rade": 1.12,
+      "pl_bmasse": null,
+      "pl_orbper": 129.94577,
+      "discoverymethod": "Transit",
+      "disc_year": 2014,
+      "disc_refname": "<a refstr=QUINTANA_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014Sci...344..277Q/abstract target=ref> Quintana et al. 2014 </a>"
+    }
+  ]
+}

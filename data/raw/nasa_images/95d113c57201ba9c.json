@@ -1,0 +1,75 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:52.658329+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=neutron+star&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA23863/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2020-06-24T00:00:00Z",
+              "description": "Neutron stars, or cores leftover from exploded stars, are some of the densest objects in the universe. There are several types of neutron stars, including magnetars and pulsars.  https://photojournal.jpl.nasa.gov/catalog/PIA23863",
+              "description_508": "Neutron stars, or cores leftover from exploded stars, are some of the densest objects in the universe. There are several types of neutron stars, shown in this illustration, including magnetars and pulsars.",
+              "keywords": [
+                "NuSTAR"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA23863",
+              "secondary_creator": "NASA/JPL-Caltech",
+              "title": "Different Types of Neutron Stars (Illustration)"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 84000,
+              "height": 719
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 24000,
+              "height": 359
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 24000,
+              "height": 359
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1875,
+              "width": 3334,
+              "size": 334000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 168
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=neutron+star&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

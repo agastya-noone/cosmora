@@ -1,0 +1,17 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:34:56.347724+00:00",
+  "payload": [
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": 0.92,
+      "pl_bmasse": 0.692,
+      "pl_orbper": 6.101013,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    }
+  ]
+}

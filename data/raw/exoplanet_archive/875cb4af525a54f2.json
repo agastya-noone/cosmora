@@ -1,0 +1,57 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:34:57.937893+00:00",
+  "payload": [
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": 0.918,
+      "pl_bmasse": 0.62,
+      "pl_orbper": 6.099615,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    },
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": 0.91,
+      "pl_bmasse": 0.772,
+      "pl_orbper": null,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    },
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": 0.92,
+      "pl_bmasse": 0.692,
+      "pl_orbper": 6.101013,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    },
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 6.09956479,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    },
+    {
+      "pl_name": "TRAPPIST-1 e",
+      "hostname": "TRAPPIST-1",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 6.09705,
+      "discoverymethod": "Transit",
+      "disc_year": 2017,
+      "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+    }
+  ]
+}

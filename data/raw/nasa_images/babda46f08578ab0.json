@@ -1,0 +1,80 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:18.743268+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=gravitational+waves&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA17995/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2014-03-17T14:53:03Z",
+              "description": "This image shows an array of the 512 superconducting detectors used on the BICEP2 telescope at the South Pole. The technology was key to detecting the effects of gravitational waves associated with the early epoch of our universe known as inflation.",
+              "description_508": "This image shows an array of the 512 superconducting detectors used on the BICEP2 telescope at the South Pole. The technology was key to detecting the effects of gravitational waves associated with the early epoch of our universe known as inflation.",
+              "media_type": "image",
+              "nasa_id": "PIA17995",
+              "secondary_creator": "NASA/JPL-Caltech",
+              "title": "Detectors See Gravitational Waves from Dawn of Universe"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17995/PIA17995~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 162000,
+              "height": 960
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17995/PIA17995~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 51000,
+              "height": 480
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17995/PIA17995~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 51000,
+              "height": 480
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17995/PIA17995~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 331000,
+              "height": 1440
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17995/PIA17995~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2304,
+              "width": 3072,
+              "size": 738000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 17
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=gravitational+waves&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

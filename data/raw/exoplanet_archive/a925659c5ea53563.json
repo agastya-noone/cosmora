@@ -1,0 +1,17 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:35:04.274917+00:00",
+  "payload": [
+    {
+      "pl_name": "51 Peg b",
+      "hostname": "51 Peg",
+      "pl_rade": 14.1,
+      "pl_bmasse": 193.87532827,
+      "pl_orbper": 4.2307966,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1995,
+      "disc_refname": "<a refstr=MAYOR___QUELOZ_1995 href=https://ui.adsabs.harvard.edu/abs/1995Natur.378..355M/abstract target=ref> Mayor & Queloz 1995 </a>"
+    }
+  ]
+}

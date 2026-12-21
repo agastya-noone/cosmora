@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:17.775177+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Saturn+rings&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA01988/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "1999-07-23T14:15:04Z",
+              "description": "Saturn A-Ring",
+              "description_508": "Saturn A-Ring",
+              "keywords": [
+                "S Rings",
+                "Voyager"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA01988",
+              "secondary_creator": "NASA/JPL",
+              "title": "Saturn A-Ring"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA01988/PIA01988~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 37000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA01988/PIA01988~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 37000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA01988/PIA01988~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 765,
+              "width": 765,
+              "size": 58000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 801
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Saturn+rings&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

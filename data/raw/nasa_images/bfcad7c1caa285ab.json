@@ -1,0 +1,90 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:15.895404+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Milky+Way+galaxy&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/collection.json",
+          "data": [
+            {
+              "album": [
+                "Test"
+              ],
+              "center": "GSFC",
+              "date_created": "2017-12-08T00:00:00Z",
+              "description": "This composite image shows examples of galaxies similar to our Milky Way at various stages of construction over a time span of 11 billion years.  The galaxies are arranged according to time. Those on the left reside nearby; those at far right existed when the cosmos was about 2 billion years old. The bluish glow from young stars dominates the color of the galaxies on the right. The galaxies at left are redder from the glow of older stellar populations.  Astronomers found the distant galaxies in two Hubble Space Telescope surveys: 3D-HST and the Cosmic Assembly Near-infrared Deep Extragalactic Legacy Survey, or CANDELS. The observations were made in visible and near-infrared light by Hubble's Wide Field Camera 3 and Advanced Camera for Surveys. The nearby galaxies were taken from the Sloan Digital Sky Survey.  This image traces Milky Way-like galaxies over most of cosmic history, revealing how they evolve over time. Hubble's sharp vision resolved the galaxies' shapes, showing that their bulges and disks grew simultaneously.  Credit: NASA, ESA, P. van Dokkum (Yale University), S. Patel (Leiden University), and the 3D-HST Team  <b><a href=\"http://www.nasa.gov/audience/formedia/features/MP_Photo_Guidelines.html\" rel=\"nofollow\">NASA image use policy.</a></b>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b> enables NASA’s mission through four scientific endeavors: Earth Science, Heliophysics, Solar System Exploration, and Astrophysics. Goddard plays a leading role in NASA’s accomplishments by contributing compelling scientific knowledge to advance the Agency’s mission.  <b>Follow us on <a href=\"http://twitter.com/NASA_GoddardPix\" rel=\"nofollow\">Twitter</a></b>  <b>Like us on <a href=\"http://www.facebook.com/pages/Greenbelt-MD/NASA-Goddard/395013845897?ref=tsd\" rel=\"nofollow\">Facebook</a></b>  <b>Find us on <a href=\"http://instagram.com/nasagoddard?vm=grid\" rel=\"nofollow\">Instagram</a></b>",
+              "keywords": [
+                "Tracing the growth of Milky Way-like galaxies",
+                "space",
+                "nasa",
+                "galaxy",
+                "galaxies",
+                "starts",
+                "goddard",
+                "hubble",
+                "milkyway"
+              ],
+              "location": "Greenbelt, MD",
+              "media_type": "image",
+              "nasa_id": "GSFC_20171208_Archive_e001326",
+              "title": "Tracing the growth of Milky Way-like galaxies"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 68000,
+              "height": 1024
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 26000,
+              "height": 512
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 26000,
+              "height": 512
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 124000,
+              "height": 1536
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001326/GSFC_20171208_Archive_e001326~orig.jpg",
+              "rel": "canonical",
+              "render": "image"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 395
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Milky+Way+galaxy&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,190 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { getConnectionsForEntity } from '../../core'
+import { cosmoraDataset } from '../../data'
+import { DeckFilterPanel } from './components/DeckFilterPanel'
+import { SelectedEntityPanel } from './components/SelectedEntityPanel'
+import { UniverseControls } from './components/UniverseControls'
+import { UniverseLoadingState } from './components/UniverseLoadingState'
+import { UniverseNavigation } from './components/UniverseNavigation'
+import { UniverseSearch } from './components/UniverseSearch'
+import { UniverseController, type UniverseSnapshot } from './UniverseController'
+
+interface UniverseExplorerProps {
+  onExit: () => void
+}
+
+export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
+  const mountRef = useRef<HTMLDivElement>(null)
+  const [fps, setFps] = useState<number | null>(null)
+  const [searchOpen, setSearchOpen] = useState(false)
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
+
+  const controller = useMemo(
+    () => new UniverseController(cosmoraDataset, import.meta.env.DEV ? setFps : undefined),
+    [],
+  )
+
+  const [snapshot, setSnapshot] = useState<UniverseSnapshot>(() => controller.getSnapshot())
+
+  const countsByDeck = useMemo(() => {
+    const map = new Map<string, number>()
+    for (const deck of cosmoraDataset.decks) {
+      map.set(deck.id, controller.index.entityIdsByDeck.get(deck.id)?.length ?? 0)
+    }
+    return map
+  }, [controller])
+
+  useEffect(() => {
+    const unsubscribe = controller.subscribe(setSnapshot)
+    const container = mountRef.current
+    if (container) {
+      controller.mount(container)
+    }
+    return () => {
+      unsubscribe()
+      controller.unmount()
+    }
+  }, [controller])
+
+  // Global keyboard shortcuts: Ctrl/Cmd+K for search, Escape to close filters/selection.
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault()
+        setSearchOpen((prev) => !prev)
+        return
+      }
+      if (event.key === 'Escape' && !searchOpen) {
+        if (mobileFiltersOpen) {
+          setMobileFiltersOpen(false)
+        } else if (controller.getSnapshot().selectedId) {
+          controller.clearSelection()
+        }
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [controller, mobileFiltersOpen, searchOpen])
+
+  const selectedEntity = snapshot.selectedId
+    ? controller.index.entitiesById.get(snapshot.selectedId) ?? null
+    : null
+  const selectedDeck = selectedEntity
+    ? controller.index.decksById.get(selectedEntity.deckId) ?? null
+    : null
+  const selectedConnectionCount = selectedEntity
+    ? getConnectionsForEntity(controller.index, selectedEntity.id).length
+    : 0
+
+  return (
+    <div className="fixed inset-0 z-40 flex flex-col overflow-hidden bg-night text-starlight">
+      <div ref={mountRef} className="absolute inset-0 z-0" />
+
+      <UniverseNavigation
+        visibleEntityCount={snapshot.visibleEntityCount}
+        visibleEdgeCount={snapshot.visibleEdgeCount}
+        onBack={onExit}
+        onOpenSearch={() => setSearchOpen(true)}
+        onToggleMobileFilters={() => setMobileFiltersOpen((prev) => !prev)}
+        mobileFiltersOpen={mobileFiltersOpen}
+      />
+
+      <main className="pointer-events-none relative z-10 flex min-h-0 flex-1 flex-col justify-between p-4 sm:p-5">
+        <div className="flex min-h-0 flex-1 items-start justify-between gap-4">
+          <DeckFilterPanel
+            decks={cosmoraDataset.decks}
+            activeDeckIds={snapshot.activeDeckIds}
+            countsByDeck={countsByDeck}
+            onToggleDeck={(id) => controller.toggleDeck(id)}
+            onFocusDeck={(id) => {
+              controller.focusDeck(id)
+              setMobileFiltersOpen(false)
+            }}
+            onShowAll={() => controller.showAllDecks()}
+            onClearAll={() => controller.clearAllDecks()}
+            mobileOpen={mobileFiltersOpen}
+            onCloseMobile={() => setMobileFiltersOpen(false)}
+          />
+
+          {selectedEntity && selectedDeck && (
+            <div className="ml-auto hidden sm:block">
+              <SelectedEntityPanel
+                entity={selectedEntity}
+                deck={selectedDeck}
+                connectionCount={selectedConnectionCount}
+                onClose={() => controller.clearSelection()}
+              />
+            </div>
+          )}
+        </div>
+
+        <div className="flex flex-col gap-3">
+          {selectedEntity && selectedDeck && (
+            <div className="sm:hidden">
+              <SelectedEntityPanel
+                entity={selectedEntity}
+                deck={selectedDeck}
+                connectionCount={selectedConnectionCount}
+                onClose={() => controller.clearSelection()}
+              />
+            </div>
+          )}
+          <UniverseControls
+            onZoomIn={() => controller.zoomIn()}
+            onZoomOut={() => controller.zoomOut()}
+            onReset={() => controller.resetView()}
+            fps={fps}
+          />
+        </div>
+      </main>
+
+      {snapshot.hoverTooltip && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed z-30 border border-rule bg-night/94 px-3 py-1.5 backdrop-blur-md"
+          style={{
+            left: Math.min(snapshot.hoverTooltip.x + 14, window.innerWidth - 240),
+            top: Math.max(76, snapshot.hoverTooltip.y - 16),
+          }}
+        >
+          <p className="font-mono text-[10px] tracking-[.12em] uppercase" style={{ color: snapshot.hoverTooltip.deckColor }}>
+            {snapshot.hoverTooltip.deckTitle}
+          </p>
+          <p className="text-sm font-medium text-starlight">{snapshot.hoverTooltip.title}</p>
+        </div>
+      )}
+
+      {!snapshot.ready && !snapshot.error && <UniverseLoadingState />}
+
+      {(snapshot.error || snapshot.contextLost) && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-night/92 p-6">
+          <div className="max-w-md border border-rule bg-panel p-6 text-center">
+            <p className="font-mono text-xs tracking-[.18em] text-orbit uppercase">
+              {snapshot.contextLost ? 'WebGL Context Lost' : 'Renderer Unavailable'}
+            </p>
+            <h2 className="mt-2 font-display text-3xl text-starlight">
+              Unable to display the 3D graph
+            </h2>
+            <p className="mt-3 text-sm text-silver">
+              {snapshot.error ?? 'Your browser paused the WebGL graphics context. Return to the atlas or reload to retry.'}
+            </p>
+            <button
+              type="button"
+              onClick={onExit}
+              className="mt-5 inline-flex min-h-11 items-center gap-2 bg-[#c4b5fa] px-5 font-mono text-xs tracking-[.12em] text-[#18122b] uppercase hover:bg-[#e0d5ff]"
+            >
+              Return to Atlas
+            </button>
+          </div>
+        </div>
+      )}
+
+      <UniverseSearch
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        onSearch={(q) => controller.search(q)}
+        onSelect={(id) => controller.selectEntity(id, true)}
+      />
+    </div>
+  )
+}

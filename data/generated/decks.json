@@ -1,0 +1,170 @@
+[
+  {
+    "id": "deck-black-holes",
+    "number": "01",
+    "slug": "black-holes-singularities",
+    "title": "Black Holes & Singularities",
+    "color": "#d7ab83",
+    "description": "Beyond the point of no return.",
+    "cluster": {
+      "center": {
+        "x": -34.0,
+        "y": 12.0,
+        "z": -16.0
+      },
+      "spread": {
+        "x": 11.0,
+        "y": 8.0,
+        "z": 10.0
+      },
+      "tilt": 0.3
+    }
+  },
+  {
+    "id": "deck-stars",
+    "number": "02",
+    "slug": "stars-stellar-evolution",
+    "title": "Stars & Stellar Evolution",
+    "color": "#db9a83",
+    "description": "The lives and deaths of stars.",
+    "cluster": {
+      "center": {
+        "x": 26.0,
+        "y": 18.0,
+        "z": -22.0
+      },
+      "spread": {
+        "x": 12.0,
+        "y": 9.0,
+        "z": 10.0
+      },
+      "tilt": -0.4
+    }
+  },
+  {
+    "id": "deck-exoplanets",
+    "number": "03",
+    "slug": "exoplanets-alien-worlds",
+    "title": "Exoplanets & Alien Worlds",
+    "color": "#b0b8ea",
+    "description": "Worlds around other suns.",
+    "cluster": {
+      "center": {
+        "x": 38.0,
+        "y": -10.0,
+        "z": 14.0
+      },
+      "spread": {
+        "x": 11.0,
+        "y": 8.0,
+        "z": 11.0
+      },
+      "tilt": 0.2
+    }
+  },
+  {
+    "id": "deck-galaxies",
+    "number": "04",
+    "slug": "galaxies-nebulae",
+    "title": "Galaxies & Nebulae",
+    "color": "#b7a8f3",
+    "description": "Islands of stars and clouds of dust.",
+    "cluster": {
+      "center": {
+        "x": 0.0,
+        "y": 2.0,
+        "z": 0.0
+      },
+      "spread": {
+        "x": 14.0,
+        "y": 9.0,
+        "z": 13.0
+      },
+      "tilt": 0.1
+    }
+  },
+  {
+    "id": "deck-moons",
+    "number": "05",
+    "slug": "moons-planetary-systems",
+    "title": "Moons & Planetary Systems",
+    "color": "#d5c49b",
+    "description": "The intricate architecture of orbits.",
+    "cluster": {
+      "center": {
+        "x": 16.0,
+        "y": -20.0,
+        "z": -18.0
+      },
+      "spread": {
+        "x": 10.0,
+        "y": 7.0,
+        "z": 10.0
+      },
+      "tilt": -0.2
+    }
+  },
+  {
+    "id": "deck-phenomena",
+    "number": "06",
+    "slug": "cosmic-phenomena",
+    "title": "Cosmic Phenomena",
+    "color": "#a3c9e9",
+    "description": "Light from the universe’s most dramatic events.",
+    "cluster": {
+      "center": {
+        "x": 8.0,
+        "y": 24.0,
+        "z": 22.0
+      },
+      "spread": {
+        "x": 12.0,
+        "y": 8.0,
+        "z": 11.0
+      },
+      "tilt": 0.5
+    }
+  },
+  {
+    "id": "deck-missions",
+    "number": "07",
+    "slug": "space-missions-exploration",
+    "title": "Space Missions & Exploration",
+    "color": "#bec6db",
+    "description": "The instruments that carry our curiosity.",
+    "cluster": {
+      "center": {
+        "x": -24.0,
+        "y": -16.0,
+        "z": 22.0
+      },
+      "spread": {
+        "x": 11.0,
+        "y": 8.0,
+        "z": 10.0
+      },
+      "tilt": -0.35
+    }
+  },
+  {
+    "id": "deck-physics",
+    "number": "08",
+    "slug": "physicists-laws-of-the-universe",
+    "title": "Physicists & Laws of the Universe",
+    "color": "#c4b5fa",
+    "description": "The ideas that gave the universe shape.",
+    "cluster": {
+      "center": {
+        "x": -30.0,
+        "y": 14.0,
+        "z": 26.0
+      },
+      "spread": {
+        "x": 11.0,
+        "y": 8.0,
+        "z": 9.0
+      },
+      "tilt": 0.25
+    }
+  }
+]

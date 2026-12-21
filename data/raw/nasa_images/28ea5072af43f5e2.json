@@ -1,0 +1,83 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:19.208128+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Voyager+1&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA17464/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2013-09-19T21:57:28Z",
+              "description": "This photograph from Sept. 5, 1977, shows the launch of NASA Voyager 1 spacecraft from NASA Kennedy Space Center at Cape Canaveral, Fla.",
+              "description_508": "This photograph from Sept. 5, 1977, shows the launch of NASA Voyager 1 spacecraft from NASA Kennedy Space Center at Cape Canaveral, Fla.",
+              "keywords": [
+                "Voyager"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA17464",
+              "secondary_creator": "NASA/KSC",
+              "title": "Voyager 1 Launch 1977"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1004,
+              "size": 73000,
+              "height": 1280
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 502,
+              "size": 18000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 502,
+              "size": 18000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1507,
+              "size": 184000,
+              "height": 1920
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 3000,
+              "width": 2355,
+              "size": 462000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 286
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Voyager+1&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

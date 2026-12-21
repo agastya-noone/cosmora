@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:53.604532+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Sun+solar+corona&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA09322/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2007-04-27T14:50:02Z",
+              "description": "NASA Solar TErrestrial RElations Observatory STEREO satellites have provided the first three-dimensional images of the Sun. The structure of the corona shows well in this image. ",
+              "description_508": "NASA Solar TErrestrial RElations Observatory STEREO satellites have provided the first three-dimensional images of the Sun. The structure of the corona shows well in this image. ",
+              "keywords": [
+                "Sun",
+                "Solar TErrestrial RElations Observatory STEREO"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA09322",
+              "secondary_creator": "NASA/JPL-Caltech/NRL/GSFC",
+              "title": "Close-up View of an Active Region of the Sun, March 23, 2007"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09322/PIA09322~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09322/PIA09322~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09322/PIA09322~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1080,
+              "width": 1920,
+              "size": 118000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 682
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Sun+solar+corona&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

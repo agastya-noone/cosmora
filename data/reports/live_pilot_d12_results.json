@@ -1,0 +1,248 @@
+{
+  "executedAt": "2026-12-21T22:32:48.438014+00:00",
+  "simbadCapabilities": [
+    {
+      "mirror": "https://simbad.cds.unistra.fr/simbad/sim-tap",
+      "ok": false,
+      "statusCode": 404,
+      "snippet": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, in"
+    },
+    {
+      "mirror": "https://simbad.cfa.harvard.edu/simbad/sim-tap",
+      "ok": false,
+      "statusCode": null,
+      "snippet": "ReadTimeout: The read operation timed out"
+    },
+    {
+      "mirror": "https://simbad.idia.ac.za/simbad/sim-tap",
+      "ok": false,
+      "statusCode": null,
+      "snippet": "ConnectTimeout: timed out"
+    }
+  ],
+  "simbadQueries": [],
+  "wikidataResults": [
+    {
+      "status": "ok",
+      "endpoint": "https://query.wikidata.org/sparql",
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q48469"
+          },
+          "itemLabel": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Voyager 1"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q217634"
+          },
+          "itemLabel": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Voyager 1"
+          }
+        }
+      ],
+      "error": null
+    }
+  ],
+  "nasaImages": [
+    {
+      "originalQuery": "Sagittarius A*",
+      "status": "ok",
+      "count": 2,
+      "searchQueryUsed": "Sagittarius A",
+      "extractedCredits": [
+        {
+          "nasaId": "GSFC_20171208_Archive_e000137",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        },
+        {
+          "nasaId": "9809529",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "originalQuery": "Pillars of Creation",
+      "status": "ok",
+      "count": 2,
+      "searchQueryUsed": "Pillars of Creation",
+      "extractedCredits": [
+        {
+          "nasaId": "GSFC_20171208_Archive_e000732",
+          "extractedCredit": "ESO/M. Kornmesser",
+          "copyrightNotice": null
+        },
+        {
+          "nasaId": "GSFC_20171208_Archive_e000842",
+          "extractedCredit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+          "copyrightNotice": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "originalQuery": "TRAPPIST-1",
+      "status": "ok",
+      "count": 2,
+      "searchQueryUsed": "TRAPPIST-1",
+      "extractedCredits": [
+        {
+          "nasaId": "PIA24371",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        },
+        {
+          "nasaId": "PIA21751",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "originalQuery": "Voyager 1",
+      "status": "ok",
+      "count": 2,
+      "searchQueryUsed": "Voyager 1",
+      "extractedCredits": [
+        {
+          "nasaId": "PIA17464",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        },
+        {
+          "nasaId": "PIA16486",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "originalQuery": "Saturn",
+      "status": "ok",
+      "count": 2,
+      "searchQueryUsed": "Saturn",
+      "extractedCredits": [
+        {
+          "nasaId": "PIA01973",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        },
+        {
+          "nasaId": "PIA08206",
+          "extractedCredit": null,
+          "copyrightNotice": null
+        }
+      ],
+      "error": null
+    }
+  ],
+  "gaiaCrossMatch": {
+    "crossMatchStatus": "missing_coords"
+  },
+  "artworkAudit": [
+    {
+      "file": "public/cosmos/black-hole.webp",
+      "bytes": 36354,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/deep-field.webp",
+      "bytes": 57442,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/einstein.webp",
+      "bytes": 49884,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/galaxy.webp",
+      "bytes": 232792,
+      "width": 1536,
+      "height": 1024,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/nebula.webp",
+      "bytes": 53254,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/neutron.webp",
+      "bytes": 38176,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/pillars.webp",
+      "bytes": 75546,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/relativity.webp",
+      "bytes": 35310,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/saturn.webp",
+      "bytes": 12200,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/sun.webp",
+      "bytes": 51448,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/telescope.webp",
+      "bytes": 57716,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/trappist.webp",
+      "bytes": 20820,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    },
+    {
+      "file": "public/cosmos/voyager.webp",
+      "bytes": 35258,
+      "width": 506,
+      "height": 506,
+      "validHeader": true
+    }
+  ]
+}

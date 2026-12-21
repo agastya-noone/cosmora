@@ -1,0 +1,57 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:35:01.997224+00:00",
+  "payload": [
+    {
+      "pl_name": "Proxima Cen b",
+      "hostname": "Proxima Cen",
+      "pl_rade": null,
+      "pl_bmasse": 1.07,
+      "pl_orbper": 11.1868,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2016,
+      "disc_refname": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+    },
+    {
+      "pl_name": "Proxima Cen b",
+      "hostname": "Proxima Cen",
+      "pl_rade": null,
+      "pl_bmasse": null,
+      "pl_orbper": 11.1855,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2016,
+      "disc_refname": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+    },
+    {
+      "pl_name": "Proxima Cen b",
+      "hostname": "Proxima Cen",
+      "pl_rade": null,
+      "pl_bmasse": 1.0,
+      "pl_orbper": 11.185,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2016,
+      "disc_refname": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+    },
+    {
+      "pl_name": "Proxima Cen b",
+      "hostname": "Proxima Cen",
+      "pl_rade": null,
+      "pl_bmasse": 1.27,
+      "pl_orbper": 11.186,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2016,
+      "disc_refname": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+    },
+    {
+      "pl_name": "Proxima Cen b",
+      "hostname": "Proxima Cen",
+      "pl_rade": null,
+      "pl_bmasse": 1.055,
+      "pl_orbper": 11.18465,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2016,
+      "disc_refname": "<a refstr=ANGLADA_ESCUD_EACUTE__ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016Natur.536..437A/abstract target=ref>Anglada-Escud&eacute; et al. 2016</a>"
+    }
+  ]
+}

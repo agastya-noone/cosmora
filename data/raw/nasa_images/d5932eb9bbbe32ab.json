@@ -1,0 +1,79 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:35:20.205197+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=general+relativity+spacetime&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/collection.json",
+          "data": [
+            {
+              "center": "KSC",
+              "date_created": "2003-09-12T00:00:00Z",
+              "description": "VANDENBERG AFB, CALIF. -  Logos identify the mission of this Delta II rocket that will launch the Gravity Probe B experiment, developed by Stanford University, Lockheed Martin and NASA’s Marshall Space Flight Center.   The Gravity Probe B will launch a payload of four gyroscopes into low-Earth polar orbit to test two extraordinary predictions of Albert Einstein’s general theory of relativity: the geodetic effect (how space and time are warped by the presence of the Earth) and frame dragging (how Earth’s rotation drags space and time around with it). Once in orbit, for 18 months each gyroscope’s spin axis will be monitored as it travels through local spacetime, observing and measuring these effects. The targeted launch date is Dec. 6, 2003.",
+              "location": "Vandenberg AFB, CA",
+              "media_type": "image",
+              "nasa_id": "KSC-03pd2881",
+              "title": "VANDENBERG AFB, CALIF. -  Logos identify the mission of this Delta II rocket that will launch the Gravity Probe B experiment, developed by Stanford University, Lockheed Martin and NASA’s Marshall Space Flight Center.   The Gravity Probe B will launch a payload of four gyroscopes into low-Earth polar orbit to test two extraordinary predictions of Albert Einstein’s general theory of relativity: the geodetic effect (how space and time are warped by the presence of the Earth) and frame dragging (how Earth’s rotation drags space and time around with it). Once in orbit, for 18 months each gyroscope’s spin axis will be monitored as it travels through local spacetime, observing and measuring these effects. The targeted launch date is Dec. 6, 2003."
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/KSC-03pd2881~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 839,
+              "size": 77000,
+              "height": 1280
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/KSC-03pd2881~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 419,
+              "size": 26000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/KSC-03pd2881~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 419,
+              "size": 26000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/KSC-03pd2881~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1259,
+              "size": 152000,
+              "height": 1920
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/KSC-03pd2881/KSC-03pd2881~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 3000,
+              "width": 1968,
+              "size": 727000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 43
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=general+relativity+spacetime&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

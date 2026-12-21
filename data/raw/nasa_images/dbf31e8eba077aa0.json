@@ -1,0 +1,60 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:53.112978+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Proxima+Centauri&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/collection.json",
+          "data": [
+            {
+              "album": [
+                "Test"
+              ],
+              "center": "GSFC",
+              "date_created": "2017-12-08T00:00:00Z",
+              "description": "The closest star system to the Earth is the famous Alpha Centauri group. Located in the constellation of Centaurus (The Centaur), at a distance of 4.3 light-years, this system is made up of the binary formed by the stars Alpha Centauri A and Alpha Centauri B, plus the faint red dwarf Alpha Centauri C, also known as Proxima Centauri.  This NASA/ESA Hubble Space Telescope has given us this stunning view of the bright Alpha Centauri A (on the left) and Alpha Centauri B (on the right), shining like huge cosmic headlamps in the dark. The image was captured by the Wide-Field and Planetary Camera 2 (WFPC2). WFPC2 was Hubble’s most used instrument for the first 13 years of the space telescope’s life, being replaced in 2009 by Wide-Field Camera 3 (WFC3) during Servicing Mission 4. This portrait of Alpha Centauri was produced by observations carried out at optical and near-infrared wavelengths.  Compared to the sun, Alpha Centauri A is of the same stellar type, G2, and slightly bigger, while Alpha Centauri B, a K1-type star, is slightly smaller. They orbit a common center of gravity once every 80 years, with a minimum distance of about 11 times the distance between Earth and the sun. Because these two stars are, together with their sibling Proxima Centauri, the closest to Earth, they are among the best studied by astronomers. And they are also among the prime targets in the hunt for habitable exoplanets.  Using the European Space Organization's HARPS instrument, astronomers already discovered a planet orbiting Alpha Centauri B.  Then on Aug. 24, 2016, astronomers announced the intriguing discovery of a nearly Earth-sized planet in the habitable zone orbiting the star Proxima Centauri  Image credit: ESA/NASA ",
+              "keywords": [
+                "Hubble's Best Image of Alpha Centauri A and B",
+                "alphacentauri"
+              ],
+              "location": "Greenbelt, MD",
+              "media_type": "image",
+              "nasa_id": "GSFC_20171208_Archive_e000214",
+              "title": "Hubble's Best Image of Alpha Centauri A and B"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/GSFC_20171208_Archive_e000214~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 418
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/GSFC_20171208_Archive_e000214~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 418
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/GSFC_20171208_Archive_e000214~orig.jpg",
+              "rel": "canonical",
+              "render": "image"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 1
+      }
+    }
+  }
+}

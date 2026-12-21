@@ -1,0 +1,84 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:34:58.803919+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=TRAPPIST-1e&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA21422/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2017-02-22T17:50:02Z",
+              "description": "This artist's concept shows what the TRAPPIST-1 planetary system may look like, based on available data about the planets' diameters, masses and distances from the host star. The system has been revealed through observations from NASA's Spitzer Space Telescope and the ground-based TRAPPIST (TRAnsiting Planets and PlanetesImals Small Telescope) telescope, as well as other ground-based observatories. The system was named for the TRAPPIST telescope.  The seven planets of TRAPPIST-1 are all Earth-sized and terrestrial, according to research published in 2017 in the journal Nature. TRAPPIST-1 is an ultra-cool dwarf star in the constellation Aquarius, and its planets orbit very close to it.  They are likely all tidally locked, meaning the same face of the planet is always pointed at the star, as the same side of our moon is always pointed at Earth. This creates a perpetual night side and perpetual day side on each planet.  TRAPPIST-1b and c receive the most light from the star and would be the warmest. TRAPPIST-1e, f and g all orbit in the habitable zone, the area where liquid water is most likely to be detected. But any of the planets could potentially harbor liquid water, depending on their compositions.  In the imagined planets shown here, TRAPPIST-1b is shown as a larger analogue to Jupiter's moon Io. TRAPPIST-1d is depicted with a narrow band of water near the terminator, the divide between a hot, dry day and an ice-covered night side. TRAPPIST-1e and TRAPPIST-1f are both shown covered in water, but with progressively larger ice caps on the night side. TRAPPIST-1g is portrayed with an atmosphere like Neptune's, although it is still a rocky world. TRAPPIST-1h, the farthest from the star, would be the coldest. It is portrayed here as an icy world, similar to Jupiter's moon Europa, but the least is known about it.  http://photojournal.jpl.nasa.gov/catalog/PIA21422",
+              "description_508": "This artist concept shows what the TRAPPIST-1 planetary system may look like, based on available data about the planets diameters, masses and distances from the host star.",
+              "keywords": [
+                "Spitzer Space Telescope",
+                "Trappist-1"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA21422",
+              "secondary_creator": "NASA/JPL-Caltech",
+              "title": "TRAPPIST-1 Planet Lineup"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA21422/PIA21422~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 33000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA21422/PIA21422~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 11000,
+              "height": 320
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA21422/PIA21422~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 11000,
+              "height": 320
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA21422/PIA21422~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 65000,
+              "height": 960
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA21422/PIA21422~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 3000,
+              "width": 6000,
+              "size": 481000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 6
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=TRAPPIST-1e&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

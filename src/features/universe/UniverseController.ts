@@ -1,0 +1,286 @@
+import {
+  buildGraphIndex,
+  computeDeckBounds,
+  filterGraphByDecks,
+  fuzzySearchEntities,
+  generateClusteredLayout,
+  getNeighbors,
+  validateGraphEdges,
+} from '../../core'
+import type { FilteredGraph, GraphIndex, NodeLayout, SearchMatch } from '../../core'
+import type { UniverseDataset } from '../../data'
+import { UniverseRenderer } from '../../render'
+
+export interface HoverTooltip {
+  entityId: string
+  title: string
+  deckTitle: string
+  deckColor: string
+  x: number
+  y: number
+}
+
+export interface UniverseSnapshot {
+  activeDeckIds: Set<string>
+  selectedId: string | null
+  hoveredId: string | null
+  hoverTooltip: HoverTooltip | null
+  visibleEntityCount: number
+  visibleEdgeCount: number
+  totalEntityCount: number
+  totalEdgeCount: number
+  ready: boolean
+  contextLost: boolean
+  error: string | null
+}
+
+type Listener = (snapshot: UniverseSnapshot) => void
+
+/**
+ * Coordinates graph state, pure core-engine queries, and Three.js renderer
+ * commands so React never runs graph algorithms or re-renders on every frame.
+ */
+export class UniverseController {
+  public readonly dataset: UniverseDataset
+  public readonly index: GraphIndex
+  public readonly layouts: Map<string, NodeLayout>
+
+  private renderer: UniverseRenderer | null = null
+  private activeDeckIds: Set<string>
+  private filtered: FilteredGraph
+  private selectedId: string | null = null
+  private hoveredId: string | null = null
+  private hoverTooltip: HoverTooltip | null = null
+  private ready = false
+  private contextLost = false
+  private error: string | null = null
+  private readonly listeners = new Set<Listener>()
+  private readonly onFpsCallback?: (fps: number) => void
+
+  constructor(dataset: UniverseDataset, onFps?: (fps: number) => void) {
+    this.dataset = dataset
+    this.onFpsCallback = onFps
+
+    const validation = validateGraphEdges(dataset.cards, dataset.edges, dataset.decks)
+    if (!validation.valid && import.meta.env.DEV) {
+      console.warn('COSMORA graph validation issues:', validation)
+    }
+
+    this.index = buildGraphIndex(dataset.cards, dataset.edges, dataset.decks)
+    this.layouts = generateClusteredLayout(this.index)
+    this.activeDeckIds = new Set(dataset.decks.map((d) => d.id))
+    this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+  }
+
+  public subscribe(listener: Listener): () => void {
+    this.listeners.add(listener)
+    return () => {
+      this.listeners.delete(listener)
+    }
+  }
+
+  public getSnapshot(): UniverseSnapshot {
+    return {
+      activeDeckIds: new Set(this.activeDeckIds),
+      selectedId: this.selectedId,
+      hoveredId: this.hoveredId,
+      hoverTooltip: this.hoverTooltip,
+      visibleEntityCount: this.filtered.visibleEntityIds.size,
+      visibleEdgeCount: this.filtered.visibleEdgeIds.size,
+      totalEntityCount: this.index.entityIds.length,
+      totalEdgeCount: this.index.edgeIds.length,
+      ready: this.ready,
+      contextLost: this.contextLost,
+      error: this.error,
+    }
+  }
+
+  private emit(): void {
+    const snap = this.getSnapshot()
+    for (const listener of this.listeners) {
+      listener(snap)
+    }
+  }
+
+  private syncRenderer(): void {
+    if (!this.renderer) return
+    const focusId = this.hoveredId ?? this.selectedId
+    const highlightedIds = new Set<string>()
+    if (focusId) {
+      highlightedIds.add(focusId)
+      for (const neighbor of getNeighbors(this.index, focusId)) {
+        if (this.filtered.visibleEntityIds.has(neighbor)) {
+          highlightedIds.add(neighbor)
+        }
+      }
+    }
+
+    this.renderer.applyState({
+      activeDeckIds: this.activeDeckIds,
+      visibleEntityIds: this.filtered.visibleEntityIds,
+      visibleEdgeIds: this.filtered.visibleEdgeIds,
+      hoveredId: this.hoveredId,
+      selectedId: this.selectedId,
+      highlightedIds,
+    })
+  }
+
+  public mount(container: HTMLElement): void {
+    this.unmount()
+    try {
+      this.renderer = new UniverseRenderer({
+        container,
+        index: this.index,
+        layouts: this.layouts,
+        onHover: (entityId, x, y) => this.handleHover(entityId, x, y),
+        onSelect: (entityId) => this.selectEntity(entityId, true),
+        onContextLost: (lost) => {
+          this.contextLost = lost
+          this.emit()
+        },
+        onFps: this.onFpsCallback,
+        onReady: () => {
+          this.ready = true
+          this.error = null
+          this.syncRenderer()
+          this.emit()
+        },
+      })
+    } catch (err) {
+      this.error = err instanceof Error ? err.message : 'Unable to initialize WebGL renderer.'
+      this.ready = false
+      this.emit()
+    }
+  }
+
+  public unmount(): void {
+    if (this.renderer) {
+      this.renderer.dispose()
+      this.renderer = null
+    }
+    this.ready = false
+  }
+
+  private handleHover(entityId: string | null, x: number, y: number): void {
+    const prevId = this.hoveredId
+    this.hoveredId = entityId
+
+    if (!entityId) {
+      this.hoverTooltip = null
+      if (prevId !== null) {
+        this.syncRenderer()
+        this.emit()
+      }
+      return
+    }
+
+    const entity = this.index.entitiesById.get(entityId)
+    const deck = entity ? this.index.decksById.get(entity.deckId) : undefined
+    this.hoverTooltip =
+      entity && deck
+        ? {
+            entityId,
+            title: entity.title,
+            deckTitle: deck.title,
+            deckColor: deck.color,
+            x,
+            y,
+          }
+        : null
+
+    if (prevId !== entityId) {
+      this.syncRenderer()
+    }
+    this.emit()
+  }
+
+  public selectEntity(entityId: string | null, focusCamera = true): void {
+    if (entityId) {
+      const entity = this.index.entitiesById.get(entityId)
+      if (!entity) return
+      // Automatically reveal the entity's deck if it was filtered out (e.g. from search).
+      if (!this.activeDeckIds.has(entity.deckId)) {
+        this.activeDeckIds.add(entity.deckId)
+        this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+      }
+    }
+
+    this.selectedId = entityId
+    this.syncRenderer()
+    if (entityId && focusCamera) {
+      this.renderer?.focusEntity(entityId)
+    }
+    this.emit()
+  }
+
+  public clearSelection(): void {
+    this.selectedId = null
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public toggleDeck(deckId: string): void {
+    if (this.activeDeckIds.has(deckId)) {
+      this.activeDeckIds.delete(deckId)
+    } else {
+      this.activeDeckIds.add(deckId)
+    }
+    this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+    if (this.selectedId && !this.filtered.visibleEntityIds.has(this.selectedId)) {
+      this.selectedId = null
+    }
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public focusDeck(deckId: string): void {
+    if (!this.activeDeckIds.has(deckId)) {
+      this.activeDeckIds.add(deckId)
+      this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+    }
+    const deck = this.index.decksById.get(deckId)
+    if (!deck) return
+    const bounds = computeDeckBounds(deckId, this.layouts, deck.cluster.center)
+    this.syncRenderer()
+    this.renderer?.focusDeck(bounds)
+    this.emit()
+  }
+
+  public showAllDecks(): void {
+    this.activeDeckIds = new Set(this.dataset.decks.map((d) => d.id))
+    this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public clearAllDecks(): void {
+    this.activeDeckIds = new Set()
+    this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
+    this.selectedId = null
+    this.hoveredId = null
+    this.hoverTooltip = null
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public resetView(): void {
+    this.selectedId = null
+    this.hoveredId = null
+    this.hoverTooltip = null
+    this.syncRenderer()
+    this.renderer?.resetView()
+    this.emit()
+  }
+
+  public zoomIn(): void {
+    this.renderer?.zoomIn()
+  }
+
+  public zoomOut(): void {
+    this.renderer?.zoomOut()
+  }
+
+  public search(query: string): SearchMatch[] {
+    return fuzzySearchEntities(this.index, query, 20)
+  }
+}

@@ -1,0 +1,27 @@
+schemaVersion: "1.0.0"
+note: >
+  Human editorial review queue generated and maintained during Phase D1/D2.
+  Items requiring citation, license confirmation, or identity disambiguation
+  remain here until explicitly reviewed.
+
+pendingItems:
+  - id: rev-einstein-source
+    entityId: "cosmora:physicist/albert-einstein"
+    kind: missing_source
+    priority: high
+    note: "Attach primary historical/archival reference for the 1915 field equations."
+    status: pending
+
+  - id: rev-prototype-edges
+    entityId: "cosmora:edge-set/prototype-10"
+    kind: relationship_verification
+    priority: high
+    note: "All 10 prototype edges are currently illustrative (needs_review). Require evidence sources before upgrading to verified."
+    status: pending
+
+  - id: rev-landing-art-licenses
+    entityId: "cosmora:artwork/landing-webp-set"
+    kind: artwork_attribution
+    priority: medium
+    note: "Confirm origin and licensing metadata for the 13 local illustration assets in public/cosmos/*.webp."
+    status: pending

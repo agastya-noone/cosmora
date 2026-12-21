@@ -1,0 +1,260 @@
+{
+  "executedAt": "2026-12-21T22:16:27.371864+00:00",
+  "results": [
+    {
+      "source": "exoplanet_archive",
+      "target": "TRAPPIST-1 e (pscomppars)",
+      "status": "ok",
+      "elapsedMs": 2299.3,
+      "resultCount": 1,
+      "sample": {
+        "pl_name": "TRAPPIST-1 e",
+        "hostname": "TRAPPIST-1",
+        "pl_rade": 0.92,
+        "pl_bmasse": 0.692,
+        "pl_orbper": 6.101013,
+        "discoverymethod": "Transit",
+        "disc_year": 2017,
+        "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+      },
+      "error": null
+    },
+    {
+      "source": "exoplanet_archive",
+      "target": "TRAPPIST-1 e (ps)",
+      "status": "ok",
+      "elapsedMs": 1587.2,
+      "resultCount": 1,
+      "sample": {
+        "pl_name": "TRAPPIST-1 e",
+        "hostname": "TRAPPIST-1",
+        "pl_rade": 0.918,
+        "pl_bmasse": 0.62,
+        "pl_orbper": 6.099615,
+        "discoverymethod": "Transit",
+        "disc_year": 2017,
+        "disc_refname": "<a refstr=GILLON_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017Natur.542..456G/abstract target=ref>Gillon et al. 2017</a>"
+      },
+      "error": null
+    },
+    {
+      "source": "gaia_archive",
+      "target": "gaiadr3.gaia_source sky box (TRAPPIST-1 region)",
+      "status": "ok",
+      "elapsedMs": 4638.1,
+      "resultCount": 1,
+      "sample": {
+        "source_id": 2635476595221154048,
+        "ra": 346.64483165195367,
+        "dec": -5.074898425312689,
+        "parallax": null,
+        "parallax_error": null,
+        "pmra": null,
+        "pmdec": null,
+        "phot_g_mean_mag": 21.487818,
+        "ruwe": null
+      },
+      "error": null
+    },
+    {
+      "source": "gaia_archive",
+      "target": "fetch_source(2635476595221154048)",
+      "status": "ok",
+      "elapsedMs": 5809.6,
+      "resultCount": 1,
+      "sample": {
+        "source_id": 2635476595221154048,
+        "ra": 346.64483165195367,
+        "dec": -5.074898425312689,
+        "parallax": null,
+        "parallax_error": null,
+        "pmra": null,
+        "pmdec": null,
+        "phot_g_mean_mag": 21.487818,
+        "ruwe": null
+      },
+      "error": null
+    },
+    {
+      "source": "simbad",
+      "target": "Sagittarius A*",
+      "status": "failed",
+      "elapsedMs": 4694.3,
+      "resultCount": 0,
+      "sample": null,
+      "error": "AdapterError: simbad request failed: Client error '404 Not Found' for url 'https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+b.main_id%2C+b.otype%2C+b.ra%2C+b.dec%2C+b.sp_type+FROM+basic+AS+b+JOIN+ident+AS+i+ON+i.oidref+%3D+b.oid+WHERE+i.id+%3D+%27Sagittarius+A%2A%27'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "source": "simbad",
+      "target": "TRAPPIST-1",
+      "status": "failed",
+      "elapsedMs": 3861.6,
+      "resultCount": 0,
+      "sample": null,
+      "error": "AdapterError: simbad request failed: Client error '404 Not Found' for url 'https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+b.main_id%2C+b.otype%2C+b.ra%2C+b.dec%2C+b.sp_type+FROM+basic+AS+b+JOIN+ident+AS+i+ON+i.oidref+%3D+b.oid+WHERE+i.id+%3D+%27TRAPPIST-1%27'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "source": "simbad",
+      "target": "M16",
+      "status": "failed",
+      "elapsedMs": 3920.1,
+      "resultCount": 0,
+      "sample": null,
+      "error": "AdapterError: simbad request failed: Client error '404 Not Found' for url 'https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+b.main_id%2C+b.otype%2C+b.ra%2C+b.dec%2C+b.sp_type+FROM+basic+AS+b+JOIN+ident+AS+i+ON+i.oidref+%3D+b.oid+WHERE+i.id+%3D+%27M16%27'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "source": "nasa_images",
+      "target": "Sagittarius A*",
+      "status": "empty",
+      "elapsedMs": 480.8,
+      "resultCount": 0,
+      "sample": [],
+      "error": null
+    },
+    {
+      "source": "nasa_images",
+      "target": "TRAPPIST-1",
+      "status": "ok",
+      "elapsedMs": 482.3,
+      "resultCount": 2,
+      "sample": [
+        {
+          "nasaId": "PIA24371",
+          "title": "Comparison of TRAPPIST-1 to the Solar System",
+          "description": "This graph presents measured properties of the seven TRAPPIST-1 exoplanets (labeled b through h), showing how they stack up with one another as well as with Earth and the other inner rocky worlds in our own solar system. The relative sizes of the planets are indicated by the circles. All of the known TRAPPIST-1 planets are larger than Mars, with five of them within 15% of the diameter of Earth.      The vertical axis shows the uncompressed densities of the planets. Density, calculated from a planet's mass and volume, is the first important step in understanding its composition. Uncompressed density takes into account that the larger a planet is, the more its own gravity will pack the planet's material together and increase its density. Uncompressed density, therefore, usually provides a better means of comparing the composition of planets.      The plot shows that the uncompressed densities of the TRAPPIST-1 planets are similar to one another, suggesting they may have all have a similar composition. The four rocky planets in our own solar system show more variation in density compared to the seven TRAPPIST-1 planets. Mercury, for example, contains a much higher percentage of iron than the other three rocky planets and thus has a much higher uncompressed density.      The horizontal axis shows the level of illumination that each planet receives from its host star. The TRAPPIST-1 star is a mere 9% the mass of our Sun, and its temperature is much cooler. But because the TRAPPIST-1 planets orbit so closely to their star, they receive comparable levels of light and heat to Earth and its neighboring planets.      The corresponding \"habitable zones\" — regions where an Earth-like planet could potentially support liquid water on its surface — of the two planetary systems are indicated near the top of the plot. The the two zones do not line up exactly because the cooler TRAPPIST-1 star emitting more of its light in the form of infrared radiation that is more efficiently absorbed by an Earth-like atmosphere. Since it takes less illumination to reach the same temperatures, the habitable zone shifts farther away from the star.      The masses and densities of the TRAPPIST-1 planets were determined by measurements of slight variations in the timings of their orbits using extensive observations made by NASA's Spitzer and Kepler space telescopes, in combination with data from Hubble and a number of ground-based telescopes. The latest analysis, which includes Spitzer's complete record of over 1,000 hours of TRAPPIST-1 observations, has reduced the uncertainties of the mass measurements to a mere 3-6%. These are among the most accurate measurements of planetary masses anywhere outside of our solar system.  https://photojournal.jpl.nasa.gov/catalog/PIA24371",
+          "creator": "NASA/JPL-Caltech",
+          "mediaType": "image",
+          "dateCreated": "2021-01-22T00:00:00Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA24371/PIA24371~medium.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA24371",
+          "requiresThirdPartyReview": false
+        },
+        {
+          "nasaId": "PIA21751",
+          "title": "TRAPPIST-1 System - Artist Concept",
+          "description": "This illustration shows what the TRAPPIST-1 system might look like from a vantage point near planet TRAPPIST-1f (at right).  The system has been revealed through observations from NASA's Spitzer Space Telescope and the ground-based TRAPPIST (TRAnsiting Planets and PlanetesImals Small Telescope) telescope, as well as other ground-based observatories. The system was named for the TRAPPIST telescope.  The seven planets of TRAPPIST-1 are all Earth-sized and terrestrial, according to research published in 2017 in the journal Nature. TRAPPIST-1 is an ultra-cool dwarf star in the constellation Aquarius, and its planets orbit very close to it.  They are likely all tidally locked, meaning the same face of the planet is always pointed at the star, as the same side of our moon is always pointed at Earth. This creates a perpetual night side and perpetual day side on each planet.  TRAPPIST-1b and c receive the most light from the star and would be the warmest. TRAPPIST-1e, f and g all orbit in the habitable zone, the area where liquid water is most likely to be detected. But any of the planets could potentially harbor liquid water, depending on their compositions.   https://photojournal.jpl.nasa.gov/catalog/PIA21751",
+          "creator": "NASA/JPL-Caltech",
+          "mediaType": "image",
+          "dateCreated": "2017-08-11T00:00:00Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA21751/PIA21751~small.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA21751",
+          "requiresThirdPartyReview": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "source": "nasa_images",
+      "target": "Voyager 1",
+      "status": "ok",
+      "elapsedMs": 494.2,
+      "resultCount": 2,
+      "sample": [
+        {
+          "nasaId": "PIA17464",
+          "title": "Voyager 1 Launch 1977",
+          "description": "This photograph from Sept. 5, 1977, shows the launch of NASA Voyager 1 spacecraft from NASA Kennedy Space Center at Cape Canaveral, Fla.",
+          "creator": "NASA/KSC",
+          "mediaType": "image",
+          "dateCreated": "2013-09-19T21:57:28Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA17464/PIA17464~medium.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA17464",
+          "requiresThirdPartyReview": false
+        },
+        {
+          "nasaId": "PIA16486",
+          "title": "Voyager 1 Explores the Magnetic",
+          "description": "This image from a set of animations show NASA Voyager 1 spacecraft exploring a new region in our solar system called the magnetic highway.",
+          "creator": "NASA/JPL-Caltech",
+          "mediaType": "image",
+          "dateCreated": "2012-12-03T19:00:05Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA16486/PIA16486~small.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA16486",
+          "requiresThirdPartyReview": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "source": "nasa_images",
+      "target": "Pillars of Creation",
+      "status": "ok",
+      "elapsedMs": 501.6,
+      "resultCount": 2,
+      "sample": [
+        {
+          "nasaId": "GSFC_20171208_Archive_e000732",
+          "title": "Pillars of Creation Revealed in 3-D",
+          "description": "This video clip shows a visualisation of the three-dimensional structure of the Pillars of Creation within the star formation region Messier 16 (also called the Eagle Nebula). It is based on new observations of the object using the MUSE instrument on ESO’s Very Large Telescope in Chile. The pillars actually consist of several distinct pieces on either side of the star cluster NGC 6611.  Credit: ESO/M. Kornmesser  Read more: <a href=\"http://www.nasa.gov/image-feature/goddard/pillars-of-creation-revealed-in-3-d\" rel=\"nofollow\">www.nasa.gov/image-feature/goddard/pillars-of-creation-re...</a>  <b><a href=\"http://www.nasa.gov/audience/formedia/features/MP_Photo_Guidelines.html\" rel=\"nofollow\">NASA image use policy.</a></b>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b> enables NASA’s mission through four scientific endeavors: Earth Science, Heliophysics, Solar System Exploration, and Astrophysics. Goddard plays a leading role in NASA’s accomplishments by contributing compelling scientific knowledge to advance the Agency’s mission.  <b>Follow us on <a href=\"http://twitter.com/NASAGoddardPix\" rel=\"nofollow\">Twitter</a></b>  <b>Like us on <a href=\"http://www.facebook.com/pages/Greenbelt-MD/NASA-Goddard/395013845897?ref=tsd\" rel=\"nofollow\">Facebook</a></b>  <b>Find us on <a href=\"http://instagrid.me/nasagoddard/?vm=grid\" rel=\"nofollow\">Instagram</a></b>",
+          "creator": "GSFC",
+          "mediaType": "image",
+          "dateCreated": "2017-12-08T00:00:00Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000732/GSFC_20171208_Archive_e000732~thumb.jpg",
+          "itemUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000732",
+          "requiresThirdPartyReview": false
+        },
+        {
+          "nasaId": "GSFC_20171208_Archive_e000842",
+          "title": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'",
+          "description": "This NASA Hubble Space Telescope image, taken in near-infrared light, transforms the pillars into eerie, wispy silhouettes, which are seen against a background of myriad stars.  The near-infrared light can penetrate much of the gas and dust, revealing stars behind the nebula as well as hidden away inside the pillars. Some of the gas and dust clouds are so dense that even the near-infrared light cannot penetrate them. New stars embedded in the tops of the pillars, however, are apparent as bright sources that are unseen in the visible image.  The ghostly bluish haze around the dense edges of the pillars is material getting heated up by the intense ultraviolet radiation from a cluster of young, massive stars and evaporating away into space. The stellar grouping is above the pillars and cannot be seen in the image. At the top edge of the left-hand pillar, a gaseous fragment has been heated up and is flying away from the structure, underscoring the violent nature of star-forming regions.  Astronomers used filters that isolate the light from newly formed stars, which are invisible in the visible-light image. At these wavelengths, astronomers are seeing through the pillars and even through the back wall of the nebula cavity and can see the next generations of stars just as they're starting to emerge from their formative nursery.  Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)  Read more: <a href=\"http://1.usa.gov/1HGfkqr\" rel=\"nofollow\">1.usa.gov/1HGfkqr</a>  <b><a href=\"http://www.nasa.gov/audience/formedia/features/MP_Photo_Guidelines.html\" rel=\"nofollow\">NASA image use policy.</a></b>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b> enables NASA’s mission through four scientific endeavors: Earth Science, Heliophysics, Solar System Exploration, and Astrophysics. Goddard plays a leading role in NASA’s accomplishments by contributing compelling scientific knowledge to advance the Agency’s mission.  <b>Follow us on <a href=\"http://twitter.com/NASAGoddardPix\" rel=\"nofollow\">Twitter</a></b>  <b>Like us on <a href=\"http://www.facebook.com/pages/Greenbelt-MD/NASA-Goddard/395013845897?ref=tsd\" rel=\"nofollow\">Facebook</a></b>  <b>Find us on <a href=\"http://instagrid.me/nasagoddard/?vm=grid\" rel=\"nofollow\">Instagram</a></b>",
+          "creator": "GSFC",
+          "mediaType": "image",
+          "dateCreated": "2017-12-08T00:00:00Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~medium.jpg",
+          "itemUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842",
+          "requiresThirdPartyReview": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "source": "nasa_images",
+      "target": "Saturn",
+      "status": "ok",
+      "elapsedMs": 483.4,
+      "resultCount": 2,
+      "sample": [
+        {
+          "nasaId": "PIA01973",
+          "title": "Saturn Atmosphere",
+          "description": "Saturn Atmosphere",
+          "creator": "NASA/JPL",
+          "mediaType": "image",
+          "dateCreated": "1999-06-16T10:03:17Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA01973/PIA01973~thumb.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA01973",
+          "requiresThirdPartyReview": false
+        },
+        {
+          "nasaId": "PIA08206",
+          "title": "Saturn Streamers",
+          "description": "Saturn Streamers",
+          "creator": "NASA/JPL/Space Science Institute",
+          "mediaType": "image",
+          "dateCreated": "2006-06-23T12:50:15Z",
+          "copyrightNotice": null,
+          "assetUrl": "https://images-assets.nasa.gov/image/PIA08206/PIA08206~small.jpg",
+          "itemUrl": "https://images.nasa.gov/details/PIA08206",
+          "requiresThirdPartyReview": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "source": "wikidata",
+      "target": "SPARQL label check (\"Voyager 1\", \"Albert Einstein\")",
+      "status": "failed",
+      "elapsedMs": 4013.2,
+      "resultCount": 0,
+      "sample": null,
+      "error": "AdapterError: wikidata request failed: Client error '403 Forbidden' for url 'https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+WHERE+%7B+VALUES+%3Fname+%7B+%22Voyager+1%22%40en+%22Albert+Einstein%22%40en+%7D+%3Fitem+rdfs%3Alabel+%3Fname+.+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D+%7D+LIMIT+4&format=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    }
+  ]
+}
