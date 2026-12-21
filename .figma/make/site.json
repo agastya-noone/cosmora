@@ -1,0 +1,10 @@
+{
+  "description": "Explore a cinematic digital astronomy museum featuring collectible discoveries, themed decks, guided journeys, and interactive connections across the cosmos.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

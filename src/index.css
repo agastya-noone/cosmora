@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'DM Mono', monospace;
+  --color-night: #080a13;
+  --color-panel: #101320;
+  --color-starlight: #f1eef8;
+  --color-silver: #b0b3c6;
+  --color-orbit: #b7a8f3;
+  --color-rule: #2b2e43;
+  --animate-arrive: arrive 850ms ease-out both;
+  --animate-twinkle: twinkle 22s ease-in-out infinite alternate;
+  --animate-stardrift: stardrift 30s ease-in-out infinite alternate;
+  --animate-signal: signal 8s ease-in-out infinite;
+  --animate-sweep: sweep 650ms ease-out both;
+}
+
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes twinkle {
+  from { opacity: .38; transform: translate3d(0, 0, 0); }
+  to { opacity: .64; transform: translate3d(4px, -5px, 0); }
+}
+
+@keyframes stardrift {
+  from { opacity: .46; transform: translate3d(0, 0, 0); }
+  to { opacity: .82; transform: translate3d(-8px, 5px, 0); }
+}
+
+@keyframes signal {
+  0%, 100% { opacity: 0; transform: translateX(-55%); }
+  3% { opacity: 1; }
+  14% { opacity: 1; }
+  18%, 99% { opacity: 0; transform: translateX(55%); }
+}
+
+@keyframes sweep {
+  from { opacity: 0; transform: scaleX(0); }
+  40% { opacity: 1; }
+  to { opacity: .65; transform: scaleX(1); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--color-night);
+    color: var(--color-starlight);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    [data-signal] {
+      display: none;
+    }
+  }
+}
