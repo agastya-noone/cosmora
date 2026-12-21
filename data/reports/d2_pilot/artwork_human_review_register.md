@@ -5,7 +5,7 @@ No images were marked `approved` in this phase. Every item below awaits human re
 | Entity | Candidate Title | Original Page | Provider / Credit | License | Relevance | Status | Human Inspection Needed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sagittarius A* | Hubble's Slice of Sagittarius | `.../GSFC_20171208_Archive_e000137` | GSFC | `review-required` | Partial (constellation field) | `needs_review` | Confirm if EHT 2022 Sgr A* image is preferred |
-| M87* | *Official candidate*: ESO/EHT `eso1907a` | `eso.org/public/images/eso1907a/` | EHT Collaboration / ESO | **CC BY 4.0** | **High** (direct black hole shadow) | `needs_review` | Confirm download & CC BY 4.0 attribution line |
+| M87* | ESO/EHT `eso1907a` | `https://www.eso.org/public/images/eso1907a/` | EHT Collaboration | **CC BY 4.0** | **High** (direct black hole shadow) | **`approved`** (2026-12-22) | Approved by project owner |
 | Neutron Stars | Different Types of Neutron Stars (Illustration) | `.../PIA23863` | NASA/JPL-Caltech | `review-required` | High (labelled illustration) | `needs_review` | Verify non-third-party status & label as illustration |
 | Proxima Centauri | Hubble's Best Image of Alpha Centauri A and B | `.../GSFC_20171208_Archive_e000214` | ESA/NASA | `review-required` | Partial (companions, not Proxima) | `needs_review` | Confirm replacement with Proxima Centauri image |
 | The Sun | Active Region of the Sun (2007) | `.../PIA09322` | NASA/JPL-Caltech/NRL/GSFC | `review-required` | High | `needs_review` | Verify JPL usage policy & attribution |
@@ -15,7 +15,7 @@ No images were marked `approved` in this phase. Every item below awaits human re
 | 51 Pegasi b | COSMORA Procedural Emblem | `procedural://cosmora/51-pegasi-b` | COSMORA | `procedural-cosmora` | N/A (emblem) | `procedural` | Confirm emblem treatment (no direct photo exists) |
 | Kepler-186f | Kepler-186f Artist Concept | `.../PIA17999` | NASA/Ames/SETI/JPL-Caltech | `review-required` | High (artist concept) | `needs_review` | Check SETI Institute joint credit & caption |
 | The Milky Way | Tracing the growth of Milky Way-like galaxies | `.../GSFC_20171208_Archive_e001326` | GSFC | `review-required` | Partial | `needs_review` | Confirm subject matches Milky Way |
-| The Pillars of Creation | *Official candidate*: ESA/Hubble `heic1501a` | `esahubble.org/images/heic1501a/` | NASA, ESA/Hubble & Hubble Heritage Team | **CC BY 4.0** | **High** | `needs_review` | Confirm replacement of `ESO/M. Kornmesser` hit |
+| The Pillars of Creation | ESA/Hubble `heic1501a` | `https://esahubble.org/images/heic1501a/` | NASA, ESA/Hubble and the Hubble Heritage Team | **CC BY 4.0** | **High** | **`approved`** (2026-12-22) | Approved by project owner |
 | Andromeda Galaxy | Andromeda Galaxy | `.../PIA04921` | NASA/JPL/Caltech | `review-required` | High | `needs_review` | Verify image page & full credit |
 | Saturn | Saturn A-Ring | `.../PIA01988` | NASA/JPL | `review-required` | High (close-up rings) | `needs_review` | Confirm full-planet vs ring close-up |
 | Titan | Cloud forming on Saturn's moon Titan | `.../GSFC_20171208_Archive_e000212` | GSFC | `review-required` | High | `needs_review` | Verify original source rights |

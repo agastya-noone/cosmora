@@ -1,0 +1,53 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:54.992540+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=LIGO+interferometer&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA24129/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2020-10-19T00:00:00Z",
+              "description": "The biggest merger yet between two black holes produced gravity waves that were detected by gravitational wave detection systems. This analysis is the latest to come out of the international LIGO-VIRGO collaboration, which operates three super-sensitive gravitational wave-detection systems in America and Europe (Information from BBC News, September 2). The systems consist of two interferometers at right angles to each other. The two American LIGO systems are located near Livingston, LA (left image) and near Hanford, WA (center image); the European VIRGO system is located near Pisa, Italy (right image). The three ASTER cutouts each cover an area of 6 by 6 km.  https://photojournal.jpl.nasa.gov/catalog/PIA24129",
+              "description_508": "NASA's Terra spacecraft shows three super-sensitive gravitational wave-detection systems in America and Europe. The two American LIGO systems are located near Livingston, LA and near Hanford, WA. The European VIRGO system is located near Pisa, Italy.",
+              "keywords": [
+                "Terra",
+                "Earth"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA24129",
+              "secondary_creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+              "title": "Gravity Wave Detectors"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA24129/PIA24129~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 1200,
+              "size": 102000,
+              "height": 400
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA24129/PIA24129~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 400,
+              "width": 1200,
+              "size": 101000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 1
+      }
+    }
+  }
+}

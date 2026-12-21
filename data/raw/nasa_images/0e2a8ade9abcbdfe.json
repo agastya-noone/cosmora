@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:47.997238+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Orion+Nebula&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA04227/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "1999-12-02T00:00:08Z",
+              "description": "Astronomers using NASA Hubble Space Telescope have found a bow shock around a very young star in the nearby Orion nebula, an intense star-forming region of gas and dust. ",
+              "description_508": "Astronomers using NASA Hubble Space Telescope have found a bow shock around a very young star in the nearby Orion nebula, an intense star-forming region of gas and dust. ",
+              "keywords": [
+                "Orion Nebula",
+                "Hubble Space Telescope"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA04227",
+              "secondary_creator": "NASA and the Hubble Heritage Team STScI/AURA",
+              "title": "Orion Nebula and Bow Shock"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04227/PIA04227~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 533
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04227/PIA04227~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 533
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04227/PIA04227~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 895,
+              "width": 1074,
+              "size": 65000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 27
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Orion+Nebula&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

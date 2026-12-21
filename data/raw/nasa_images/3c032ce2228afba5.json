@@ -1,0 +1,83 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:09.547679+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=quasar+black+hole&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA15811/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2012-08-29T17:00:03Z",
+              "description": "This zoomed-in view of a portion of the all-sky survey from NASA Wide-field Infrared Survey Explorer shows a collection of quasar candidates shown in yellow circles. Quasars are supermassive black holes feeding off gas and dust.",
+              "description_508": "This zoomed-in view of a portion of the all-sky survey from NASA Wide-field Infrared Survey Explorer shows a collection of quasar candidates shown in yellow circles. Quasars are supermassive black holes feeding off gas and dust.",
+              "keywords": [
+                "Wide-field Infrared Survey Explorer WISE"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA15811",
+              "secondary_creator": "NASA/JPL-Caltech/UCLA/STScI",
+              "title": "Exposing Black Holes Disguised in Dust"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA15811/PIA15811~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 318000,
+              "height": 1280
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA15811/PIA15811~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 95000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA15811/PIA15811~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 95000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA15811/PIA15811~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 611000,
+              "height": 1920
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA15811/PIA15811~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2100,
+              "width": 2100,
+              "size": 723000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 68
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=quasar+black+hole&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

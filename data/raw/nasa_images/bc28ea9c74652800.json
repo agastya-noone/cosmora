@@ -1,0 +1,85 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:43.534075+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=55+Cancri+e&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA22069/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2017-11-16T00:00:00Z",
+              "description": "The super-Earth exoplanet 55 Cancri e, depicted with its star in this artist's concept, likely has an atmosphere thicker than Earth's, with ingredients that could be similar to those of Earth's atmosphere, according to a 2017 study using data from NASA's Spitzer Space Telescope. Scientists say the planet may be entirely covered in lava. The planet is so close to its star that one face of the planet consistently faces the star, resulting in a dayside and a nightside.   https://photojournal.jpl.nasa.gov/catalog/PIA22069",
+              "description_508": "The super-Earth exoplanet 55 Cancri e, depicted with its star in this artist's concept, likely has an atmosphere thicker than Earth's but with ingredients that could be similar to those of Earth's atmosphere.",
+              "keywords": [
+                "Spitzer Space Telescope",
+                "exoplanet",
+                "55 Cancri e"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA22069",
+              "secondary_creator": "NASA/JPL-Caltech",
+              "title": "55 Cancri e with Atmosphere (Artist's Concept)"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA22069/PIA22069~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 46000,
+              "height": 720
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA22069/PIA22069~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 14000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA22069/PIA22069~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 14000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA22069/PIA22069~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 88000,
+              "height": 1080
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA22069/PIA22069~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2700,
+              "width": 4800,
+              "size": 3300000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 6
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=55+Cancri+e&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

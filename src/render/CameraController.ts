@@ -91,6 +91,19 @@ export class CameraController {
   }
 
   private startTransition(endPos: THREE.Vector3, endTarget: THREE.Vector3, duration: number): void {
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    if (prefersReducedMotion || duration <= 0) {
+      this.transition = null
+      this.camera.position.copy(endPos)
+      this.controls.target.copy(endTarget)
+      this.controls.update()
+      return
+    }
+
     this.transition = {
       startPos: this.camera.position.clone(),
       endPos,

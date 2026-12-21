@@ -1,0 +1,25 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:50:40.942362+00:00",
+  "payload": [
+    {
+      "pl_name": "HD 209458 b",
+      "hostname": "HD 209458",
+      "pl_rade": 15.58051,
+      "pl_bmasse": 232.0159,
+      "pl_orbper": 3.52474859,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 1999,
+      "disc_refname": "<a refstr=HENRY_ET_AL__2000 href=https://ui.adsabs.harvard.edu/abs/2000ApJ...529L..41H/abstract target=ref> Henry et al. 2000 </a>",
+      "pl_radeerr1": 0.22418,
+      "pl_radeerr2": -0.22418,
+      "pl_bmasseerr1": 12.7132,
+      "pl_bmasseerr2": -12.7132,
+      "pl_orbpererr1": 3.8e-07,
+      "pl_orbpererr2": -3.8e-07,
+      "default_flag": 1,
+      "pl_refname": "<a refstr=STASSUN_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017AJ....153..136S/abstract target=ref>Stassun et al. 2017</a>"
+    }
+  ]
+}

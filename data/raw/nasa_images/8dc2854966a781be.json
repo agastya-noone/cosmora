@@ -1,0 +1,83 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:52.595249+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=gravitational+lensing&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA23641/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2020-01-08T00:00:00Z",
+              "description": "This graphic illustrates how a faraway quasar (an extremely bright region in the center of some distant galaxies) is altered by a massive foreground galaxy. The galaxy's powerful gravity warps and magnifies the quasar's light, producing four distorted images of the quasar.  Dark matter is an invisible substance that makes up the bulk of the universe's mass and creates the scaffolding upon which galaxies are built.  Quadruple images of a quasar rare because the background quasar and foreground galaxy require an almost perfect alignment.  https://photojournal.jpl.nasa.gov/catalog/PIA23641",
+              "description_508": "This graphic illustrates how a faraway quasar (an extremely bright region in the center of some distant galaxies) is altered by a massive foreground galaxy.",
+              "keywords": [
+                "Gravitational Lensing"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA23641",
+              "secondary_creator": "NASA, ESA and D. Player (STScI)",
+              "title": "Gravitational Lensing Graphic"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23641/PIA23641~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 97000,
+              "height": 675
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23641/PIA23641~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 25000,
+              "height": 337
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23641/PIA23641~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 25000,
+              "height": 337
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23641/PIA23641~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 211000,
+              "height": 1012
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA23641/PIA23641~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2160,
+              "width": 4096,
+              "size": 733000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 30
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=gravitational+lensing&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

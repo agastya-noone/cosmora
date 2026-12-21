@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:51.628426+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Pluto+New+Horizons&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA09234/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2007-04-02T23:50:04Z",
+              "description": "The Long Range Reconnaissance Imager on NASA New Horizons acquired images of the Pluto field three days apart in late September 2006, in order to see Pluto motion against a dense background of stars.",
+              "description_508": "The Long Range Reconnaissance Imager on NASA New Horizons acquired images of the Pluto field three days apart in late September 2006, in order to see Pluto motion against a dense background of stars.",
+              "keywords": [
+                "Pluto",
+                "New Horizons"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA09234",
+              "secondary_creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest   Research Institute",
+              "title": "New Horizons Sees Pluto"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09234/PIA09234~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 62000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09234/PIA09234~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 62000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA09234/PIA09234~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 896,
+              "width": 896,
+              "size": 117000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 466
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Pluto+New+Horizons&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

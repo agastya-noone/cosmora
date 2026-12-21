@@ -52,8 +52,8 @@ def test_artwork_status_model_is_independent_and_honest() -> None:
     assert len(images) == 20
     statuses = {img["artworkStatus"] for img in images}
     assert statuses.issubset(allowed)
-    # No artwork auto-approved in D2-A2 without human sign-off.
-    assert sum(1 for img in images if img["artworkStatus"] == "approved") == 0
+    # Reflects explicit owner sign-off dated 2026-12-22 (M87* eso1907a + Pillars heic1501a).
+    assert sum(1 for img in images if img["artworkStatus"] == "approved") == 2
     assert sum(1 for img in images if img["artworkStatus"] == "rejected") == 4
     assert sum(1 for img in images if img["artworkStatus"] == "procedural") == 1
-    assert sum(1 for img in images if img["artworkStatus"] == "needs_review") == 15
+    assert sum(1 for img in images if img["artworkStatus"] == "needs_review") == 13

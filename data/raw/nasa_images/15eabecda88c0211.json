@@ -1,0 +1,67 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:52.108376+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Cosmic+Microwave+Background&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA18916/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2015-02-05T17:55:05Z",
+              "description": "A visualization of the polarization of the Cosmic Microwave Background, or CMB, as detected by ESA Planck satellite over the entire sky.",
+              "description_508": "A visualization of the polarization of the Cosmic Microwave Background, or CMB, as detected by ESA Planck satellite over the entire sky.",
+              "keywords": [
+                "Planck"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA18916",
+              "secondary_creator": "ESA/Planck Collaboration",
+              "title": "Polarization of the Cosmic Microwave Background"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA18916/PIA18916~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 34000,
+              "height": 320
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA18916/PIA18916~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 34000,
+              "height": 320
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA18916/PIA18916~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1200,
+              "width": 2400,
+              "size": 434000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 67
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Cosmic+Microwave+Background&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

@@ -4,8 +4,8 @@ Allowed decision states: `Pending` | `Approved` | `Rejected` | `Deferred`.
 **All decisions remain `Pending` until explicitly approved by the user.**
 
 ## A. Artwork Decisions
-- [ ] `Pending` — Approve **ESO/EHT `eso1907a`** (CC BY 4.0) for **M87\***
-- [ ] `Pending` — Approve **ESA/Hubble `heic1501a`** (CC BY 4.0) for **The Pillars of Creation**
+- [x] `Approved` (2026-12-22) — Approve **ESO/EHT `eso1907a`** (CC BY 4.0; Credit: *EHT Collaboration*) for **M87\***
+- [x] `Approved` (2026-12-22) — Approve **ESA/Hubble `heic1501a`** (CC BY 4.0; Credit: *NASA, ESA/Hubble and the Hubble Heritage Team*) for **The Pillars of Creation**
 - [ ] `Pending` — Confirm procedural emblems for the **4 rejected candidates** (`Albert Einstein`, `General Relativity`, `Proxima Centauri b`, `Event Horizon Telescope`)
 - [ ] `Pending` — Confirm procedural emblem for **51 Pegasi b**
 - [ ] `Pending` — Complete rights/relevance review for remaining **13 `needs_review`** NASA image candidates (including historical accuracy check on `PIA17995` for Gravitational Waves)
@@ -22,4 +22,4 @@ Allowed decision states: `Pending` | `Approved` | `Rejected` | `Deferred`.
 
 ## D. Production Merge Readiness
 - [ ] `Pending` — Authorize merging `data/d2_pilot/` into `data/generated/` (currently **blocked** until A, B, and C are resolved)
-- [ ] `Pending` — Authorize starting **Phase D2-B**
+- [x] `Approved` (2026-12-22) — Authorize starting **Phase D2-B** (isolated in `data/d2_b/`)

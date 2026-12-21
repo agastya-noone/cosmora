@@ -24,6 +24,7 @@ export interface RenderHighlightState {
   hoveredId: string | null
   selectedId: string | null
   highlightedIds: ReadonlySet<string>
+  pathHighlightedIds?: ReadonlySet<string>
 }
 
 /**
@@ -151,6 +152,7 @@ export class UniverseRenderer {
     this.edgeRenderer.applyState({
       visibleEdgeIds: state.visibleEdgeIds,
       focusId: state.hoveredId ?? state.selectedId,
+      pathHighlightedIds: state.pathHighlightedIds,
     })
   }
 

@@ -1,0 +1,25 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:50:43.048398+00:00",
+  "payload": [
+    {
+      "pl_name": "55 Cnc e",
+      "hostname": "55 Cnc",
+      "pl_rade": 1.875,
+      "pl_bmasse": 7.99,
+      "pl_orbper": 0.7365474,
+      "discoverymethod": "Radial Velocity",
+      "disc_year": 2004,
+      "disc_refname": "<a refstr=MCARTHUR_ET_AL__2004 href=https://ui.adsabs.harvard.edu/abs/2004ApJ...614L..81M/abstract target=ref> McArthur et al. 2004 </a>",
+      "pl_radeerr1": 0.029,
+      "pl_radeerr2": -0.029,
+      "pl_bmasseerr1": 0.32,
+      "pl_bmasseerr2": -0.33,
+      "pl_orbpererr1": 1.3e-06,
+      "pl_orbpererr2": -1.4e-06,
+      "default_flag": 1,
+      "pl_refname": "<a refstr=BOURRIER_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018A&A...619A...1B/abstract target=ref>Bourrier et al. 2018</a>"
+    }
+  ]
+}

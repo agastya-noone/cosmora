@@ -1,22 +1,31 @@
 import * as THREE from 'three'
+import { computeEdgeCurvePoints } from '../core/edgeCurves'
+import { classifyRelationshipStatus, type RelationshipStatus } from '../core/semantics'
 import type { GraphIndex, NodeLayout } from '../core/types'
 
 export interface EdgeVisualState {
   visibleEdgeIds: ReadonlySet<string>
   focusId: string | null
+  pathHighlightedIds?: ReadonlySet<string>
 }
 
-const INACTIVE_COLOR = new THREE.Color('#3b3960')
-const CROSS_DECK_COLOR = new THREE.Color('#6a6298')
-const ACTIVE_FALLBACK = new THREE.Color('#c4b5fa')
+const CURVE_SEGMENTS = 10
+
+const VERIFIED_COLOR = new THREE.Color('#86efac')
+const PROPOSED_COLOR = new THREE.Color('#d4b483')
+const ILLUSTRATIVE_COLOR = new THREE.Color('#a799e8')
+const ACTIVE_FALLBACK = new THREE.Color('#e0d5ff')
 const DIM_COLOR = new THREE.Color('#141728')
 const HIDDEN_COLOR = new THREE.Color('#080a13')
 const TEMP_A = new THREE.Color()
 const TEMP_B = new THREE.Color()
 
 /**
- * Renders every graph edge in a single batched THREE.LineSegments draw call.
- * Reads actual Edge records and computed NodeLayout coordinates.
+ * Renders every non-rejected graph edge as a smooth, deterministically curved
+ * astronomical thread inside a single batched THREE.LineSegments draw call.
+ *
+ * Visually distinguishes `verified`, `proposed`, and `illustrative` edges and
+ * composes cleanly with Pull a Thread path highlighting without altering status.
  */
 export class EdgeRenderer {
   public readonly lineSegments: THREE.LineSegments
@@ -29,16 +38,24 @@ export class EdgeRenderer {
     target: string
     sourceColor: THREE.Color
     targetColor: THREE.Color
+    status: RelationshipStatus
     isCrossDeck: boolean
+    vertexOffset: number
+    vertexCount: number
   }> = []
 
   constructor(index: GraphIndex, layouts: Map<string, NodeLayout>) {
     const positions: number[] = []
     const colors: number[] = []
+    let cursorVertex = 0
 
     for (const edgeId of index.edgeIds) {
       const edge = index.edgesById.get(edgeId)
       if (!edge) continue
+      const status = classifyRelationshipStatus(edge)
+      // Rejected edges never enter normal 3D graph rendering.
+      if (status === 'rejected') continue
+
       const srcLayout = layouts.get(edge.source)
       const tgtLayout = layouts.get(edge.target)
       if (!srcLayout || !tgtLayout) continue
@@ -48,18 +65,36 @@ export class EdgeRenderer {
       const srcDeck = srcEntity ? index.decksById.get(srcEntity.deckId) : undefined
       const tgtDeck = tgtEntity ? index.decksById.get(tgtEntity.deckId) : undefined
 
-      positions.push(
-        srcLayout.position.x,
-        srcLayout.position.y,
-        srcLayout.position.z,
-        tgtLayout.position.x,
-        tgtLayout.position.y,
-        tgtLayout.position.z,
+      const curvePts = computeEdgeCurvePoints(
+        edge.id,
+        srcLayout.position,
+        tgtLayout.position,
+        CURVE_SEGMENTS,
       )
 
       const isCrossDeck = srcEntity?.deckId !== tgtEntity?.deckId
-      const base = isCrossDeck ? CROSS_DECK_COLOR : INACTIVE_COLOR
-      colors.push(base.r, base.g, base.b, base.r, base.g, base.b)
+      const baseColor =
+        status === 'verified'
+          ? VERIFIED_COLOR
+          : status === 'illustrative'
+            ? ILLUSTRATIVE_COLOR
+            : PROPOSED_COLOR
+
+      const startOffset = cursorVertex
+      for (let s = 0; s < curvePts.length - 1; s++) {
+        const p0 = curvePts[s]
+        const p1 = curvePts[s + 1]
+        positions.push(p0.x, p0.y, p0.z, p1.x, p1.y, p1.z)
+        colors.push(
+          baseColor.r * 0.45,
+          baseColor.g * 0.45,
+          baseColor.b * 0.45,
+          baseColor.r * 0.45,
+          baseColor.g * 0.45,
+          baseColor.b * 0.45,
+        )
+        cursorVertex += 2
+      }
 
       this.edges.push({
         id: edge.id,
@@ -67,7 +102,10 @@ export class EdgeRenderer {
         target: edge.target,
         sourceColor: new THREE.Color(srcDeck?.color ?? ACTIVE_FALLBACK.getHex()),
         targetColor: new THREE.Color(tgtDeck?.color ?? ACTIVE_FALLBACK.getHex()),
+        status,
         isCrossDeck,
+        vertexOffset: startOffset,
+        vertexCount: cursorVertex - startOffset,
       })
     }
 
@@ -92,36 +130,53 @@ export class EdgeRenderer {
   }
 
   public applyState(state: EdgeVisualState): void {
-    const { visibleEdgeIds, focusId } = state
-    const hasFocus = Boolean(focusId)
+    const { visibleEdgeIds, focusId, pathHighlightedIds } = state
+    const hasPath = Boolean(pathHighlightedIds && pathHighlightedIds.size >= 2)
+    const hasFocus = Boolean(focusId) || hasPath
 
     for (let i = 0; i < this.edges.length; i++) {
       const edge = this.edges[i]
-      const baseOffset = i * 6
+      const onPath = Boolean(
+        hasPath &&
+          pathHighlightedIds?.has(edge.source) &&
+          pathHighlightedIds?.has(edge.target),
+      )
+      const isFocused = Boolean(focusId && (edge.source === focusId || edge.target === focusId))
+
+      const statusTint =
+        edge.status === 'verified'
+          ? VERIFIED_COLOR
+          : edge.status === 'illustrative'
+            ? ILLUSTRATIVE_COLOR
+            : PROPOSED_COLOR
 
       if (!visibleEdgeIds.has(edge.id)) {
         TEMP_A.copy(HIDDEN_COLOR)
         TEMP_B.copy(HIDDEN_COLOR)
-      } else if (hasFocus && (edge.source === focusId || edge.target === focusId)) {
-        TEMP_A.copy(edge.sourceColor).lerp(ACTIVE_FALLBACK, 0.35).multiplyScalar(1.35)
-        TEMP_B.copy(edge.targetColor).lerp(ACTIVE_FALLBACK, 0.35).multiplyScalar(1.35)
+      } else if (onPath || isFocused) {
+        TEMP_A.copy(edge.sourceColor).lerp(statusTint, 0.45).multiplyScalar(1.3)
+        TEMP_B.copy(edge.targetColor).lerp(statusTint, 0.45).multiplyScalar(1.3)
       } else if (hasFocus) {
         TEMP_A.copy(DIM_COLOR)
         TEMP_B.copy(DIM_COLOR)
-      } else if (edge.isCrossDeck) {
-        TEMP_A.copy(edge.sourceColor).lerp(CROSS_DECK_COLOR, 0.55).multiplyScalar(0.55)
-        TEMP_B.copy(edge.targetColor).lerp(CROSS_DECK_COLOR, 0.55).multiplyScalar(0.55)
+      } else if (edge.status === 'verified') {
+        TEMP_A.copy(VERIFIED_COLOR).multiplyScalar(0.68)
+        TEMP_B.copy(VERIFIED_COLOR).multiplyScalar(0.68)
+      } else if (edge.status === 'illustrative') {
+        TEMP_A.copy(edge.sourceColor).lerp(ILLUSTRATIVE_COLOR, 0.55).multiplyScalar(0.45)
+        TEMP_B.copy(edge.targetColor).lerp(ILLUSTRATIVE_COLOR, 0.55).multiplyScalar(0.45)
       } else {
-        TEMP_A.copy(edge.sourceColor).multiplyScalar(0.55)
-        TEMP_B.copy(edge.targetColor).multiplyScalar(0.55)
+        TEMP_A.copy(PROPOSED_COLOR).multiplyScalar(edge.isCrossDeck ? 0.34 : 0.28)
+        TEMP_B.copy(PROPOSED_COLOR).multiplyScalar(edge.isCrossDeck ? 0.34 : 0.28)
       }
 
-      this.colorArray[baseOffset] = TEMP_A.r
-      this.colorArray[baseOffset + 1] = TEMP_A.g
-      this.colorArray[baseOffset + 2] = TEMP_A.b
-      this.colorArray[baseOffset + 3] = TEMP_B.r
-      this.colorArray[baseOffset + 4] = TEMP_B.g
-      this.colorArray[baseOffset + 5] = TEMP_B.b
+      for (let v = 0; v < edge.vertexCount; v++) {
+        const idx = (edge.vertexOffset + v) * 3
+        const c = v % 2 === 0 ? TEMP_A : TEMP_B
+        this.colorArray[idx] = c.r
+        this.colorArray[idx + 1] = c.g
+        this.colorArray[idx + 2] = c.b
+      }
     }
 
     const attr = this.geometry.getAttribute('color') as THREE.BufferAttribute

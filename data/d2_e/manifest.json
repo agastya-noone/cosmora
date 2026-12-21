@@ -1,0 +1,30 @@
+{
+  "datasetVersion": "1.0.0-d2e-final",
+  "generatedAt": "2026-12-21T22:58:52.024498+00:00",
+  "reviewedAt": "2026-12-22",
+  "isPrototype": true,
+  "entityCount": 60,
+  "sourceCount": 27,
+  "activeEdgeCount": 83,
+  "rejectedEdgeCount": 1,
+  "relationshipStatusCounts": {
+    "verified": 7,
+    "illustrative": 12,
+    "proposedPending": 64,
+    "rejected": 1
+  },
+  "artworkCount": 60,
+  "artworkStatusCounts": {
+    "needs_review": 44,
+    "approved": 2,
+    "rejected": 4,
+    "procedural": 10
+  },
+  "journeyCount": 3,
+  "notes": [
+    "Only the 7 explicitly approved priority edges promoted to verified (2026-12-22).",
+    "Remaining 76 active relationships unchanged (12 illustrative + 64 proposed pending).",
+    "Artwork statuses preserved unchanged (2 approved, 44 needs_review, 4 rejected, 10 procedural).",
+    "Production data/generated/ untouched; D3 not started."
+  ]
+}

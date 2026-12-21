@@ -1,0 +1,96 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:11.915786+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Sirius&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/NHQ202203180015/collection.json",
+          "data": [
+            {
+              "album": [
+                "Artemis_I_Rollout_for_Wet_Dress_Rehearsal"
+              ],
+              "center": "HQ",
+              "date_created": "2022-03-18T00:00:00Z",
+              "description": "In this 30 minute exposure, NASA’s Space Launch System (SLS) rocket with the Orion spacecraft aboard is seen atop a mobile launcher as it rolls out to Launch Complex 39B for the first time, Friday, March 18, 2022, at NASA’s Kennedy Space Center in Florida. Ahead of NASA’s Artemis I flight test, the fully stacked and integrated SLS rocket and Orion spacecraft will undergo a wet dress rehearsal at Launch Complex 39B to verify systems and practice countdown procedures for the first launch. Visible above the SLS rocket and Orion spacecraft is the star trail of Sirius. Photo Credit: (NASA/Keegan Barber)",
+              "keywords": [
+                "Artemis",
+                "Artemis I",
+                "Artemis I Wet Dress Rehearsal",
+                "Cape Canaveral",
+                "Crawler-Transporter 2 (CT-2)",
+                "Exploration Ground Systems",
+                "Florida",
+                "Kennedy Space Center",
+                "Orion",
+                "Space Launch System (SLS)",
+                "Vehicle Assembly Building (VAB)"
+              ],
+              "location": "Kennedy Space Center",
+              "media_type": "image",
+              "nasa_id": "NHQ202203180015",
+              "photographer": "NASA/Keegan Barber",
+              "title": "Artemis I First Rollout"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/NHQ202203180015/NHQ202203180015~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 53000,
+              "height": 717
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/NHQ202203180015/NHQ202203180015~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 17000,
+              "height": 358
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/NHQ202203180015/NHQ202203180015~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 17000,
+              "height": 358
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/NHQ202203180015/NHQ202203180015~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 110000,
+              "height": 1076
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/NHQ202203180015/NHQ202203180015~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2798,
+              "width": 4989,
+              "size": 3565158
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 6
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Sirius&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

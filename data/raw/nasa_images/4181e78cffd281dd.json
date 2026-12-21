@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:54.498459+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Cassini+spacecraft+Saturn&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA08901/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2007-03-21T12:50:49Z",
+              "description": "The Cassini Division appears to emerge out of Saturn shadow in this Cassini spacecraft image",
+              "description_508": "The Cassini Division appears to emerge out of Saturn shadow in this Cassini spacecraft image",
+              "keywords": [
+                "S Rings",
+                "Cassini-Huygens"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA08901",
+              "secondary_creator": "NASA/JPL/Space Science Institute",
+              "title": "The Familiar Division"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA08901/PIA08901~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 26000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA08901/PIA08901~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 26000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA08901/PIA08901~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1016,
+              "width": 1016,
+              "size": 54000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 1167
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Cassini+spacecraft+Saturn&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

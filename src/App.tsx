@@ -301,13 +301,13 @@ export default function App() {
     }
   }
   const exitUniverse = () => {
-    if (window.location.hash === '#universe') {
+    if (window.location.hash === '#universe' || window.location.hash.startsWith('#universe/')) {
       window.history.pushState(null, '', window.location.pathname + window.location.search)
     }
     setActiveAnchor('')
   }
 
-  if (activeAnchor === '#universe') {
+  if (activeAnchor === '#universe' || activeAnchor.startsWith('#universe/')) {
     return (
       <Suspense fallback={<UniverseLoadingState />}>
         <UniverseExplorer onExit={exitUniverse} />

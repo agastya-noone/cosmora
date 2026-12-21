@@ -1,0 +1,84 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:34.276613+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Kepler-22b&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA14883/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2011-12-05T18:00:06Z",
+              "description": "This artist conception illustrates Kepler-22b, a planet known to comfortably circle in the habitable zone of a sun-like star. It is the first planet that NASA Kepler mission has confirmed to orbit in a star habitable zone.",
+              "description_508": "This artist conception illustrates Kepler-22b, a planet known to comfortably circle in the habitable zone of a sun-like star. It is the first planet that NASA Kepler mission has confirmed to orbit in a star habitable zone.",
+              "keywords": [
+                "Kepler-22b",
+                "Kepler"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA14883",
+              "secondary_creator": "NASA/JPL-Caltech/Ames",
+              "title": "Closer to Finding an Earth Artist Concept"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA14883/PIA14883~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 103000,
+              "height": 960
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA14883/PIA14883~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 32000,
+              "height": 480
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA14883/PIA14883~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 32000,
+              "height": 480
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA14883/PIA14883~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 203000,
+              "height": 1440
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA14883/PIA14883~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 3072,
+              "width": 4096,
+              "size": 878000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 4
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Kepler-22b&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

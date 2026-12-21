@@ -97,7 +97,10 @@ export function DeckFilterPanel({
                     <span>·</span>
                     <span>{String(count).padStart(2, '0')}</span>
                   </span>
-                  <span className="mt-0.5 block truncate text-xs leading-snug font-medium">
+                  <span
+                    title={deck.title}
+                    className="mt-0.5 block text-xs leading-snug font-medium break-words"
+                  >
                     {deck.title}
                   </span>
                 </span>

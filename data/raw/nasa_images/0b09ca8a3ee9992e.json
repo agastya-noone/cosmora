@@ -1,0 +1,90 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:53.068309+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=supernova+remnant&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/collection.json",
+          "data": [
+            {
+              "album": [
+                "Test"
+              ],
+              "center": "GSFC",
+              "date_created": "2017-12-08T00:00:00Z",
+              "description": "Release date Dec. 30, 2009  In the supernova remnant W49B, Suzaku found another fossil fireball. It detected X-rays produced when heavily ionized iron atoms recapture an electron. This view combines infrared images from the ground (red, green) with X-ray data from NASA's Chandra X-Ray Observatory (blue). Credit: Caltech/SSC/J. Rho and T. Jarrett and NASA/CXC/SSC/J. Keohane et al.  To learn more about this image go to:  <a href=\"http://www.nasa.gov/mission_pages/astro-e2/news/fossil-fireballs.html\" rel=\"nofollow\">www.nasa.gov/mission_pages/astro-e2/news/fossil-fireballs...</a>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b>  is home to the nation's largest organization of combined scientists, engineers and technologists that build spacecraft, instruments and new technology to study the Earth, the sun, our solar system, and the universe.",
+              "keywords": [
+                "Supernova Remnant W49B",
+                "space",
+                "nasa",
+                "galaxy",
+                "supernova",
+                "goddard",
+                "gsfc",
+                "goddardspaceflightcenter",
+                "supernovaremnantw49b"
+              ],
+              "location": "Greenbelt, MD",
+              "media_type": "image",
+              "nasa_id": "GSFC_20171208_Archive_e002134",
+              "title": "Supernova Remnant W49B"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/GSFC_20171208_Archive_e002134~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 358000,
+              "height": 1158
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/GSFC_20171208_Archive_e002134~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 104000,
+              "height": 579
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/GSFC_20171208_Archive_e002134~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 104000,
+              "height": 579
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/GSFC_20171208_Archive_e002134~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 714000,
+              "height": 1737
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002134/GSFC_20171208_Archive_e002134~orig.jpg",
+              "rel": "canonical",
+              "render": "image"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 431
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=supernova+remnant&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:47.180553+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Whirlpool+Galaxy&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA04230/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "1999-12-04T00:00:01Z",
+              "description": "The image from NASA Hubble Telescope shows spiral arms and dust clouds in the nearby Whirlpool galaxy. Visible starlight and light from the emission of glowing hydrogen is seen, which is associated with the most luminous young stars in the spiral arms.",
+              "description_508": "The image from NASA Hubble Telescope shows spiral arms and dust clouds in the nearby Whirlpool galaxy. Visible starlight and light from the emission of glowing hydrogen is seen, which is associated with the most luminous young stars in the spiral arms.",
+              "keywords": [
+                "Whirlpool Galaxy",
+                "Hubble Space Telescope"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA04230",
+              "secondary_creator": "NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO",
+              "title": "Whirlpool Galaxy"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 512,
+              "size": 57000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 512,
+              "size": 57000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 809,
+              "width": 648,
+              "size": 88000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 10
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Whirlpool+Galaxy&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

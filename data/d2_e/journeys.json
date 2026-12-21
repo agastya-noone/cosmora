@@ -1,0 +1,100 @@
+[
+  {
+    "id": "journey-stellar-to-black-holes",
+    "title": "From Stellar Evolution to Black Holes",
+    "status": "revised",
+    "structure": "branching",
+    "comparisonBaseline": {
+      "entityId": "ent-sun",
+      "title": "The Sun",
+      "note": "Lower-mass star comparison: expected to evolve toward a white dwarf, NOT a black hole."
+    },
+    "branches": [
+      {
+        "id": "branch-neutron-stars",
+        "label": "Massive-Star Pathway A — Neutron Stars",
+        "entities": [
+          "ent-betelgeuse",
+          "ent-supernova",
+          "ent-neutron-stars",
+          "ent-crab-pulsar"
+        ],
+        "note": "Some massive stars collapse into neutron stars; not every massive star follows an identical pathway."
+      },
+      {
+        "id": "branch-black-holes",
+        "label": "Massive-Star Pathway B — Black Holes",
+        "entities": [
+          "ent-betelgeuse",
+          "ent-supernova",
+          "ent-cygnus-x-1",
+          "ent-accretion-disk",
+          "ent-event-horizon"
+        ],
+        "proposedTransition": "Supernovae → Cygnus X-1 marked as proposed conceptual transition requiring dedicated evidence."
+      }
+    ],
+    "destination": {
+      "entityId": "ent-sgr-a",
+      "title": "Sagittarius A*",
+      "note": "Supermassive black-hole example (distinct formation scale from stellar-mass remnants)."
+    }
+  },
+  {
+    "id": "journey-exoplanet-habitability",
+    "title": "From Exoplanet Discovery to Habitability Research",
+    "status": "approved_with_editorial_refinement",
+    "reviewedAt": "2026-12-22",
+    "structure": "historical_milestone_sequence",
+    "entities": [
+      "ent-51-peg-b",
+      "ent-hd-209458b",
+      "ent-kepler-186f",
+      "ent-trappist-1",
+      "ent-trappist-1e",
+      "ent-proxima-centauri",
+      "ent-proxima-b",
+      "ent-k2-18b",
+      "ent-jwst"
+    ],
+    "editorialRules": [
+      "Sequence represents historical and scientific milestones, NOT physical connections between planets.",
+      "Highlight progression from detection to atmospheric characterization.",
+      "Distinguish habitable-zone location from demonstrated habitability.",
+      "Preserve all qualified/unresolved exoplanet measurements.",
+      "Do NOT imply that JWST has confirmed life on K2-18 b."
+    ]
+  },
+  {
+    "id": "journey-gravity-to-black-hole-observations",
+    "title": "From Gravity to Modern Black-Hole Observations",
+    "status": "revised",
+    "structure": "two_branch",
+    "note": "Gravitational-wave detection and black-hole imaging are distinct observational methods. Kilonovae removed from the GW150914 sequence.",
+    "branches": [
+      {
+        "id": "branch-gw-revolution",
+        "label": "Branch A — The Gravitational-Wave Revolution",
+        "entities": [
+          "ent-newton",
+          "ent-newton-gravity",
+          "ent-einstein",
+          "ent-general-relativity",
+          "ent-grav-waves",
+          "ent-ligo",
+          "ent-gw150914"
+        ]
+      },
+      {
+        "id": "branch-seeing-black-holes",
+        "label": "Branch B — Seeing Black Holes",
+        "entities": [
+          "ent-general-relativity",
+          "ent-eht",
+          "ent-m87-star"
+        ]
+      }
+    ],
+    "optionalExtensionNote": "Kilonovae may be introduced separately via neutron-star merger astronomy (e.g., GW170817) once properly evidenced; no new verified edge invented."
+  }
+]

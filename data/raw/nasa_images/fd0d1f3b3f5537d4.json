@@ -1,0 +1,84 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:46.174814+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Triangulum+Galaxy&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA25165/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2022-06-16T00:00:00Z",
+              "description": "This image of the Triangulum galaxy, or M33, includes data from the ESA (European Space Agency) Herschel mission, supplemented with data from ESA's retired Planck observatory and two retired NASA missions: the Infrared Astronomical Satellite (IRAS) and Cosmic Background Explorer (COBE).      Operated from 2009 to 2013, Herschel detected wavelengths of light in the far-infrared and microwave ranges, and was ideal for studying dust in nearby galaxies because it could capture small-scale structures in the dust clouds in high resolution. However, Herschel often couldn't detect light from diffuse dust clouds – especially in the outer regions of galaxies, where the gas and dust become sparse and thus fainter. As a result, the mission missed up to 30% of all the light given off by dust. Combining the Herschel observations with data from other observatories creates a more complete picture of the dust in the galaxy.      In the image, red indicates hydrogen gas; green indicates cold dust; and warmer dust is shown in blue. Launched in 1983, IRAS was the first space telescope to detect infrared light, setting the stage for future observatories like NASA's Spitzer Space Telescope and James Webb Space Telescope. The Planck observatory, launched in 2009, and COBE, launched in 1989, both studied the cosmic microwave background, or light left over from the big bang.      The hydrogen gas was detected using the Green Bank Telescope in West Virginia, the Karl G. Jansky Very Large Array in New Mexico, and the Institute for Radio Astronomy in the Millimeter Range 30-meter telescope in Spain.  https://photojournal.jpl.nasa.gov/catalog/PIA25165",
+              "description_508": "The Triangulum galaxy, or M33, is shown here in far-infrared and radio wavelengths of light.",
+              "keywords": [
+                "Herschel Space Observatory",
+                "Triangulum Galaxy"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA25165",
+              "secondary_creator": "ESA/NASA/JPL-Caltech/GBT/VLA/IRAM/C. Clark (STScI)",
+              "title": "Triangulum Galaxy Imaged by Herschel, Planck, IRAS, COBE"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25165/PIA25165~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 45000,
+              "height": 719
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25165/PIA25165~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 359
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25165/PIA25165~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 359
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25165/PIA25165~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 86000,
+              "height": 1079
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25165/PIA25165~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1350,
+              "width": 2401,
+              "size": 124928
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 11
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Triangulum+Galaxy&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

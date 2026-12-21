@@ -1,0 +1,25 @@
+{
+  "adapter": "exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "accessedAt": "2026-12-21T22:50:45.177738+00:00",
+  "payload": [
+    {
+      "pl_name": "K2-18 b",
+      "hostname": "K2-18",
+      "pl_rade": 2.37,
+      "pl_bmasse": 8.92,
+      "pl_orbper": 32.939623,
+      "discoverymethod": "Transit",
+      "disc_year": 2015,
+      "disc_refname": "<a refstr=MONTET_ET_AL__2015 href=https://ui.adsabs.harvard.edu/abs/2015ApJ...809...25M/abstract target=ref>Montet et al. 2015</a>",
+      "pl_radeerr1": 0.22,
+      "pl_radeerr2": -0.22,
+      "pl_bmasseerr1": 1.7,
+      "pl_bmasseerr2": -1.6,
+      "pl_orbpererr1": 9.5e-05,
+      "pl_orbpererr2": -0.0001,
+      "default_flag": 1,
+      "pl_refname": "<a refstr=SARKIS_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018AJ....155..257S/abstract target=ref>Sarkis et al. 2018</a>"
+    }
+  ]
+}

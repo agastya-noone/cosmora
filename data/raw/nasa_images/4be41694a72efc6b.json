@@ -1,0 +1,82 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:09.037901+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Cygnus+X-1&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/8003548/collection.json",
+          "data": [
+            {
+              "center": "MSFC",
+              "date_created": "1980-01-01T00:00:00Z",
+              "description": "This image of the suspected Black Hole, Cygnus X-1, was the first object seen by the High Energy Astronomy Observatory (HEAO)-2/Einstein Observatory. According to the theories to date, one concept of a black hole is a star, perhaps 10 times more massive than the Sun, that has entered the last stages of stelar evolution. There is an explosion triggered by nuclear reactions after which the star's outer shell of lighter elements and gases is blown away into space and the heavier elements in the stellar core begin to collapse upon themselves. Once this collapse begins, the inexorable force of gravity continues to compact the material until it becomes so dense it is squeezed into a mere point and nothing can escape from its extreme gravitational field, not even light. The HEAO-2, the first imaging and largest x-ray telescope built to date, was capable of producing actual photographs of x-ray objects. Shortly after launch, the HEAO-2 was nicknamed the Einstein Observatory by its scientific experimenters in honor of the centernial of the birth of Albert Einstein, whose concepts of relativity and gravitation have influenced much of modern astrophysics, particularly x-ray astronomy. ",
+              "keywords": [
+                "High Energy Astronomy Observatory (HEAO)-2",
+                "HEAO-2",
+                "Einstein Observatory",
+                "Black Hole",
+                "Cygnus X-1"
+              ],
+              "media_type": "image",
+              "nasa_id": "8003548",
+              "title": "High Energy Astronomy Observatory (HEAO)"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/8003548/8003548~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 183000,
+              "height": 947
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/8003548/8003548~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 55000,
+              "height": 473
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/8003548/8003548~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 55000,
+              "height": 473
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/8003548/8003548~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 353000,
+              "height": 1421
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/8003548/8003548~orig.jpg",
+              "rel": "canonical",
+              "render": "image"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 2
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Cygnus+X-1&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "datasetVersion": "1.0.0-d2c-review",
+  "generatedAt": "2026-12-21T22:52:33.685296+00:00",
+  "isPrototype": true,
+  "uniqueEntityCount": 60,
+  "d2aSubsetConfirmed": true,
+  "duplicateCanonicalIds": [],
+  "duplicateTitles": [],
+  "entityVerificationCounts": {
+    "verified": 0,
+    "needs_review": 60,
+    "disputed": 0,
+    "insufficient_evidence": 0
+  },
+  "factCount": 126,
+  "factVerificationCounts": {
+    "needs_review": 113,
+    "disputed": 12,
+    "unavailable": 1
+  },
+  "factKindCounts": {
+    "editorial_description": 60,
+    "observational_measurement": 44,
+    "historical": 22
+  },
+  "sourceCount": 27,
+  "entitiesWithSources": 60,
+  "relationshipCount": 84,
+  "relationshipStatusCounts": {
+    "illustrative": 13,
+    "proposed": 71,
+    "verified": 0,
+    "recommendedReject": 1
+  },
+  "crossDeckEdgeCount": 59,
+  "intraDeckEdgeCount": 25,
+  "isolatedEntityCount": 0,
+  "artworkCount": 60,
+  "artworkStatusCounts": {
+    "needs_review": 44,
+    "approved": 2,
+    "rejected": 4,
+    "procedural": 10
+  },
+  "notes": [
+    "Unified 60-entity D2-C review snapshot (D2-A 20 verified subset of D2-B 60 — NOT 80).",
+    "No entities, facts, relationships, or artworks were auto-promoted to verified/approved.",
+    "Production data/generated/ remains untouched."
+  ]
+}

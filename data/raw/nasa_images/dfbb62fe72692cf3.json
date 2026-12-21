@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:50.625406+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Europa+Jupiter+moon&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA25694/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2022-12-14T00:00:00Z",
+              "description": "NASA's Juno mission captured this view of Jupiter's intriguing, icy moon Europa during a close pass on Sept. 29, 2022. The contrast has been enhanced to help scientists look for signs of eruptions along the limb and terminator – the dividing line between the day and night sides of the moon. None were identified. When processed this way, the image shows features on Europa's night side illuminated by sunlight reflected from Jupiter, also called Jupiter shine. Along the terminator, low-angle sunlight highlights topography on the moon's surface.  At the time the image was taken, the Juno spacecraft was 945 miles (1,521 kilometers) from Europa.  Citizen scientist Brian Swift processed the image from raw data from the spacecraft's JunoCam public engagement camera, brightening darker regions and enhancing the contrast.  https://photojournal.jpl.nasa.gov/catalog/PIA25694",
+              "description_508": "NASA's Juno mission captured this view of Jupiter's intriguing, icy moon Europa during a close pass on September 29, 2022.",
+              "keywords": [
+                "Juno",
+                "Europa"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA25694",
+              "secondary_creator": "Image data: NASA/JPL-Caltech/SwRI/MSSS Image processing: Brian Swift CC BY 3.0",
+              "title": "Looking for Eruptions at Jupiter's Moon Europa"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25694/PIA25694~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 376,
+              "size": 22000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25694/PIA25694~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 376,
+              "size": 22000,
+              "height": 640
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA25694/PIA25694~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1125,
+              "width": 662,
+              "size": 72704
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 386
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Europa+Jupiter+moon&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

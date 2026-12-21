@@ -1,0 +1,20 @@
+[
+  {
+    "id": "edge-pluto-saturn",
+    "source": "ent-pluto",
+    "target": "ent-saturn",
+    "canonicalSourceId": "cosmora:dwarf-planet/pluto",
+    "canonicalTargetId": "cosmora:planet/saturn",
+    "relationship": "associated_with",
+    "description": "Both Pluto and Saturn represent distinct outer Solar System architectural zones.",
+    "sourceIds": [
+      "src-nasa-pluto"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review",
+    "adjudicationStatus": "rejected",
+    "adjudicatedAt": "2026-12-22",
+    "rejectionReason": "Thematic similarity alone ('outer Solar System architectural zones') is not sufficient scientific evidence for a graph relationship."
+  }
+]

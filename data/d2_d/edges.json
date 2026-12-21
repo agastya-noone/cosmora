@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "edge-sgr-eht",
+    "source": "ent-sgr-a",
+    "target": "ent-eht",
+    "canonicalSourceId": "cosmora:black-hole/sagittarius-a-star",
+    "canonicalTargetId": "cosmora:mission/event-horizon-telescope",
+    "relationship": "observed_by",
+    "description": "The Event Horizon Telescope imaged the shadow of Sagittarius A*.",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-eht-gr",
+    "source": "ent-eht",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:mission/event-horizon-telescope",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "associated_with",
+    "description": "The telescope’s observations can test predictions from general relativity close to a black hole.",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-gr-einstein",
+    "source": "ent-general-relativity",
+    "target": "ent-einstein",
+    "canonicalSourceId": "cosmora:law/general-relativity",
+    "canonicalTargetId": "cosmora:physicist/albert-einstein",
+    "relationship": "discovered_by",
+    "description": "Albert Einstein developed general relativity.",
+    "sourceIds": [
+      "src-einstein-1915"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-neutron-gw",
+    "source": "ent-neutron-stars",
+    "target": "ent-grav-waves",
+    "canonicalSourceId": "cosmora:star/neutron-stars",
+    "canonicalTargetId": "cosmora:phenomenon/gravitational-waves",
+    "relationship": "associated_with",
+    "description": "Two neutron stars spiraling together generate gravitational waves.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-gw-gr",
+    "source": "ent-grav-waves",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:phenomenon/gravitational-waves",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "predicted_by",
+    "description": "General relativity predicts that changing gravitational fields can produce waves.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-saturn-voyager",
+    "source": "ent-saturn",
+    "target": "ent-voyager-1",
+    "canonicalSourceId": "cosmora:planet/saturn",
+    "canonicalTargetId": "cosmora:mission/voyager-1",
+    "relationship": "observed_by",
+    "description": "Voyager 1 flew past Saturn in 1980.",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-voyager-mw",
+    "source": "ent-voyager-1",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:mission/voyager-1",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Voyager 1 crossed into interstellar space but remains inside the Milky Way.",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-mw-sgr",
+    "source": "ent-milky-way",
+    "target": "ent-sgr-a",
+    "canonicalSourceId": "cosmora:galaxy/the-milky-way",
+    "canonicalTargetId": "cosmora:black-hole/sagittarius-a-star",
+    "relationship": "part_of",
+    "description": "Sagittarius A* is at the centre of the Milky Way.",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-mw-pillars",
+    "source": "ent-milky-way",
+    "target": "ent-pillars",
+    "canonicalSourceId": "cosmora:galaxy/the-milky-way",
+    "canonicalTargetId": "cosmora:nebula/pillars-of-creation",
+    "relationship": "part_of",
+    "description": "The Pillars of Creation lie within the Milky Way’s Eagle Nebula.",
+    "sourceIds": [
+      "src-esa-pillars"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-mw-trappist",
+    "source": "ent-milky-way",
+    "target": "ent-trappist-1",
+    "canonicalSourceId": "cosmora:galaxy/the-milky-way",
+    "canonicalTargetId": "cosmora:exoplanet-system/trappist-1",
+    "relationship": "part_of",
+    "description": "TRAPPIST-1 is one of the Milky Way’s nearby planetary systems.",
+    "sourceIds": [
+      "src-nasa-trappist"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-m87-eht",
+    "source": "ent-m87-star",
+    "target": "ent-eht",
+    "canonicalSourceId": "cosmora:black-hole/m87-star",
+    "canonicalTargetId": "cosmora:mission/event-horizon-telescope",
+    "relationship": "observed_by",
+    "description": "The Event Horizon Telescope imaged the shadow of M87* (first released in 2019).",
+    "sourceIds": [
+      "src-eht-m87-2019"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-trappist1e-host",
+    "source": "ent-trappist-1e",
+    "target": "ent-trappist-1",
+    "canonicalSourceId": "cosmora:exoplanet/trappist-1e",
+    "canonicalTargetId": "cosmora:exoplanet-system/trappist-1",
+    "relationship": "orbits",
+    "description": "TRAPPIST-1 e orbits the ultracool red dwarf star TRAPPIST-1.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-proximab-host",
+    "source": "ent-proxima-b",
+    "target": "ent-proxima-centauri",
+    "canonicalSourceId": "cosmora:exoplanet/proxima-centauri-b",
+    "canonicalTargetId": "cosmora:star/proxima-centauri",
+    "relationship": "orbits",
+    "description": "Proxima Centauri b orbits the red dwarf star Proxima Centauri.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-titan-saturn",
+    "source": "ent-titan",
+    "target": "ent-saturn",
+    "canonicalSourceId": "cosmora:moon/titan",
+    "canonicalTargetId": "cosmora:planet/saturn",
+    "relationship": "orbits",
+    "description": "Titan is the largest natural satellite orbiting Saturn.",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-titan-voyager",
+    "source": "ent-titan",
+    "target": "ent-voyager-1",
+    "canonicalSourceId": "cosmora:moon/titan",
+    "canonicalTargetId": "cosmora:mission/voyager-1",
+    "relationship": "observed_by",
+    "description": "Voyager 1 performed a close flyby of Titan in 1980.",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-proxima-mw",
+    "source": "ent-proxima-centauri",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:star/proxima-centauri",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Proxima Centauri is a star within the Milky Way galaxy.",
+    "sourceIds": [
+      "src-cosmora-editorial"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sun-mw",
+    "source": "ent-sun",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:star/sun",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "The Sun orbits within the disk of the Milky Way galaxy.",
+    "sourceIds": [
+      "src-cosmora-editorial"
+    ],
+    "isIllustrative": true,
+    "evidenceType": "curated_context",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cygx1-eh",
+    "source": "ent-cygnus-x-1",
+    "target": "ent-event-horizon",
+    "canonicalSourceId": "cosmora:black-hole/cygnus-x-1",
+    "canonicalTargetId": "cosmora:black-hole/event-horizon",
+    "relationship": "associated_with",
+    "description": "Cygnus X-1 is a stellar-mass black hole bounded by an event horizon.",
+    "sourceIds": [
+      "src-nasa-black-holes"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cygx1-acc",
+    "source": "ent-cygnus-x-1",
+    "target": "ent-accretion-disk",
+    "canonicalSourceId": "cosmora:black-hole/cygnus-x-1",
+    "canonicalTargetId": "cosmora:black-hole/accretion-disk",
+    "relationship": "associated_with",
+    "description": "X-ray emission from Cygnus X-1 arises from its hot accretion disk.",
+    "sourceIds": [
+      "src-nasa-black-holes"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-ton618-acc",
+    "source": "ent-ton-618",
+    "target": "ent-accretion-disk",
+    "canonicalSourceId": "cosmora:black-hole/ton-618",
+    "canonicalTargetId": "cosmora:black-hole/accretion-disk",
+    "relationship": "powered_by",
+    "description": "Quasars like TON 618 shine via luminous accretion disks around supermassive black holes.",
+    "sourceIds": [
+      "src-nasa-black-holes"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-m87-acc",
+    "source": "ent-m87-star",
+    "target": "ent-accretion-disk",
+    "canonicalSourceId": "cosmora:black-hole/m87-star",
+    "canonicalTargetId": "cosmora:black-hole/accretion-disk",
+    "relationship": "associated_with",
+    "description": "EHT imaged heated plasma in the accretion flow surrounding M87*.",
+    "sourceIds": [
+      "src-eht-m87-2019"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sgra-eh",
+    "source": "ent-sgr-a",
+    "target": "ent-event-horizon",
+    "canonicalSourceId": "cosmora:black-hole/sagittarius-a-star",
+    "canonicalTargetId": "cosmora:black-hole/event-horizon",
+    "relationship": "associated_with",
+    "description": "EHT probes spacetime directly outside the event horizon of Sagittarius A*.",
+    "sourceIds": [
+      "src-eht"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-eh-hawking",
+    "source": "ent-event-horizon",
+    "target": "ent-hawking-radiation",
+    "canonicalSourceId": "cosmora:black-hole/event-horizon",
+    "canonicalTargetId": "cosmora:black-hole/hawking-radiation",
+    "relationship": "associated_with",
+    "description": "Hawking radiation is predicted to originate near black hole event horizons.",
+    "sourceIds": [
+      "src-nasa-black-holes"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-hawking-gr",
+    "source": "ent-hawking-radiation",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:black-hole/hawking-radiation",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "associated_with",
+    "description": "Hawking radiation combines quantum fields with general relativity's curved spacetime.",
+    "sourceIds": [
+      "src-nasa-black-holes"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-gw150914-gw",
+    "source": "ent-gw150914",
+    "target": "ent-grav-waves",
+    "canonicalSourceId": "cosmora:black-hole/gw150914-remnant",
+    "canonicalTargetId": "cosmora:phenomenon/gravitational-waves",
+    "relationship": "associated_with",
+    "description": "GW150914 was the first directly detected gravitational-wave signal.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-gw150914-ligo",
+    "source": "ent-gw150914",
+    "target": "ent-ligo",
+    "canonicalSourceId": "cosmora:black-hole/gw150914-remnant",
+    "canonicalTargetId": "cosmora:mission/ligo",
+    "relationship": "observed_by",
+    "description": "LIGO observed GW150914 on September 14, 2015.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-ligo-gw",
+    "source": "ent-ligo",
+    "target": "ent-grav-waves",
+    "canonicalSourceId": "cosmora:mission/ligo",
+    "canonicalTargetId": "cosmora:phenomenon/gravitational-waves",
+    "relationship": "observed_by",
+    "description": "LIGO is designed specifically to detect gravitational waves.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-ligo-kilonova",
+    "source": "ent-kilonova",
+    "target": "ent-ligo",
+    "canonicalSourceId": "cosmora:phenomenon/kilonova",
+    "canonicalTargetId": "cosmora:mission/ligo",
+    "relationship": "observed_by",
+    "description": "Gravitational waves from neutron star mergers accompany kilonova events.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-kilonova-ns",
+    "source": "ent-kilonova",
+    "target": "ent-neutron-stars",
+    "canonicalSourceId": "cosmora:phenomenon/kilonova",
+    "canonicalTargetId": "cosmora:star/neutron-stars",
+    "relationship": "powered_by",
+    "description": "Merging neutron stars power kilonova explosions.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-kilonova-gw",
+    "source": "ent-kilonova",
+    "target": "ent-grav-waves",
+    "canonicalSourceId": "cosmora:phenomenon/kilonova",
+    "canonicalTargetId": "cosmora:phenomenon/gravitational-waves",
+    "relationship": "associated_with",
+    "description": "Neutron star mergers emit both gravitational waves and kilonova light.",
+    "sourceIds": [
+      "src-ligo-gw"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sn-ns",
+    "source": "ent-supernova",
+    "target": "ent-neutron-stars",
+    "canonicalSourceId": "cosmora:phenomenon/supernova",
+    "canonicalTargetId": "cosmora:star/neutron-stars",
+    "relationship": "associated_with",
+    "description": "Core-collapse supernovae can leave behind neutron stars.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sn-crab",
+    "source": "ent-crab-nebula",
+    "target": "ent-supernova",
+    "canonicalSourceId": "cosmora:nebula/crab",
+    "canonicalTargetId": "cosmora:phenomenon/supernova",
+    "relationship": "associated_with",
+    "description": "The Crab Nebula is the expanding remnant of a supernova recorded in 1054 CE.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-crab-pulsar-nebula",
+    "source": "ent-crab-pulsar",
+    "target": "ent-crab-nebula",
+    "canonicalSourceId": "cosmora:star/crab-pulsar",
+    "canonicalTargetId": "cosmora:nebula/crab",
+    "relationship": "located_in",
+    "description": "The Crab Pulsar sits at the heart of and powers the Crab Nebula.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-crab-pulsar-ns",
+    "source": "ent-crab-pulsar",
+    "target": "ent-neutron-stars",
+    "canonicalSourceId": "cosmora:star/crab-pulsar",
+    "canonicalTargetId": "cosmora:star/neutron-stars",
+    "relationship": "part_of",
+    "description": "The Crab Pulsar is a rapidly spinning neutron star.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-betelgeuse-sn",
+    "source": "ent-betelgeuse",
+    "target": "ent-supernova",
+    "canonicalSourceId": "cosmora:star/betelgeuse",
+    "canonicalTargetId": "cosmora:phenomenon/supernova",
+    "relationship": "associated_with",
+    "description": "Betelgeuse is a red supergiant expected to end its life as a core-collapse supernova.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sirius-pair",
+    "source": "ent-sirius-b",
+    "target": "ent-sirius-a",
+    "canonicalSourceId": "cosmora:star/sirius-b",
+    "canonicalTargetId": "cosmora:star/sirius-a",
+    "relationship": "orbits",
+    "description": "Sirius B is the white dwarf companion orbiting Sirius A.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-betelgeuse-mw",
+    "source": "ent-betelgeuse",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:star/betelgeuse",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Betelgeuse resides in the Milky Way galaxy.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-sirius-mw",
+    "source": "ent-sirius-a",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:star/sirius-a",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Sirius A is a nearby star inside the Milky Way.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-vega-mw",
+    "source": "ent-vega",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:star/vega",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Vega lies in the Milky Way galaxy about 25 light-years away.",
+    "sourceIds": [
+      "src-nasa-stars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-andromeda-mw",
+    "source": "ent-andromeda",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:galaxy/andromeda",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "associated_with",
+    "description": "Andromeda and the Milky Way are the two largest spirals of the Local Group.",
+    "sourceIds": [
+      "src-nasa-andromeda"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-triangulum-andromeda",
+    "source": "ent-triangulum",
+    "target": "ent-andromeda",
+    "canonicalSourceId": "cosmora:galaxy/triangulum",
+    "canonicalTargetId": "cosmora:galaxy/andromeda",
+    "relationship": "associated_with",
+    "description": "Triangulum is a nearby Local Group spiral galaxy associated with Andromeda.",
+    "sourceIds": [
+      "src-nasa-galaxies"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-lmc-mw",
+    "source": "ent-lmc",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:galaxy/large-magellanic-cloud",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "orbits",
+    "description": "The Large Magellanic Cloud is a satellite galaxy orbiting the Milky Way.",
+    "sourceIds": [
+      "src-nasa-galaxies"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-orion-mw",
+    "source": "ent-orion-nebula",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:nebula/orion",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "The Orion Nebula is a star-forming cloud inside the Milky Way.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-orion-hubble",
+    "source": "ent-orion-nebula",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:nebula/orion",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble has extensively imaged young stars and disks in the Orion Nebula.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-pillars-jwst",
+    "source": "ent-pillars",
+    "target": "ent-jwst",
+    "canonicalSourceId": "cosmora:nebula/pillars-of-creation",
+    "canonicalTargetId": "cosmora:mission/jwst",
+    "relationship": "observed_by",
+    "description": "JWST imaged the Pillars of Creation in near- and mid-infrared light.",
+    "sourceIds": [
+      "src-nasa-jwst"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-pillars-hubble",
+    "source": "ent-pillars",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:nebula/pillars-of-creation",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble captured the iconic visible-light views of the Pillars of Creation.",
+    "sourceIds": [
+      "src-esa-pillars"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-orion-jwst",
+    "source": "ent-orion-nebula",
+    "target": "ent-jwst",
+    "canonicalSourceId": "cosmora:nebula/orion",
+    "canonicalTargetId": "cosmora:mission/jwst",
+    "relationship": "observed_by",
+    "description": "JWST mapped infrared structures inside the Orion Nebula.",
+    "sourceIds": [
+      "src-nasa-jwst"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-whirlpool-hubble",
+    "source": "ent-whirlpool",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:galaxy/whirlpool",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble captured detailed visible-light structure of the Whirlpool Galaxy.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-k218b-jwst",
+    "source": "ent-k2-18b",
+    "target": "ent-jwst",
+    "canonicalSourceId": "cosmora:exoplanet/k2-18b",
+    "canonicalTargetId": "cosmora:mission/jwst",
+    "relationship": "observed_by",
+    "description": "JWST observed the atmosphere of K2-18 b via infrared transmission spectroscopy.",
+    "sourceIds": [
+      "src-nasa-jwst"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-hd189733b-hubble",
+    "source": "ent-hd-189733b",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:exoplanet/hd-189733b",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble characterized atmospheric scattering on HD 189733 b.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-hd209458b-hubble",
+    "source": "ent-hd-209458b",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:exoplanet/hd-209458b",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble performed pioneering atmospheric transit spectroscopy of HD 209458 b.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-55cnce-jwst",
+    "source": "ent-55-cancri-e",
+    "target": "ent-jwst",
+    "canonicalSourceId": "cosmora:exoplanet/55-cancri-e",
+    "canonicalTargetId": "cosmora:mission/jwst",
+    "relationship": "observed_by",
+    "description": "JWST studied thermal emission from the rocky planet 55 Cancri e.",
+    "sourceIds": [
+      "src-nasa-jwst"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-k452b-mw",
+    "source": "ent-kepler-452b",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:exoplanet/kepler-452b",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Kepler-452b orbits a star in the Milky Way galaxy.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-k22b-mw",
+    "source": "ent-kepler-22b",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:exoplanet/kepler-22b",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Kepler-22b orbits a Sun-like star in the Milky Way.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-k16b-mw",
+    "source": "ent-kepler-16b",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:exoplanet/kepler-16b",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Kepler-16b orbits a binary star system in the Milky Way.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-k186f-mw",
+    "source": "ent-kepler-186f",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:exoplanet/kepler-186f",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "Kepler-186f orbits a red dwarf star in the Milky Way.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-51pegb-mw",
+    "source": "ent-51-peg-b",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:exoplanet/51-pegasi-b",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "located_in",
+    "description": "51 Pegasi b orbits a Sun-like star inside the Milky Way.",
+    "sourceIds": [
+      "src-nasa-exoplanet-archive"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-earth-sun",
+    "source": "ent-earth",
+    "target": "ent-sun",
+    "canonicalSourceId": "cosmora:planet/earth",
+    "canonicalTargetId": "cosmora:star/sun",
+    "relationship": "orbits",
+    "description": "Earth orbits the Sun at roughly 1 AU.",
+    "sourceIds": [
+      "src-nasa-solar-system"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-mars-sun",
+    "source": "ent-mars",
+    "target": "ent-sun",
+    "canonicalSourceId": "cosmora:planet/mars",
+    "canonicalTargetId": "cosmora:star/sun",
+    "relationship": "orbits",
+    "description": "Mars is the fourth planet orbiting the Sun.",
+    "sourceIds": [
+      "src-nasa-solar-system"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-jupiter-sun",
+    "source": "ent-jupiter",
+    "target": "ent-sun",
+    "canonicalSourceId": "cosmora:planet/jupiter",
+    "canonicalTargetId": "cosmora:star/sun",
+    "relationship": "orbits",
+    "description": "Jupiter is the largest planet orbiting the Sun.",
+    "sourceIds": [
+      "src-nasa-solar-system"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-saturn-sun",
+    "source": "ent-saturn",
+    "target": "ent-sun",
+    "canonicalSourceId": "cosmora:planet/saturn",
+    "canonicalTargetId": "cosmora:star/sun",
+    "relationship": "orbits",
+    "description": "Saturn is the sixth planet orbiting the Sun.",
+    "sourceIds": [
+      "src-nasa-solar-system"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-pluto-sun",
+    "source": "ent-pluto",
+    "target": "ent-sun",
+    "canonicalSourceId": "cosmora:dwarf-planet/pluto",
+    "canonicalTargetId": "cosmora:star/sun",
+    "relationship": "orbits",
+    "description": "Pluto orbits the Sun within the Kuiper Belt.",
+    "sourceIds": [
+      "src-nasa-pluto"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-europa-jupiter",
+    "source": "ent-europa",
+    "target": "ent-jupiter",
+    "canonicalSourceId": "cosmora:moon/europa",
+    "canonicalTargetId": "cosmora:planet/jupiter",
+    "relationship": "orbits",
+    "description": "Europa is a Galilean moon orbiting Jupiter.",
+    "sourceIds": [
+      "src-nasa-europa"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-enceladus-saturn",
+    "source": "ent-enceladus",
+    "target": "ent-saturn",
+    "canonicalSourceId": "cosmora:moon/enceladus",
+    "canonicalTargetId": "cosmora:planet/saturn",
+    "relationship": "orbits",
+    "description": "Enceladus orbits Saturn within the E ring region.",
+    "sourceIds": [
+      "src-nasa-enceladus"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-jupiter-voyager",
+    "source": "ent-jupiter",
+    "target": "ent-voyager-1",
+    "canonicalSourceId": "cosmora:planet/jupiter",
+    "canonicalTargetId": "cosmora:mission/voyager-1",
+    "relationship": "observed_by",
+    "description": "Voyager 1 flew past Jupiter in 1979 before heading to Saturn.",
+    "sourceIds": [
+      "src-nasa-voyager"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-europa-voyager",
+    "source": "ent-europa",
+    "target": "ent-voyager-1",
+    "canonicalSourceId": "cosmora:moon/europa",
+    "canonicalTargetId": "cosmora:mission/voyager-1",
+    "relationship": "observed_by",
+    "description": "Voyager 1 imaged Europa's fractured icy surface in 1979.",
+    "sourceIds": [
+      "src-nasa-europa"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cassini-saturn",
+    "source": "ent-cassini",
+    "target": "ent-saturn",
+    "canonicalSourceId": "cosmora:mission/cassini-huygens",
+    "canonicalTargetId": "cosmora:planet/saturn",
+    "relationship": "observed_by",
+    "description": "Cassini orbited Saturn from 2004 to 2017.",
+    "sourceIds": [
+      "src-nasa-cassini"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cassini-titan",
+    "source": "ent-cassini",
+    "target": "ent-titan",
+    "canonicalSourceId": "cosmora:mission/cassini-huygens",
+    "canonicalTargetId": "cosmora:moon/titan",
+    "relationship": "observed_by",
+    "description": "Cassini–Huygens deployed the Huygens lander to Titan's surface.",
+    "sourceIds": [
+      "src-nasa-cassini"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cassini-enceladus",
+    "source": "ent-cassini",
+    "target": "ent-enceladus",
+    "canonicalSourceId": "cosmora:mission/cassini-huygens",
+    "canonicalTargetId": "cosmora:moon/enceladus",
+    "relationship": "observed_by",
+    "description": "Cassini flew through Enceladus's south-polar water plumes.",
+    "sourceIds": [
+      "src-nasa-enceladus"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-cmb-jwst",
+    "source": "ent-cmb",
+    "target": "ent-jwst",
+    "canonicalSourceId": "cosmora:phenomenon/cosmic-microwave-background",
+    "canonicalTargetId": "cosmora:mission/jwst",
+    "relationship": "associated_with",
+    "description": "JWST studies early galaxies formed after the epoch of the CMB.",
+    "sourceIds": [
+      "src-nasa-cmb"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-lensing-gr",
+    "source": "ent-grav-lensing",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:phenomenon/gravitational-lensing",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "predicted_by",
+    "description": "General relativity predicts that mass curves spacetime and deflects light.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-lensing-dm",
+    "source": "ent-grav-lensing",
+    "target": "ent-dark-matter",
+    "canonicalSourceId": "cosmora:phenomenon/gravitational-lensing",
+    "canonicalTargetId": "cosmora:phenomenon/dark-matter",
+    "relationship": "associated_with",
+    "description": "Gravitational lensing maps invisible dark matter distributions in galaxy clusters.",
+    "sourceIds": [
+      "src-nasa-dark-matter"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-lensing-hubble",
+    "source": "ent-grav-lensing",
+    "target": "ent-hubble",
+    "canonicalSourceId": "cosmora:phenomenon/gravitational-lensing",
+    "canonicalTargetId": "cosmora:mission/hubble",
+    "relationship": "observed_by",
+    "description": "Hubble captured crisp gravitationally lensed arcs of distant galaxies.",
+    "sourceIds": [
+      "src-nasa-hubble"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-dm-mw",
+    "source": "ent-dark-matter",
+    "target": "ent-milky-way",
+    "canonicalSourceId": "cosmora:phenomenon/dark-matter",
+    "canonicalTargetId": "cosmora:galaxy/the-milky-way",
+    "relationship": "associated_with",
+    "description": "Dark matter halos surround galaxies including the Milky Way.",
+    "sourceIds": [
+      "src-nasa-dark-matter"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-dm-andromeda",
+    "source": "ent-dark-matter",
+    "target": "ent-andromeda",
+    "canonicalSourceId": "cosmora:phenomenon/dark-matter",
+    "canonicalTargetId": "cosmora:galaxy/andromeda",
+    "relationship": "associated_with",
+    "description": "Galaxy rotation measurements of Andromeda provide evidence for dark matter.",
+    "sourceIds": [
+      "src-nasa-dark-matter"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-newton-law",
+    "source": "ent-newton-gravity",
+    "target": "ent-newton",
+    "canonicalSourceId": "cosmora:law/universal-gravitation",
+    "canonicalTargetId": "cosmora:physicist/isaac-newton",
+    "relationship": "discovered_by",
+    "description": "Isaac Newton formulated the law of universal gravitation in 1687.",
+    "sourceIds": [
+      "src-newton-1687"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "historical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-newton-gr",
+    "source": "ent-newton-gravity",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:law/universal-gravitation",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "explained_by",
+    "description": "General relativity generalizes Newtonian gravitation in strong fields and high speeds.",
+    "sourceIds": [
+      "src-einstein-1915"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-earth-newton",
+    "source": "ent-earth",
+    "target": "ent-newton-gravity",
+    "canonicalSourceId": "cosmora:planet/earth",
+    "canonicalTargetId": "cosmora:law/universal-gravitation",
+    "relationship": "associated_with",
+    "description": "Newton's law of universal gravitation governs planetary and lunar orbits.",
+    "sourceIds": [
+      "src-newton-1687"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-jupiter-newton",
+    "source": "ent-jupiter",
+    "target": "ent-newton-gravity",
+    "canonicalSourceId": "cosmora:planet/jupiter",
+    "canonicalTargetId": "cosmora:law/universal-gravitation",
+    "relationship": "associated_with",
+    "description": "Classical orbital mechanics governs Jupiter's motion and moon resonances.",
+    "sourceIds": [
+      "src-newton-1687"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-einstein-gr-lensing",
+    "source": "ent-einstein",
+    "target": "ent-grav-lensing",
+    "canonicalSourceId": "cosmora:physicist/albert-einstein",
+    "canonicalTargetId": "cosmora:phenomenon/gravitational-lensing",
+    "relationship": "predicted_by",
+    "description": "Einstein's general relativity predicted gravitational deflection of starlight.",
+    "sourceIds": [
+      "src-einstein-1915"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-gr-eh",
+    "source": "ent-event-horizon",
+    "target": "ent-general-relativity",
+    "canonicalSourceId": "cosmora:black-hole/event-horizon",
+    "canonicalTargetId": "cosmora:law/general-relativity",
+    "relationship": "predicted_by",
+    "description": "Event horizons emerge as exact causal boundaries in general relativity.",
+    "sourceIds": [
+      "src-einstein-1915"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "theoretical",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-mars-earth",
+    "source": "ent-mars",
+    "target": "ent-earth",
+    "canonicalSourceId": "cosmora:planet/mars",
+    "canonicalTargetId": "cosmora:planet/earth",
+    "relationship": "associated_with",
+    "description": "Mars and Earth are neighboring terrestrial planets in the inner Solar System.",
+    "sourceIds": [
+      "src-nasa-solar-system"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "direct_observation",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "edge-enceladus-europa",
+    "source": "ent-enceladus",
+    "target": "ent-europa",
+    "canonicalSourceId": "cosmora:moon/enceladus",
+    "canonicalTargetId": "cosmora:moon/europa",
+    "relationship": "associated_with",
+    "description": "Both Enceladus and Europa are icy ocean-world candidates in the outer Solar System.",
+    "sourceIds": [
+      "src-nasa-europa"
+    ],
+    "isIllustrative": false,
+    "evidenceType": "published_research",
+    "verificationStatus": "needs_review"
+  }
+]

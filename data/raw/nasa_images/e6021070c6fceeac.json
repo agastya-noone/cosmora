@@ -1,0 +1,68 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:51.108731+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Enceladus+plumes&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA06443/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2005-12-16T21:14:02Z",
+              "description": "Enceladus Plume",
+              "description_508": "Enceladus Plume",
+              "keywords": [
+                "Enceladus",
+                "Cassini-Huygens"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA06443",
+              "secondary_creator": "NASA/JPL/University of Arizona",
+              "title": "Enceladus Plume"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA06443/PIA06443~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 38000,
+              "height": 638
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA06443/PIA06443~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 38000,
+              "height": 638
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA06443/PIA06443~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 988,
+              "width": 990,
+              "size": 80000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 39
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Enceladus+plumes&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

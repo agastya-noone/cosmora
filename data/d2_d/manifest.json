@@ -1,0 +1,36 @@
+{
+  "datasetVersion": "1.0.0-d2d-adjudication",
+  "generatedAt": "2026-12-21T22:54:26.693955+00:00",
+  "isPrototype": true,
+  "entityCount": 60,
+  "verifiedEntityCount": 0,
+  "needsReviewEntityCount": 60,
+  "factCount": 126,
+  "factStatusCounts": {
+    "needs_review": 113,
+    "disputed": 12,
+    "unavailable": 1
+  },
+  "sourceCount": 27,
+  "totalReviewedRelationships": 84,
+  "activeEdgeCount": 83,
+  "rejectedEdgeCount": 1,
+  "relationshipStatusCounts": {
+    "illustrative": 12,
+    "proposed": 71,
+    "verified": 0,
+    "rejected": 1
+  },
+  "artworkCount": 60,
+  "artworkStatusCounts": {
+    "needs_review": 44,
+    "approved": 2,
+    "rejected": 4,
+    "procedural": 10
+  },
+  "notes": [
+    "Recorded explicit human rejection of edge-pluto-saturn (preserved in rejected_edges.json).",
+    "No entities, facts, or relationships were auto-promoted to verified.",
+    "Production data/generated/ remains untouched; D3 not started."
+  ]
+}

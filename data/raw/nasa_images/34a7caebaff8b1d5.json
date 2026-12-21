@@ -1,0 +1,87 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:46.690464+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Large+Magellanic+Cloud&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/iss071e418742/collection.json",
+          "data": [
+            {
+              "center": "JSC",
+              "date_created": "2024-08-06T00:00:00Z",
+              "description": "iss071e418742 (Aug. 6, 2024) --- The Large Magellanic Cloud (center) and the Small Magellanic Cloud (upper left), dwarf galaxies in close proximity with the Milky Way galaxy, are pictured from the International Space Station. NASA astronaut and Expedition 71 Flight Engineer Matthew Dominick took this long-duration photograph with a station camera increasing its sensitivity to account for low light conditions.",
+              "description_508": "The Large Magellanic Cloud (center) and the Small Magellanic Cloud (upper left), dwarf galaxies in close proximity with the Milky Way galaxy, are pictured from the International Space Station. NASA astronaut and Expedition 71 Flight Engineer Matthew Dominick took this long-duration photograph with a station camera increasing its sensitivity to account for low light conditions.",
+              "keywords": [
+                "NASA",
+                "International Space Station",
+                "Expedition 71",
+                "Celestial",
+                "Astrophotography",
+                "Large Magellanic Cloud"
+              ],
+              "media_type": "image",
+              "nasa_id": "iss071e418742",
+              "title": "The Large Magellanic Cloud and the Small Magellanic Cloud"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/iss071e418742/iss071e418742~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 328000,
+              "height": 853
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss071e418742/iss071e418742~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 65000,
+              "height": 426
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss071e418742/iss071e418742~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 65000,
+              "height": 426
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss071e418742/iss071e418742~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 854000,
+              "height": 1280
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/iss071e418742/iss071e418742~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 5504,
+              "width": 8256,
+              "size": 27262976
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 48
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Large+Magellanic+Cloud&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

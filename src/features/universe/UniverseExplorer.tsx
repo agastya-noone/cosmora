@@ -1,12 +1,15 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { getConnectionsForEntity } from '../../core'
 import { cosmoraDataset } from '../../data'
 import { DeckFilterPanel } from './components/DeckFilterPanel'
+import { GuidedJourneyDrawer } from './components/GuidedJourneyDrawer'
+import { PullAThreadDrawer } from './components/PullAThreadDrawer'
 import { SelectedEntityPanel } from './components/SelectedEntityPanel'
 import { UniverseControls } from './components/UniverseControls'
 import { UniverseLoadingState } from './components/UniverseLoadingState'
 import { UniverseNavigation } from './components/UniverseNavigation'
 import { UniverseSearch } from './components/UniverseSearch'
+import { getJourneyById, parseJourneyHash } from './journeyData'
 import { UniverseController, type UniverseSnapshot } from './UniverseController'
 
 interface UniverseExplorerProps {
@@ -18,6 +21,12 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
   const [fps, setFps] = useState<number | null>(null)
   const [searchOpen, setSearchOpen] = useState(false)
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
+  const [journeysOpen, setJourneysOpen] = useState(() => Boolean(parseJourneyHash(window.location.hash).journeyId))
+  const [threadOpen, setThreadOpen] = useState(false)
+  const [threadStartId, setThreadStartId] = useState<string | null>(null)
+  const [activeJourneyId, setActiveJourneyId] = useState<string | null>(
+    () => parseJourneyHash(window.location.hash).journeyId,
+  )
 
   const controller = useMemo(
     () => new UniverseController(cosmoraDataset, import.meta.env.DEV ? setFps : undefined),
@@ -46,7 +55,54 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
     }
   }, [controller])
 
-  // Global keyboard shortcuts: Ctrl/Cmd+K for search, Escape to close filters/selection.
+  const closeJourneys = useCallback(() => {
+    setJourneysOpen(false)
+    setActiveJourneyId(null)
+    controller.releaseOwnedSelection('journey', true)
+    if (window.location.hash.startsWith('#universe/journey/')) {
+      window.location.hash = '#universe'
+    }
+  }, [controller])
+
+  const closeThread = useCallback(() => {
+    setThreadOpen(false)
+    controller.releaseOwnedSelection('thread', true)
+  }, [controller])
+
+  const openThread = useCallback((startEntityId: string | null = null) => {
+    if (journeysOpen) {
+      closeJourneys()
+    }
+    setThreadStartId(startEntityId)
+    setThreadOpen(true)
+    setMobileFiltersOpen(false)
+  }, [closeJourneys, journeysOpen])
+
+  const handlePathChange = useCallback(
+    (entityIds: string[]) => controller.setPathHighlight(entityIds),
+    [controller],
+  )
+
+  // Sync direct journey links and browser back/forward navigation.
+  useEffect(() => {
+    const syncHash = () => {
+      const parsed = parseJourneyHash(window.location.hash)
+      if (parsed.inUniverse && parsed.journeyId) {
+        setThreadOpen(false)
+        controller.releaseOwnedSelection('thread', false)
+        setActiveJourneyId(parsed.journeyId)
+        setJourneysOpen(true)
+      } else if (parsed.inUniverse) {
+        setActiveJourneyId(null)
+        setJourneysOpen(false)
+        controller.releaseOwnedSelection('journey', true)
+      }
+    }
+    window.addEventListener('hashchange', syncHash)
+    return () => window.removeEventListener('hashchange', syncHash)
+  }, [controller])
+
+  // Global keyboard shortcuts: Ctrl/Cmd+K for search, Escape to close overlays/selection.
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
@@ -57,6 +113,10 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
       if (event.key === 'Escape' && !searchOpen) {
         if (mobileFiltersOpen) {
           setMobileFiltersOpen(false)
+        } else if (threadOpen) {
+          closeThread()
+        } else if (journeysOpen) {
+          closeJourneys()
         } else if (controller.getSnapshot().selectedId) {
           controller.clearSelection()
         }
@@ -64,7 +124,26 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [controller, mobileFiltersOpen, searchOpen])
+  }, [closeJourneys, closeThread, controller, journeysOpen, mobileFiltersOpen, searchOpen, threadOpen])
+
+  const openJourneyById = (journeyId: string) => {
+    if (threadOpen) closeThread()
+    setActiveJourneyId(journeyId)
+    setJourneysOpen(true)
+    setMobileFiltersOpen(false)
+    const nextHash = `#universe/journey/${journeyId}`
+    if (window.location.hash !== nextHash) {
+      window.location.hash = nextHash
+    }
+  }
+  const backToJourneyList = () => {
+    setActiveJourneyId(null)
+    controller.releaseOwnedSelection('journey', true)
+    if (window.location.hash !== '#universe') {
+      window.location.hash = '#universe'
+    }
+  }
+  const activeJourney = getJourneyById(activeJourneyId)
 
   const selectedEntity = snapshot.selectedId
     ? controller.index.entitiesById.get(snapshot.selectedId) ?? null
@@ -85,6 +164,19 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
         visibleEdgeCount={snapshot.visibleEdgeCount}
         onBack={onExit}
         onOpenSearch={() => setSearchOpen(true)}
+        onToggleJourneys={() => {
+          if (journeysOpen) closeJourneys()
+          else {
+            if (threadOpen) closeThread()
+            setJourneysOpen(true)
+          }
+        }}
+        journeysOpen={journeysOpen}
+        onToggleThread={() => {
+          if (threadOpen) closeThread()
+          else openThread(snapshot.selectedId)
+        }}
+        threadOpen={threadOpen}
         onToggleMobileFilters={() => setMobileFiltersOpen((prev) => !prev)}
         mobileFiltersOpen={mobileFiltersOpen}
       />
@@ -106,13 +198,38 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
             onCloseMobile={() => setMobileFiltersOpen(false)}
           />
 
-          {selectedEntity && selectedDeck && (
+          {threadOpen ? (
+            <div className="ml-auto">
+              <PullAThreadDrawer
+                open={threadOpen}
+                initialStartId={threadStartId}
+                onClose={closeThread}
+                onPathChange={handlePathChange}
+                onFocusEntity={(id) => controller.selectEntity(id, true, 'thread')}
+                isInLiveGraph={(id) => controller.index.entitiesById.has(id)}
+              />
+            </div>
+          ) : journeysOpen ? (
+            <div className="ml-auto">
+              <GuidedJourneyDrawer
+                open={journeysOpen}
+                activeJourney={activeJourney}
+                onSelectJourney={openJourneyById}
+                onBackToList={backToJourneyList}
+                onClose={closeJourneys}
+                onFocusEntity={(id) => controller.selectEntity(id, true, 'journey')}
+                isInLiveGraph={(id) => controller.index.entitiesById.has(id)}
+              />
+            </div>
+          ) : selectedEntity && selectedDeck && (
             <div className="ml-auto hidden sm:block">
               <SelectedEntityPanel
                 entity={selectedEntity}
                 deck={selectedDeck}
                 connectionCount={selectedConnectionCount}
                 onClose={() => controller.clearSelection()}
+                onSelectEntity={(id) => controller.selectEntity(id, true, 'user')}
+                onPullThread={(id) => openThread(id)}
               />
             </div>
           )}
@@ -129,12 +246,14 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
               />
             </div>
           )}
-          <UniverseControls
-            onZoomIn={() => controller.zoomIn()}
-            onZoomOut={() => controller.zoomOut()}
-            onReset={() => controller.resetView()}
-            fps={fps}
-          />
+          {!journeysOpen && !threadOpen && (
+            <UniverseControls
+              onZoomIn={() => controller.zoomIn()}
+              onZoomOut={() => controller.zoomOut()}
+              onReset={() => controller.resetView()}
+              fps={fps}
+            />
+          )}
         </div>
       </main>
 

@@ -20,11 +20,15 @@ export interface HoverTooltip {
   y: number
 }
 
+export type SelectionOwner = 'none' | 'user' | 'journey' | 'thread'
+
 export interface UniverseSnapshot {
   activeDeckIds: Set<string>
   selectedId: string | null
+  selectionOwner: SelectionOwner
   hoveredId: string | null
   hoverTooltip: HoverTooltip | null
+  pathHighlightedIds: string[]
   visibleEntityCount: number
   visibleEdgeCount: number
   totalEntityCount: number
@@ -49,6 +53,8 @@ export class UniverseController {
   private activeDeckIds: Set<string>
   private filtered: FilteredGraph
   private selectedId: string | null = null
+  private selectionOwner: SelectionOwner = 'none'
+  private pathHighlightedIds = new Set<string>()
   private hoveredId: string | null = null
   private hoverTooltip: HoverTooltip | null = null
   private ready = false
@@ -83,8 +89,10 @@ export class UniverseController {
     return {
       activeDeckIds: new Set(this.activeDeckIds),
       selectedId: this.selectedId,
+      selectionOwner: this.selectionOwner,
       hoveredId: this.hoveredId,
       hoverTooltip: this.hoverTooltip,
+      pathHighlightedIds: Array.from(this.pathHighlightedIds),
       visibleEntityCount: this.filtered.visibleEntityIds.size,
       visibleEdgeCount: this.filtered.visibleEdgeIds.size,
       totalEntityCount: this.index.entityIds.length,
@@ -106,6 +114,11 @@ export class UniverseController {
     if (!this.renderer) return
     const focusId = this.hoveredId ?? this.selectedId
     const highlightedIds = new Set<string>()
+    for (const pid of this.pathHighlightedIds) {
+      if (this.filtered.visibleEntityIds.has(pid)) {
+        highlightedIds.add(pid)
+      }
+    }
     if (focusId) {
       highlightedIds.add(focusId)
       for (const neighbor of getNeighbors(this.index, focusId)) {
@@ -122,6 +135,7 @@ export class UniverseController {
       hoveredId: this.hoveredId,
       selectedId: this.selectedId,
       highlightedIds,
+      pathHighlightedIds: this.pathHighlightedIds,
     })
   }
 
@@ -194,18 +208,39 @@ export class UniverseController {
     this.emit()
   }
 
-  public selectEntity(entityId: string | null, focusCamera = true): void {
+  public selectEntity(
+    entityId: string | null,
+    focusCamera = true,
+    owner: SelectionOwner = 'user',
+  ): void {
     if (entityId) {
       const entity = this.index.entitiesById.get(entityId)
-      if (!entity) return
+      if (!entity) {
+        // Snapshot-only entity: never focus a non-existent node.
+        // Clear any selection owned by this same flow and reset camera to neutral view.
+        if (this.selectionOwner === owner) {
+          this.selectedId = null
+          this.selectionOwner = 'none'
+          this.syncRenderer()
+          if (focusCamera) {
+            this.renderer?.resetView()
+          }
+          this.emit()
+        }
+        return
+      }
       // Automatically reveal the entity's deck if it was filtered out (e.g. from search).
       if (!this.activeDeckIds.has(entity.deckId)) {
         this.activeDeckIds.add(entity.deckId)
         this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
       }
+      this.selectedId = entityId
+      this.selectionOwner = owner
+    } else {
+      this.selectedId = null
+      this.selectionOwner = 'none'
     }
 
-    this.selectedId = entityId
     this.syncRenderer()
     if (entityId && focusCamera) {
       this.renderer?.focusEntity(entityId)
@@ -213,8 +248,48 @@ export class UniverseController {
     this.emit()
   }
 
+  /**
+   * Releases selection and camera focus ONLY if currently owned by `owner`.
+   * Fixes OB-002 (stale journey/thread selection) without wiping user exploration.
+   */
+  public releaseOwnedSelection(owner: SelectionOwner, resetCamera = true): void {
+    let changed = false
+    if (this.selectionOwner === owner) {
+      this.selectedId = null
+      this.selectionOwner = 'none'
+      changed = true
+    }
+    if (owner === 'thread' && this.pathHighlightedIds.size > 0) {
+      this.pathHighlightedIds.clear()
+      changed = true
+    }
+    if (!changed) return
+    this.syncRenderer()
+    if (resetCamera) {
+      this.renderer?.resetView()
+    }
+    this.emit()
+  }
+
+  /**
+   * Highlights rendered nodes along a Pull a Thread path without creating fake nodes.
+   */
+  public setPathHighlight(entityIds: string[]): void {
+    this.pathHighlightedIds = new Set(entityIds.filter((id) => this.index.entitiesById.has(id)))
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public clearPathHighlight(): void {
+    if (this.pathHighlightedIds.size === 0) return
+    this.pathHighlightedIds.clear()
+    this.syncRenderer()
+    this.emit()
+  }
+
   public clearSelection(): void {
     this.selectedId = null
+    this.selectionOwner = 'none'
     this.syncRenderer()
     this.emit()
   }

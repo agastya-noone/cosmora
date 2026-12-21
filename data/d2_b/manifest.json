@@ -1,0 +1,48 @@
+{
+  "datasetVersion": "1.0.0-d2b",
+  "generatedAt": "2026-12-21T22:50:08.462162+00:00",
+  "isPrototype": true,
+  "entityCount": 60,
+  "verifiedEntityCount": 0,
+  "needsReviewEntityCount": 60,
+  "deckCounts": {
+    "deck-black-holes": 8,
+    "deck-stars": 8,
+    "deck-exoplanets": 12,
+    "deck-galaxies": 8,
+    "deck-moons": 8,
+    "deck-phenomena": 6,
+    "deck-missions": 6,
+    "deck-physics": 4
+  },
+  "entityTypeCounts": {
+    "astronomical_object": 31,
+    "celestial_system": 1,
+    "astronomical_structure": 9,
+    "phenomenon": 6,
+    "mission": 2,
+    "instrument": 4,
+    "scientific_law": 2,
+    "person": 2,
+    "physical_concept": 3
+  },
+  "sourceCount": 27,
+  "entitiesWithSources": 60,
+  "exoplanetArchiveEnriched": "7/7",
+  "nasaImagesEnriched": "31/34",
+  "relationshipCount": 84,
+  "relationshipStatusCounts": {
+    "illustrative": 13,
+    "proposed": 71,
+    "verified": 0
+  },
+  "artworkCount": 60,
+  "artworkStatusCounts": {
+    "needs_review": 44,
+    "approved": 2,
+    "rejected": 4,
+    "procedural": 10
+  },
+  "validationStatus": "passed",
+  "validationIssues": []
+}

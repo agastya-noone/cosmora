@@ -1,0 +1,85 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:32.222209+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Kepler-452b&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA19830/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2015-07-23T17:01:03Z",
+              "description": "A newly discovered exoplanet, Kepler-452b, comes the closest of any found so far to matching our Earth-sun system. This artist's conception of a planetary lineup shows habitable-zone planets with similarities to Earth: from left, Kepler-22b, Kepler-69c, the just announced Kepler-452b, Kepler-62f and Kepler-186f. Last in line is Earth itself.  http://photojournal.jpl.nasa.gov/catalog/PIA19830",
+              "description_508": "A newly discovered exoplanet, Kepler-452b, comes the closest of any found so far to matching our Earth-sun system.",
+              "keywords": [
+                "Kepler",
+                "Kepler-452b",
+                "artist concept"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA19830",
+              "secondary_creator": "NASA/Ames/JPL-Caltech",
+              "title": "Pantheon of Planets Similar to Earth Artist Concept"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA19830/PIA19830~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 51000,
+              "height": 720
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA19830/PIA19830~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA19830/PIA19830~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 16000,
+              "height": 360
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA19830/PIA19830~large.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1920,
+              "size": 106000,
+              "height": 1080
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA19830/PIA19830~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 2304,
+              "width": 4096,
+              "size": 407000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 4
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Kepler-452b&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "adapter": "nasa_images",
+  "url": "https://images-api.nasa.gov/search",
+  "accessedAt": "2026-12-21T22:50:54.002176+00:00",
+  "payload": {
+    "collection": {
+      "version": "1.1",
+      "href": "http://images-api.nasa.gov/search?q=Hubble+Space+Telescope&media_type=image&page_size=1",
+      "items": [
+        {
+          "href": "https://images-assets.nasa.gov/image/PIA05982/collection.json",
+          "data": [
+            {
+              "center": "JPL",
+              "date_created": "2004-05-26T20:22:08Z",
+              "description": "Saturn from Far and Near Hubble Space Telescope",
+              "description_508": "Saturn from Far and Near Hubble Space Telescope",
+              "keywords": [
+                "Saturn",
+                "Hubble Space Telescope"
+              ],
+              "media_type": "image",
+              "nasa_id": "PIA05982",
+              "secondary_creator": "NASA, ESA and Erich Karkoschka University of Arizona",
+              "title": "Saturn from Far and Near Hubble Space Telescope"
+            }
+          ],
+          "links": [
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA05982/PIA05982~medium.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 1280,
+              "size": 61000,
+              "height": 663
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA05982/PIA05982~small.jpg",
+              "rel": "alternate",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 331
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA05982/PIA05982~thumb.jpg",
+              "rel": "preview",
+              "render": "image",
+              "width": 640,
+              "size": 22000,
+              "height": 331
+            },
+            {
+              "href": "https://images-assets.nasa.gov/image/PIA05982/PIA05982~orig.jpg",
+              "rel": "canonical",
+              "render": "image",
+              "height": 1458,
+              "width": 2814,
+              "size": 198000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "total_hits": 4479
+      },
+      "links": [
+        {
+          "rel": "next",
+          "prompt": "Next",
+          "href": "http://images-api.nasa.gov/search?q=Hubble+Space+Telescope&media_type=image&page_size=1&page=2"
+        }
+      ]
+    }
+  }
+}
