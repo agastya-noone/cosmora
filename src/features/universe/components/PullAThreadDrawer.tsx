@@ -87,7 +87,7 @@ export function PullAThreadDrawer({
       <div className="flex items-start justify-between gap-3 border-b border-rule px-5 py-4">
         <div>
           <p className="font-mono text-[10px] tracking-[.18em] text-orbit uppercase">
-            Graph Traversal · D2-E Snapshot
+            Graph Traversal · Scientific Atlas
           </p>
           <h2 className="mt-1 font-display text-2xl leading-tight font-medium text-starlight">
             Pull a Thread
@@ -241,7 +241,7 @@ export function PullAThreadDrawer({
 
               {activeNodeId && activeStep === null && !isInLiveGraph(activeNodeId) && (
                 <p className="font-mono text-[10px] text-silver/80">
-                  Selected entity is in the D2-E scientific snapshot (no 3D node yet); camera returned to neutral overview.
+                  Selected entity is outside the current 3D view; camera returned to overview.
                 </p>
               )}
 

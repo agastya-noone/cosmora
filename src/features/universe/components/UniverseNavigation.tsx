@@ -50,7 +50,7 @@ export function UniverseNavigation({
               COSMORA
             </span>
             <span className="hidden font-mono text-[10px] tracking-[.18em] text-orbit uppercase sm:block">
-              Universe Explorer · V1
+              Universe Explorer
             </span>
           </div>
         </div>

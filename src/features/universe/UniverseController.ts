@@ -20,6 +20,22 @@ export interface HoverTooltip {
   y: number
 }
 
+export interface DeckHoverTooltip {
+  deckId: string
+  deckNumber: string
+  title: string
+  entityCount: number
+  color: string
+  x: number
+  y: number
+}
+
+export interface DiscoveryFlags {
+  exploredDeck: boolean
+  selectedEntity: boolean
+  followedConnection: boolean
+}
+
 export type SelectionOwner = 'none' | 'user' | 'journey' | 'thread'
 
 export interface UniverseSnapshot {
@@ -27,7 +43,11 @@ export interface UniverseSnapshot {
   selectedId: string | null
   selectionOwner: SelectionOwner
   hoveredId: string | null
+  hoveredDeckId: string | null
+  hoveredEdgeId: string | null
   hoverTooltip: HoverTooltip | null
+  deckHoverTooltip: DeckHoverTooltip | null
+  discoveryFlags: DiscoveryFlags
   pathHighlightedIds: string[]
   visibleEntityCount: number
   visibleEdgeCount: number
@@ -56,7 +76,15 @@ export class UniverseController {
   private selectionOwner: SelectionOwner = 'none'
   private pathHighlightedIds = new Set<string>()
   private hoveredId: string | null = null
+  private hoveredDeckId: string | null = null
+  private hoveredEdgeId: string | null = null
   private hoverTooltip: HoverTooltip | null = null
+  private deckHoverTooltip: DeckHoverTooltip | null = null
+  private discoveryFlags: DiscoveryFlags = {
+    exploredDeck: false,
+    selectedEntity: false,
+    followedConnection: false,
+  }
   private ready = false
   private contextLost = false
   private error: string | null = null
@@ -91,7 +119,11 @@ export class UniverseController {
       selectedId: this.selectedId,
       selectionOwner: this.selectionOwner,
       hoveredId: this.hoveredId,
+      hoveredDeckId: this.hoveredDeckId,
+      hoveredEdgeId: this.hoveredEdgeId,
       hoverTooltip: this.hoverTooltip,
+      deckHoverTooltip: this.deckHoverTooltip,
+      discoveryFlags: { ...this.discoveryFlags },
       pathHighlightedIds: Array.from(this.pathHighlightedIds),
       visibleEntityCount: this.filtered.visibleEntityIds.size,
       visibleEdgeCount: this.filtered.visibleEdgeIds.size,
@@ -133,6 +165,8 @@ export class UniverseController {
       visibleEntityIds: this.filtered.visibleEntityIds,
       visibleEdgeIds: this.filtered.visibleEdgeIds,
       hoveredId: this.hoveredId,
+      hoveredDeckId: this.hoveredDeckId,
+      hoveredEdgeId: this.hoveredEdgeId,
       selectedId: this.selectedId,
       highlightedIds,
       pathHighlightedIds: this.pathHighlightedIds,
@@ -147,6 +181,7 @@ export class UniverseController {
         index: this.index,
         layouts: this.layouts,
         onHover: (entityId, x, y) => this.handleHover(entityId, x, y),
+        onHoverDeck: (deckId, x, y) => this.setHoveredDeck(deckId, x, y, true),
         onSelect: (entityId) => this.selectEntity(entityId, true),
         onContextLost: (lost) => {
           this.contextLost = lost
@@ -188,6 +223,10 @@ export class UniverseController {
       return
     }
 
+    // Hovering a node supersedes deck hover emphasis without touching selection/camera.
+    this.hoveredDeckId = null
+    this.deckHoverTooltip = null
+
     const entity = this.index.entitiesById.get(entityId)
     const deck = entity ? this.index.decksById.get(entity.deckId) : undefined
     this.hoverTooltip =
@@ -205,6 +244,71 @@ export class UniverseController {
     if (prevId !== entityId) {
       this.syncRenderer()
     }
+    this.emit()
+  }
+
+  /**
+   * Highlights a deck ring and its member entities on hover/focus.
+   * Strictly NEVER changes selectedId, selectionOwner, or camera position.
+   */
+  public setHoveredDeck(
+    deckId: string | null,
+    x = 0,
+    y = 0,
+    showTooltip = false,
+  ): void {
+    const validDeckId = deckId && this.activeDeckIds.has(deckId) ? deckId : null
+    const prevId = this.hoveredDeckId
+    this.hoveredDeckId = validDeckId
+
+    if (!validDeckId) {
+      const hadTooltip = this.deckHoverTooltip !== null
+      this.deckHoverTooltip = null
+      if (prevId !== null || hadTooltip) {
+        this.syncRenderer()
+        this.emit()
+      }
+      return
+    }
+
+    if (showTooltip) {
+      const deck = this.index.decksById.get(validDeckId)
+      this.deckHoverTooltip = deck
+        ? {
+            deckId: validDeckId,
+            deckNumber: deck.number,
+            title: deck.title,
+            entityCount: this.index.entityIdsByDeck.get(validDeckId)?.length ?? 0,
+            color: deck.color,
+            x,
+            y,
+          }
+        : null
+    } else {
+      this.deckHoverTooltip = null
+    }
+
+    if (prevId !== validDeckId) {
+      this.syncRenderer()
+    }
+    this.emit()
+  }
+
+  /**
+   * Highlights a specific non-rejected relationship thread on hover/focus
+   * without changing its underlying scientific verification status.
+   */
+  public setHoveredEdge(edgeId: string | null): void {
+    const validEdgeId = edgeId && this.index.edgesById.has(edgeId) ? edgeId : null
+    if (this.hoveredEdgeId === validEdgeId) return
+    this.hoveredEdgeId = validEdgeId
+    this.syncRenderer()
+    this.emit()
+  }
+
+  public markConnectionFollowed(): void {
+    if (this.discoveryFlags.followedConnection) return
+    this.discoveryFlags.followedConnection = true
     this.emit()
   }
 
@@ -236,10 +340,14 @@ export class UniverseController {
       }
       this.selectedId = entityId
       this.selectionOwner = owner
+      if (owner === 'user') {
+        this.discoveryFlags.selectedEntity = true
+      }
     } else {
       this.selectedId = null
       this.selectionOwner = 'none'
     }
+    this.hoveredEdgeId = null
 
     this.syncRenderer()
     if (entityId && focusCamera) {
@@ -290,25 +398,33 @@ export class UniverseController {
   public clearSelection(): void {
     this.selectedId = null
     this.selectionOwner = 'none'
+    this.hoveredEdgeId = null
     this.syncRenderer()
     this.emit()
   }
 
   public toggleDeck(deckId: string): void {
+    this.discoveryFlags.exploredDeck = true
     if (this.activeDeckIds.has(deckId)) {
       this.activeDeckIds.delete(deckId)
+      if (this.hoveredDeckId === deckId) {
+        this.hoveredDeckId = null
+        this.deckHoverTooltip = null
+      }
     } else {
       this.activeDeckIds.add(deckId)
     }
     this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
     if (this.selectedId && !this.filtered.visibleEntityIds.has(this.selectedId)) {
       this.selectedId = null
+      this.hoveredEdgeId = null
     }
     this.syncRenderer()
     this.emit()
   }
 
   public focusDeck(deckId: string): void {
+    this.discoveryFlags.exploredDeck = true
     if (!this.activeDeckIds.has(deckId)) {
       this.activeDeckIds.add(deckId)
       this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
@@ -333,7 +449,10 @@ export class UniverseController {
     this.filtered = filterGraphByDecks(this.index, this.activeDeckIds)
     this.selectedId = null
     this.hoveredId = null
+    this.hoveredDeckId = null
+    this.hoveredEdgeId = null
     this.hoverTooltip = null
+    this.deckHoverTooltip = null
     this.syncRenderer()
     this.emit()
   }
@@ -341,7 +460,10 @@ export class UniverseController {
   public resetView(): void {
     this.selectedId = null
     this.hoveredId = null
+    this.hoveredDeckId = null
+    this.hoveredEdgeId = null
     this.hoverTooltip = null
+    this.deckHoverTooltip = null
     this.syncRenderer()
     this.renderer?.resetView()
     this.emit()

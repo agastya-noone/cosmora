@@ -1,8 +1,10 @@
-import d2eCardsRaw from '../../../data/d2_e/cards.json'
-import d2eEdgesRaw from '../../../data/d2_e/edges.json'
-import d2eJourneysRaw from '../../../data/d2_e/journeys.json'
-import d2eSourcesRaw from '../../../data/d2_e/sources.json'
-import d2eDecksRaw from '../../../data/generated/decks.json'
+import {
+  d2eActiveEdges,
+  d2eCards as d2eAdapterCards,
+  d2eDecks as d2eAdapterDecks,
+  d2eJourneys as d2eAdapterJourneys,
+  d2eSources as d2eAdapterSources,
+} from '../../data/d2eDataset'
 import {
   buildGraphIndex,
   classifyRelationshipStatus,
@@ -52,15 +54,15 @@ export const journeyCatalogMeta: Record<string, JourneyMeta> = {
   },
 }
 
-// Read-only static imports from the approved D2-E snapshot (zero live API calls).
-export const d2eJourneys = d2eJourneysRaw as GuidedJourneyDefinition[]
-export const d2eCards = d2eCardsRaw as unknown as Card[]
-export const d2eEdges = d2eEdgesRaw as D2EEdgeRecord[]
-export const d2eSources = d2eSourcesRaw as Source[]
+// Single source of truth: re-exported from src/data/d2eDataset.ts (zero live API calls).
+export const d2eJourneys = d2eAdapterJourneys as GuidedJourneyDefinition[]
+export const d2eCards: Card[] = d2eAdapterCards
+export const d2eEdges: D2EEdgeRecord[] = d2eActiveEdges
+export const d2eSources: Source[] = d2eAdapterSources
 
 export const d2eCardById = new Map<string, Card>(d2eCards.map((c) => [c.id, c]))
 export const d2eSourceById = new Map<string, Source>(d2eSources.map((s) => [s.id, s]))
-export const d2eDecks = d2eDecksRaw as Deck[]
+export const d2eDecks: Deck[] = d2eAdapterDecks
 export const d2eIndex = buildGraphIndex(d2eCards, d2eEdges, d2eDecks)
 
 export function getNonRejectedConnectionsForEntity(entityId: string): Array<{

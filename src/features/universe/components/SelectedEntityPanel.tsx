@@ -1,11 +1,30 @@
 import { useState } from 'react'
 import type { RelationshipStatus } from '../../../core'
+import { d2eArtwork, type D2EArtworkRecord } from '../../../data/d2eDataset'
 import type { Card, Deck } from '../../../data/types'
 import {
   d2eCardById,
   d2eSourceById,
   getNonRejectedConnectionsForEntity,
 } from '../journeyData'
+
+const artworkByCanonicalId = new Map<string, D2EArtworkRecord>(
+  d2eArtwork.map((item) => [item.entityId, item]),
+)
+
+const ARTWORK_BADGE: Record<D2EArtworkRecord['artworkStatus'], string> = {
+  approved: 'border-emerald-500/50 bg-emerald-950/50 text-emerald-200',
+  needs_review: 'border-amber-400/50 bg-amber-950/40 text-amber-200',
+  rejected: 'border-rose-500/50 bg-rose-950/50 text-rose-200',
+  procedural: 'border-orbit/50 bg-[#1a162d] text-orbit',
+}
+
+const ARTWORK_LABEL: Record<D2EArtworkRecord['artworkStatus'], string> = {
+  approved: 'Approved',
+  needs_review: 'Needs Review',
+  rejected: 'Rejected',
+  procedural: 'Procedural Emblem',
+}
 
 interface SelectedEntityPanelProps {
   entity: Card
@@ -14,6 +33,8 @@ interface SelectedEntityPanelProps {
   onClose: () => void
   onSelectEntity?: (entityId: string) => void
   onPullThread?: (startEntityId: string) => void
+  onHoverEdge?: (edgeId: string | null) => void
+  onFollowConnection?: () => void
 }
 
 const STATUS_STYLE: Record<RelationshipStatus, string> = {
@@ -30,6 +51,8 @@ export function SelectedEntityPanel({
   onClose,
   onSelectEntity,
   onPullThread,
+  onHoverEdge,
+  onFollowConnection,
 }: SelectedEntityPanelProps) {
   const [expandedEdgeId, setExpandedEdgeId] = useState<string | null>(null)
   const snapshotCard = d2eCardById.get(entity.id) as
@@ -49,6 +72,7 @@ export function SelectedEntityPanel({
   )
   const hasDisputedFact = scientificFacts.some((f) => f.verificationStatus === 'disputed')
   const externalEntries = Object.entries(activeCard.externalIds ?? {}).filter(([, v]) => Boolean(v))
+  const artwork = activeCard.canonicalId ? artworkByCanonicalId.get(activeCard.canonicalId) ?? null : null
 
   return (
     <aside
@@ -123,6 +147,11 @@ export function SelectedEntityPanel({
                         disputed
                       </span>
                     )}
+                    {fact.alternatives && fact.alternatives.length > 0 && (
+                      <span className="mt-0.5 block text-[9px] text-silver/80">
+                        {fact.alternatives.length} alt. published value{fact.alternatives.length === 1 ? '' : 's'}
+                      </span>
+                    )}
                   </dd>
                 </div>
               ))}
@@ -146,6 +175,51 @@ export function SelectedEntityPanel({
           </div>
         )}
 
+        {artwork && (
+          <div className="border-t border-rule pt-3">
+            <div className="mb-2 flex items-center justify-between gap-2">
+              <p className="font-mono text-[10px] tracking-[.14em] text-orbit uppercase">
+                Artwork & Attribution
+              </p>
+              <span className={`border px-1.5 py-0.5 font-mono text-[9px] tracking-[.1em] uppercase ${ARTWORK_BADGE[artwork.artworkStatus]}`}>
+                {ARTWORK_LABEL[artwork.artworkStatus]}
+              </span>
+            </div>
+            <div className="border border-rule/80 bg-panel/45 p-3 text-xs leading-relaxed text-silver">
+              {artwork.artworkStatus === 'rejected' ? (
+                <p className="text-rose-200/90">
+                  Candidate artwork was rejected during scientific relevance review and is not displayed as accepted imagery.
+                </p>
+              ) : (
+                <>
+                  <p className="font-medium text-starlight">{artwork.sourceTitle}</p>
+                  {artwork.artworkStatus === 'procedural' && (
+                    <p className="mt-1 text-[11px] text-silver/85">
+                      Procedural emblem — not scientific photography.
+                    </p>
+                  )}
+                  {artwork.creator && (
+                    <p className="mt-1 text-[11px]">Credit: {artwork.creator}</p>
+                  )}
+                  <p className="mt-0.5 font-mono text-[10px] text-silver/80">
+                    License: {artwork.licenseId}
+                  </p>
+                  {artwork.originalSourceUrl && (
+                    <a
+                      href={artwork.originalSourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-1.5 inline-block font-mono text-[10px] tracking-[.08em] text-orbit uppercase hover:text-starlight"
+                    >
+                      Source Page ↗
+                    </a>
+                  )}
+                </>
+              )}
+            </div>
+          </div>
+        )}
+
         <div className="border-t border-rule pt-3">
           <div className="mb-2 flex items-center justify-between font-mono text-[10px] tracking-[.14em] uppercase">
             <span className="text-orbit">Relationships</span>
@@ -155,15 +229,31 @@ export function SelectedEntityPanel({
           </div>
 
           {connections.length > 0 ? (
-            <ul className="divide-y divide-rule/70 border border-rule/70 bg-panel/40">
+            <ul
+              className="divide-y divide-rule/70 border border-rule/70 bg-panel/40"
+              onMouseLeave={() => onHoverEdge?.(null)}
+            >
               {connections.map(({ edge, status, otherId, direction }) => {
                 const otherCard = d2eCardById.get(otherId)
                 const isExpanded = expandedEdgeId === edge.id
                 return (
-                  <li key={edge.id} className="p-2.5">
+                  <li
+                    key={edge.id}
+                    className="p-2.5 transition-colors hover:bg-panel/80"
+                    onMouseEnter={() => onHoverEdge?.(edge.id)}
+                    onFocus={() => onHoverEdge?.(edge.id)}
+                    onBlur={(e) => {
+                      if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+                        onHoverEdge?.(null)
+                      }
+                    }}
+                  >
                     <button
                       type="button"
-                      onClick={() => setExpandedEdgeId(isExpanded ? null : edge.id)}
+                      onClick={() => {
+                        setExpandedEdgeId(isExpanded ? null : edge.id)
+                        if (!isExpanded) onFollowConnection?.()
+                      }}
                       aria-expanded={isExpanded}
                       className="flex w-full items-start justify-between gap-2 text-left"
                     >
@@ -195,7 +285,11 @@ export function SelectedEntityPanel({
                         {onSelectEntity && (
                           <button
                             type="button"
-                            onClick={() => onSelectEntity(otherId)}
+                            onClick={() => {
+                              onFollowConnection?.()
+                              onHoverEdge?.(null)
+                              onSelectEntity(otherId)
+                            }}
                             className="mt-2 font-mono text-[10px] tracking-[.1em] text-orbit uppercase hover:text-starlight"
                           >
                             Focus {otherCard?.title ?? otherId} →

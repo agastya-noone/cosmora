@@ -88,7 +88,7 @@ export function GuidedJourneyDrawer({
       <div className="flex items-start justify-between gap-3 border-b border-rule px-5 py-4">
         <div className="min-w-0">
           <p className="font-mono text-[10px] tracking-[.18em] text-orbit uppercase">
-            {activeJourney ? 'Guided Journey Player' : 'COSMORA · D2-E Curated'}
+            {activeJourney ? 'Guided Journey Player' : 'COSMORA · Curated Journeys'}
           </p>
           <h2 className="mt-1 font-display text-2xl leading-tight font-medium text-starlight">
             {activeJourney ? activeJourney.title : 'Guided Journeys'}
@@ -247,7 +247,7 @@ export function GuidedJourneyDrawer({
                 </p>
                 {!isInLiveGraph(currentCard.id) && (
                   <p className="mt-3 border-t border-rule pt-2 font-mono text-[10px] tracking-[.08em] text-silver/80">
-                    Loaded from D2-E snapshot (3D node pending production merge).
+                    Scientific record outside the current 3D view.
                   </p>
                 )}
               </div>

@@ -3,9 +3,11 @@ import type { Deck } from '../../../data/types'
 interface DeckFilterPanelProps {
   decks: Deck[]
   activeDeckIds: ReadonlySet<string>
+  hoveredDeckId?: string | null
   countsByDeck: Map<string, number>
   onToggleDeck: (deckId: string) => void
   onFocusDeck: (deckId: string) => void
+  onHoverDeck?: (deckId: string | null) => void
   onShowAll: () => void
   onClearAll: () => void
   mobileOpen: boolean
@@ -15,9 +17,11 @@ interface DeckFilterPanelProps {
 export function DeckFilterPanel({
   decks,
   activeDeckIds,
+  hoveredDeckId = null,
   countsByDeck,
   onToggleDeck,
   onFocusDeck,
+  onHoverDeck,
   onShowAll,
   onClearAll,
   mobileOpen,
@@ -67,12 +71,26 @@ export function DeckFilterPanel({
         </button>
       </div>
 
-      <ul className="divide-y divide-rule/70 overflow-y-auto">
+      <ul
+        className="divide-y divide-rule/70 overflow-y-auto"
+        onMouseLeave={() => onHoverDeck?.(null)}
+      >
         {decks.map((deck) => {
           const active = activeDeckIds.has(deck.id)
+          const isHovered = hoveredDeckId === deck.id
           const count = countsByDeck.get(deck.id) ?? 0
           return (
-            <li key={deck.id} className="flex items-stretch">
+            <li
+              key={deck.id}
+              onMouseEnter={() => onHoverDeck?.(deck.id)}
+              onFocus={() => onHoverDeck?.(deck.id)}
+              onBlur={(e) => {
+                if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+                  onHoverDeck?.(null)
+                }
+              }}
+              className={`flex items-stretch transition-colors ${isHovered ? 'bg-panel/90' : ''}`}
+            >
               <button
                 type="button"
                 onClick={() => onToggleDeck(deck.id)}
@@ -122,7 +140,7 @@ export function DeckFilterPanel({
       </ul>
 
       <p className="border-t border-rule px-4 py-2 font-mono text-[10px] leading-relaxed tracking-[.06em] text-silver/80">
-        Prototype fixture · illustrative links
+        Scientific atlas · evidence statuses labelled
       </p>
     </aside>
   )

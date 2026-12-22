@@ -3,7 +3,6 @@ import { findShortestPath } from '../traversal'
 import { cosmoraDataset } from '../../data'
 import { UniverseController } from '../../features/universe/UniverseController'
 import {
-  d2eCardById,
   d2eIndex,
   formatNoPathMessage,
   getNonRejectedConnectionsForEntity,
@@ -40,10 +39,9 @@ describe('COSMORA D3-C Scientific Exploration Interactions', () => {
     controller.selectEntity('ent-sgr-a', false, 'journey')
     expect(controller.getSnapshot().selectedId).toBe('ent-sgr-a')
 
-    // Step to snapshot-only entity ('ent-m87-star' exists in D2-E, not 11-node renderer).
-    expect(d2eCardById.has('ent-m87-star')).toBe(true)
-    expect(controller.index.entitiesById.has('ent-m87-star')).toBe(false)
-    controller.selectEntity('ent-m87-star', false, 'journey')
+    // Step to a snapshot-only / unintegrated entity ID (absent from the active renderer graph).
+    expect(controller.index.entitiesById.has('ent-future-unintegrated')).toBe(false)
+    controller.selectEntity('ent-future-unintegrated', false, 'journey')
 
     expect(controller.getSnapshot().selectedId).toBeNull()
     expect(controller.getSnapshot().selectionOwner).toBe('none')

@@ -11,6 +11,7 @@ export interface UniverseRendererOptions {
   index: GraphIndex
   layouts: Map<string, NodeLayout>
   onHover: (entityId: string | null, clientX: number, clientY: number) => void
+  onHoverDeck?: (deckId: string | null, clientX: number, clientY: number) => void
   onSelect: (entityId: string | null) => void
   onContextLost?: (lost: boolean) => void
   onFps?: (fps: number) => void
@@ -22,6 +23,8 @@ export interface RenderHighlightState {
   visibleEntityIds: ReadonlySet<string>
   visibleEdgeIds: ReadonlySet<string>
   hoveredId: string | null
+  hoveredDeckId?: string | null
+  hoveredEdgeId?: string | null
   selectedId: string | null
   highlightedIds: ReadonlySet<string>
   pathHighlightedIds?: ReadonlySet<string>
@@ -50,6 +53,8 @@ export class UniverseRenderer {
   private fpsElapsed = 0
   private selectedId: string | null = null
   private disposed = false
+  private reducedMotionQuery: MediaQueryList | null = null
+  private reducedMotion = false
 
   constructor(options: UniverseRendererOptions) {
     this.container = options.container
@@ -93,22 +98,57 @@ export class UniverseRenderer {
     this.universeScene.scene.add(this.nodeRenderer.coreMesh)
 
     this.cameraController = new CameraController(this.universeScene.camera, this.renderer.domElement)
+    // Compute initial camera framing directly from real graph node bounds (including halo radii).
+    let minX = Infinity, minY = Infinity, minZ = Infinity
+    let maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity
+    for (const layout of options.layouts.values()) {
+      const pad = layout.radius * 2.2
+      minX = Math.min(minX, layout.position.x - pad)
+      minY = Math.min(minY, layout.position.y - pad)
+      minZ = Math.min(minZ, layout.position.z - pad)
+      maxX = Math.max(maxX, layout.position.x + pad)
+      maxY = Math.max(maxY, layout.position.y + pad)
+      maxZ = Math.max(maxZ, layout.position.z + pad)
+    }
+    if (Number.isFinite(minX)) {
+      const cx = (minX + maxX) * 0.5
+      const cy = (minY + maxY) * 0.5
+      const cz = (minZ + maxZ) * 0.5
+      let maxR = 12
+      for (const layout of options.layouts.values()) {
+        const d = Math.hypot(layout.position.x - cx, layout.position.y - cy, layout.position.z - cz) + layout.radius * 2.2
+        if (d > maxR) maxR = d
+      }
+      this.cameraController.configureDefaultFraming({ center: { x: cx, y: cy, z: cz }, radius: maxR }, width / height)
+    }
     this.interaction = new NodeInteraction(
       this.renderer.domElement,
       this.universeScene.camera,
       this.nodeRenderer,
       {
         onHover: options.onHover,
+        onHoverDeck: options.onHoverDeck,
         onSelect: options.onSelect,
       },
+      this.universeScene.deckHitGroup,
     )
 
     this.resizeObserver = new ResizeObserver(() => this.handleResize())
     this.resizeObserver.observe(this.container)
 
+    if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+      this.reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
+      this.reducedMotion = this.reducedMotionQuery.matches
+      this.reducedMotionQuery.addEventListener('change', this.handleReducedMotionChange)
+    }
+
     this.lastTimestamp = performance.now()
     this.rafId = requestAnimationFrame(this.tick)
     options.onReady?.()
+  }
+
+  private readonly handleReducedMotionChange = (event: MediaQueryListEvent): void => {
+    this.reducedMotion = event.matches
   }
 
   private readonly handleContextLost = (event: Event): void => {
@@ -141,18 +181,21 @@ export class UniverseRenderer {
 
   public applyState(state: RenderHighlightState): void {
     this.selectedId = state.selectedId
-    this.universeScene.setDeckVisibility(state.activeDeckIds)
+    this.universeScene.setDeckVisibility(state.activeDeckIds, state.hoveredDeckId ?? null)
     this.interaction.setVisibleEntityIds(state.visibleEntityIds)
+    this.interaction.setActiveDeckIds(state.activeDeckIds)
     this.nodeRenderer.applyState({
       visibleEntityIds: state.visibleEntityIds,
       hoveredId: state.hoveredId,
       selectedId: state.selectedId,
       highlightedIds: state.highlightedIds,
+      hoveredDeckId: state.hoveredDeckId ?? null,
     })
     this.edgeRenderer.applyState({
       visibleEdgeIds: state.visibleEdgeIds,
       focusId: state.hoveredId ?? state.selectedId,
       pathHighlightedIds: state.pathHighlightedIds,
+      hoveredEdgeId: state.hoveredEdgeId ?? null,
     })
   }
 
@@ -198,8 +241,8 @@ export class UniverseRenderer {
 
     this.interaction.update()
     this.cameraController.update(dt)
-    this.universeScene.update(this.elapsedTime)
-    this.nodeRenderer.update(dt, this.elapsedTime, this.selectedId)
+    this.universeScene.update(this.elapsedTime, this.reducedMotion)
+    this.nodeRenderer.update(dt, this.elapsedTime, this.selectedId, this.reducedMotion)
     this.renderer.render(this.universeScene.scene, this.universeScene.camera)
   }
 
@@ -211,6 +254,7 @@ export class UniverseRenderer {
       this.rafId = 0
     }
     this.resizeObserver.disconnect()
+    this.reducedMotionQuery?.removeEventListener('change', this.handleReducedMotionChange)
     this.renderer.domElement.removeEventListener('webglcontextlost', this.handleContextLost)
     this.renderer.domElement.removeEventListener('webglcontextrestored', this.handleContextRestored)
     this.interaction.dispose()

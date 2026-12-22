@@ -6,6 +6,7 @@ export interface NodeVisualState {
   hoveredId: string | null
   selectedId: string | null
   highlightedIds: ReadonlySet<string>
+  hoveredDeckId?: string | null
 }
 
 const DIM_COLOR = new THREE.Color('#1d2136')
@@ -32,6 +33,7 @@ export class NodeRenderer {
   private readonly basePositions: THREE.Vector3[] = []
   private readonly baseRadii: number[] = []
   private readonly baseColors: THREE.Color[] = []
+  private readonly deckIds: string[] = []
   private readonly currentScales: Float32Array
   private readonly targetScales: Float32Array
   private readonly coreGeometry: THREE.SphereGeometry
@@ -87,6 +89,7 @@ export class NodeRenderer {
       this.basePositions.push(pos)
       this.baseRadii.push(radius)
       this.baseColors.push(color)
+      this.deckIds.push(entity?.deckId ?? '')
       this.currentScales[i] = radius
       this.targetScales[i] = radius
 
@@ -122,8 +125,9 @@ export class NodeRenderer {
   }
 
   public applyState(state: NodeVisualState): void {
-    const { visibleEntityIds, hoveredId, selectedId, highlightedIds } = state
+    const { visibleEntityIds, hoveredId, selectedId, highlightedIds, hoveredDeckId } = state
     const hasFocus = Boolean(hoveredId || selectedId)
+    const hasDeckHover = Boolean(hoveredDeckId) && !hasFocus
 
     for (let i = 0; i < this.entityIds.length; i++) {
       const id = this.entityIds[i]
@@ -151,6 +155,14 @@ export class NodeRenderer {
         this.targetScales[i] = baseRadius * 0.86
         TEMP_COLOR.copy(baseColor).lerp(DIM_COLOR, 0.72)
         TEMP_HALO_COLOR.copy(baseColor).multiplyScalar(0.14)
+      } else if (hasDeckHover && this.deckIds[i] === hoveredDeckId) {
+        this.targetScales[i] = baseRadius * 1.16
+        TEMP_COLOR.copy(baseColor).lerp(SELECTED_TINT, 0.22)
+        TEMP_HALO_COLOR.copy(baseColor).multiplyScalar(1.1)
+      } else if (hasDeckHover) {
+        this.targetScales[i] = baseRadius * 0.9
+        TEMP_COLOR.copy(baseColor).lerp(DIM_COLOR, 0.55)
+        TEMP_HALO_COLOR.copy(baseColor).multiplyScalar(0.22)
       } else {
         this.targetScales[i] = baseRadius
         TEMP_COLOR.copy(baseColor)
@@ -166,8 +178,8 @@ export class NodeRenderer {
     this.dirtyScales = true
   }
 
-  public update(dt: number, elapsedTime: number, selectedId: string | null): void {
-    const lerpAlpha = 1 - Math.exp(-Math.min(dt, 0.1) * 12)
+  public update(dt: number, elapsedTime: number, selectedId: string | null, reducedMotion = false): void {
+    const lerpAlpha = reducedMotion ? 1 : 1 - Math.exp(-Math.min(dt, 0.1) * 12)
     let needsMatrixUpdate = false
 
     for (let i = 0; i < this.entityIds.length; i++) {
@@ -176,8 +188,8 @@ export class NodeRenderer {
       const diff = target - current
       const isSelected = this.entityIds[i] === selectedId
 
-      if (this.dirtyScales || Math.abs(diff) > 0.002 || isSelected) {
-        const next = Math.abs(diff) <= 0.002 ? target : current + diff * lerpAlpha
+      if (this.dirtyScales || Math.abs(diff) > 0.002 || (isSelected && !reducedMotion)) {
+        const next = Math.abs(diff) <= 0.002 || reducedMotion ? target : current + diff * lerpAlpha
         this.currentScales[i] = next
         needsMatrixUpdate = true
 
@@ -186,7 +198,7 @@ export class NodeRenderer {
         TEMP_MATRIX.compose(TEMP_POS, TEMP_QUAT, TEMP_SCALE)
         this.coreMesh.setMatrixAt(i, TEMP_MATRIX)
 
-        const pulse = isSelected ? 1 + Math.sin(elapsedTime * 3.0) * 0.14 : 1
+        const pulse = isSelected && !reducedMotion ? 1 + Math.sin(elapsedTime * 3.0) * 0.14 : 1
         const haloScale = next <= 0.001 ? 0 : next * 2.15 * pulse
         TEMP_SCALE.setScalar(haloScale)
         TEMP_MATRIX.compose(TEMP_POS, TEMP_QUAT, TEMP_SCALE)

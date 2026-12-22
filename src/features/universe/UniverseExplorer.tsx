@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { getConnectionsForEntity } from '../../core'
-import { cosmoraDataset } from '../../data'
+import { d2eDataset } from '../../data'
+import { ContextualDiscoveryHint } from './components/ContextualDiscoveryHint'
 import { DeckFilterPanel } from './components/DeckFilterPanel'
+import { FirstEntryCue, INTRO_CUE_STORAGE_KEY } from './components/FirstEntryCue'
 import { GuidedJourneyDrawer } from './components/GuidedJourneyDrawer'
 import { PullAThreadDrawer } from './components/PullAThreadDrawer'
 import { SelectedEntityPanel } from './components/SelectedEntityPanel'
@@ -27,9 +29,27 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
   const [activeJourneyId, setActiveJourneyId] = useState<string | null>(
     () => parseJourneyHash(window.location.hash).journeyId,
   )
+  const [introCueVisible, setIntroCueVisible] = useState<boolean>(() => {
+    if (parseJourneyHash(window.location.hash).journeyId) return false
+    try {
+      return window.localStorage.getItem(INTRO_CUE_STORAGE_KEY) !== '1'
+    } catch {
+      return true
+    }
+  })
+  const [hintsDismissed, setHintsDismissed] = useState(false)
+
+  const dismissIntroCue = useCallback(() => {
+    setIntroCueVisible(false)
+    try {
+      window.localStorage.setItem(INTRO_CUE_STORAGE_KEY, '1')
+    } catch {
+      // Ignore storage failures in restricted browsing contexts.
+    }
+  }, [])
 
   const controller = useMemo(
-    () => new UniverseController(cosmoraDataset, import.meta.env.DEV ? setFps : undefined),
+    () => new UniverseController(d2eDataset, import.meta.env.DEV ? setFps : undefined),
     [],
   )
 
@@ -37,7 +57,7 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
 
   const countsByDeck = useMemo(() => {
     const map = new Map<string, number>()
-    for (const deck of cosmoraDataset.decks) {
+    for (const deck of d2eDataset.decks) {
       map.set(deck.id, controller.index.entityIdsByDeck.get(deck.id)?.length ?? 0)
     }
     return map
@@ -119,12 +139,14 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
           closeJourneys()
         } else if (controller.getSnapshot().selectedId) {
           controller.clearSelection()
+        } else if (introCueVisible) {
+          dismissIntroCue()
         }
       }
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [closeJourneys, closeThread, controller, journeysOpen, mobileFiltersOpen, searchOpen, threadOpen])
+  }, [closeJourneys, closeThread, controller, dismissIntroCue, introCueVisible, journeysOpen, mobileFiltersOpen, searchOpen, threadOpen])
 
   const openJourneyById = (journeyId: string) => {
     if (threadOpen) closeThread()
@@ -155,6 +177,12 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
     ? getConnectionsForEntity(controller.index, selectedEntity.id).length
     : 0
 
+  useEffect(() => {
+    if (introCueVisible && (snapshot.selectedId || searchOpen || journeysOpen || threadOpen)) {
+      dismissIntroCue()
+    }
+  }, [dismissIntroCue, introCueVisible, journeysOpen, searchOpen, snapshot.selectedId, threadOpen])
+
   return (
     <div className="fixed inset-0 z-40 flex flex-col overflow-hidden bg-night text-starlight">
       <div ref={mountRef} className="absolute inset-0 z-0" />
@@ -184,14 +212,16 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
       <main className="pointer-events-none relative z-10 flex min-h-0 flex-1 flex-col justify-between p-4 sm:p-5">
         <div className="flex min-h-0 flex-1 items-start justify-between gap-4">
           <DeckFilterPanel
-            decks={cosmoraDataset.decks}
+            decks={d2eDataset.decks}
             activeDeckIds={snapshot.activeDeckIds}
+            hoveredDeckId={snapshot.hoveredDeckId}
             countsByDeck={countsByDeck}
             onToggleDeck={(id) => controller.toggleDeck(id)}
             onFocusDeck={(id) => {
               controller.focusDeck(id)
               setMobileFiltersOpen(false)
             }}
+            onHoverDeck={(id) => controller.setHoveredDeck(id, 0, 0, false)}
             onShowAll={() => controller.showAllDecks()}
             onClearAll={() => controller.clearAllDecks()}
             mobileOpen={mobileFiltersOpen}
@@ -230,12 +260,23 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
                 onClose={() => controller.clearSelection()}
                 onSelectEntity={(id) => controller.selectEntity(id, true, 'user')}
                 onPullThread={(id) => openThread(id)}
+                onHoverEdge={(id) => controller.setHoveredEdge(id)}
+                onFollowConnection={() => controller.markConnectionFollowed()}
               />
             </div>
           )}
         </div>
 
         <div className="flex flex-col gap-3">
+          {snapshot.ready && !journeysOpen && !threadOpen && !selectedEntity && (
+            <FirstEntryCue visible={introCueVisible} onDismiss={dismissIntroCue} />
+          )}
+          <ContextualDiscoveryHint
+            visible={snapshot.ready && !introCueVisible && !hintsDismissed && !searchOpen && !journeysOpen && !threadOpen}
+            flags={snapshot.discoveryFlags}
+            hasSelectedEntity={Boolean(selectedEntity)}
+            onDismiss={() => setHintsDismissed(true)}
+          />
           {selectedEntity && selectedDeck && (
             <div className="sm:hidden">
               <SelectedEntityPanel
@@ -243,6 +284,10 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
                 deck={selectedDeck}
                 connectionCount={selectedConnectionCount}
                 onClose={() => controller.clearSelection()}
+                onSelectEntity={(id) => controller.selectEntity(id, true, 'user')}
+                onPullThread={(id) => openThread(id)}
+                onHoverEdge={(id) => controller.setHoveredEdge(id)}
+                onFollowConnection={() => controller.markConnectionFollowed()}
               />
             </div>
           )}
@@ -270,6 +315,22 @@ export default function UniverseExplorer({ onExit }: UniverseExplorerProps) {
             {snapshot.hoverTooltip.deckTitle}
           </p>
           <p className="text-sm font-medium text-starlight">{snapshot.hoverTooltip.title}</p>
+        </div>
+      )}
+
+      {!snapshot.hoverTooltip && snapshot.deckHoverTooltip && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed z-30 border border-rule bg-night/92 px-3 py-1.5 backdrop-blur-md"
+          style={{
+            left: Math.min(snapshot.deckHoverTooltip.x + 14, window.innerWidth - 250),
+            top: Math.max(76, snapshot.deckHoverTooltip.y - 16),
+          }}
+        >
+          <p className="font-mono text-[10px] tracking-[.12em] uppercase tabular-nums" style={{ color: snapshot.deckHoverTooltip.color }}>
+            Deck {snapshot.deckHoverTooltip.deckNumber} · {String(snapshot.deckHoverTooltip.entityCount).padStart(2, '0')} entities
+          </p>
+          <p className="text-xs font-medium text-starlight">{snapshot.deckHoverTooltip.title}</p>
         </div>
       )}
 

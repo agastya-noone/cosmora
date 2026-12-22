@@ -7,6 +7,7 @@ export interface EdgeVisualState {
   visibleEdgeIds: ReadonlySet<string>
   focusId: string | null
   pathHighlightedIds?: ReadonlySet<string>
+  hoveredEdgeId?: string | null
 }
 
 const CURVE_SEGMENTS = 10
@@ -130,12 +131,14 @@ export class EdgeRenderer {
   }
 
   public applyState(state: EdgeVisualState): void {
-    const { visibleEdgeIds, focusId, pathHighlightedIds } = state
+    const { visibleEdgeIds, focusId, pathHighlightedIds, hoveredEdgeId } = state
     const hasPath = Boolean(pathHighlightedIds && pathHighlightedIds.size >= 2)
-    const hasFocus = Boolean(focusId) || hasPath
+    const hasHoveredEdge = Boolean(hoveredEdgeId)
+    const hasFocus = Boolean(focusId) || hasPath || hasHoveredEdge
 
     for (let i = 0; i < this.edges.length; i++) {
       const edge = this.edges[i]
+      const isHoveredEdge = Boolean(hoveredEdgeId && edge.id === hoveredEdgeId)
       const onPath = Boolean(
         hasPath &&
           pathHighlightedIds?.has(edge.source) &&
@@ -153,9 +156,15 @@ export class EdgeRenderer {
       if (!visibleEdgeIds.has(edge.id)) {
         TEMP_A.copy(HIDDEN_COLOR)
         TEMP_B.copy(HIDDEN_COLOR)
-      } else if (onPath || isFocused) {
+      } else if (isHoveredEdge) {
+        TEMP_A.copy(statusTint).multiplyScalar(1.45)
+        TEMP_B.copy(statusTint).multiplyScalar(1.45)
+      } else if (onPath || (!hasHoveredEdge && isFocused)) {
         TEMP_A.copy(edge.sourceColor).lerp(statusTint, 0.45).multiplyScalar(1.3)
         TEMP_B.copy(edge.targetColor).lerp(statusTint, 0.45).multiplyScalar(1.3)
+      } else if (hasHoveredEdge && isFocused) {
+        TEMP_A.copy(edge.sourceColor).lerp(statusTint, 0.45).multiplyScalar(0.55)
+        TEMP_B.copy(edge.targetColor).lerp(statusTint, 0.45).multiplyScalar(0.55)
       } else if (hasFocus) {
         TEMP_A.copy(DIM_COLOR)
         TEMP_B.copy(DIM_COLOR)

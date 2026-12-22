@@ -11,8 +11,17 @@ interface CameraTransition {
   duration: number
 }
 
-const DEFAULT_CAMERA_POS = new THREE.Vector3(16, 26, 118)
-const DEFAULT_TARGET = new THREE.Vector3(0, 2, 2)
+export interface GraphFramingBounds {
+  center: Vec3
+  radius: number
+  /** Extra horizontal offset (in world units) reserving space for the left deck panel on desktop. */
+  leftSafeShift?: number
+}
+
+// Offset slightly leftward in target X and pulled back so all 60 nodes across
+// all 8 deck clusters frame comfortably away from the left DeckFilterPanel.
+const DEFAULT_CAMERA_POS = new THREE.Vector3(10, 32, 138)
+const DEFAULT_TARGET = new THREE.Vector3(-10, 2, 2)
 
 function easeInOutCubic(t: number): number {
   return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
@@ -73,8 +82,32 @@ export class CameraController {
     this.startTransition(endPos, target, duration)
   }
 
+  private defaultCameraPos = DEFAULT_CAMERA_POS.clone()
+  private defaultTarget = DEFAULT_TARGET.clone()
+
+  public configureDefaultFraming(bounds: GraphFramingBounds, aspect: number): void {
+    const vFov = THREE.MathUtils.degToRad(this.camera.fov)
+    const hFov = 2 * Math.atan(Math.tan(vFov * 0.5) * Math.max(0.5, aspect))
+    const distV = bounds.radius / Math.sin(vFov * 0.5)
+    const distH = bounds.radius / Math.sin(hFov * 0.5)
+    const distance = THREE.MathUtils.clamp(Math.max(distV, distH) * 1.12, 95, 220)
+
+    // Shift camera target slightly left on desktop so the entire graph clears the left DeckFilterPanel.
+    const leftShift = aspect >= 1.15 ? (bounds.leftSafeShift ?? bounds.radius * 0.24) : 0
+    this.defaultTarget.set(bounds.center.x - leftShift, bounds.center.y, bounds.center.z)
+    this.defaultCameraPos.set(
+      this.defaultTarget.x + distance * 0.08,
+      this.defaultTarget.y + distance * 0.22,
+      this.defaultTarget.z + distance * 0.96,
+    )
+    this.transition = null
+    this.camera.position.copy(this.defaultCameraPos)
+    this.controls.target.copy(this.defaultTarget)
+    this.controls.update()
+  }
+
   public resetView(duration = 0.9): void {
-    this.startTransition(DEFAULT_CAMERA_POS.clone(), DEFAULT_TARGET.clone(), duration)
+    this.startTransition(this.defaultCameraPos.clone(), this.defaultTarget.clone(), duration)
   }
 
   public zoomBy(factor: number): void {
